@@ -83,7 +83,10 @@ Provo, Utah 84602, USA}
 
 \medskip
 \noindent This document collects the supplementary figures
-(Figs.~S1--S10), the specimen--thermal-history linkage
+(Figs.~S1--S10), the temperature-measurement description and uncertainty
+budget (Sec.~\ref{sec:s-pyrometry} and Table~\ref{tab:s-uncertainty}),
+the record of the extreme-temperature YSZ runs
+(Table~\ref{tab:ysz-survey}), the specimen--thermal-history linkage
 (Table~\ref{tab:linkage}), the itemized bill of materials
 (Table~\ref{tab:bom}), and an inventory of the openly available design
 files (Sec.~\ref{sec:designfiles}) that support the main text. The complete
@@ -146,16 +149,107 @@ at the bottom of the vacuum column, below the chamber.}
 %==============================================================
 \section{Thermal performance}
 %==============================================================
+% Round-1 review (Reviewer 1; Reviewer 2 comments 1 and 3; annotations
+% A4, A8, A11-A13, A16, A20): temperature-measurement description,
+% uncertainty budget (Table S1), and expanded Fig. S4-S7 captions. Numbers
+% come from the ISR 6 Advanced manual (repository root) and from the
+% processed run logs (soak window: within +/-15 C of setpoint after first
+% reach); see paper/review-round-1/response_to_reviewers.md.
+
+\subsection{Temperature measurement and its uncertainty}
+\label{sec:s-pyrometry}
+
+The pyrometer is a LumaSense IMPAC ISR\,6 Advanced with the 800 to
+2500\dC{} measuring range. It is a two-color (ratio) instrument with
+channels at 0.9 and 1.05\um. Its optics focus from 210 to 5000\,mm with a
+distance ratio of about 350:1, so the measuring spot is 0.9\,mm across at a
+300\,mm working distance, 1.5\,mm at 500\,mm, and 2.3\,mm at 800\,mm. Its
+response time is adjustable from below 2\,ms to 10\,s. The instrument was
+purchased used and runs on its factory graybody calibration, which assumes
+an emissivity slope $K = \varepsilon_1/\varepsilon_2 = 1$ between the two
+channels.
+
+The optical path depends on the sample assembly. In the graphite-crucible
+configuration, the pyrometer sights down the chamber axis through the
+55\,mm, 1.5\,mm thick fused-quartz disc that seals the top of the chamber.
+It then passes the 9.5\,mm, 0.5\,mm thick sapphire window seated in the
+crucible lid and the 3.5\,mm bore of the lid, and it ends on the alumina
+disc that covers the specimen (Fig.~\ref{fig:s-crucible-dims}). In the
+ceramic configuration, the same path through the quartz disc ends on the
+top face of the upper tantalum susceptor block, which covers the YSZ
+specimen. The pyrometer therefore never views the specimen itself.
+
+Table~\ref{tab:s-uncertainty} collects the terms that separate the
+indicated temperature from the true temperature of the viewed surface. The
+manufacturer specifies the measurement uncertainty and repeatability for
+$K = 1$, a 1\,s response time, and a 25\dC{} ambient. A ratio pyrometer is
+blind to losses that are equal at both wavelengths, but not to a mismatch
+between the emissivities, or the window transmittances, at the two
+wavelengths. The manufacturer tabulates the reading error for a 1\,\%
+mismatch as 14\dC{} at 1150\dC, 15\dC{} at 1260\dC, 16\dC{} at 1370\dC,
+30\dC{} at 2200\dC, and 40\dC{} at 2760\dC. A Wien-approximation estimate
+with the two channel wavelengths (equivalent wavelength
+$\lambda_1\lambda_2/(\lambda_2-\lambda_1) = 6.3$\um) gives 9.5\dC{} at
+1200\dC{} and 34\dC{} at 2500\dC, so the manufacturer's values are the
+more conservative and are used here. The manufacturer also notes that the
+emissivity ratio of metals is normally slightly above unity, which makes a
+$K = 1$ reading of a bare metal target, such as the tantalum susceptor,
+read high. For the clean windows, Fresnel reflection losses computed from
+the dispersion of fused silica and sapphire differ between the two channels
+by 0.13\,\%, which lowers the reading by 1.3\dC{} at 1200\dC{} and 4.5\dC{}
+at 2500\dC. A nongray deposit on the windows, such as graphite sublimed
+during vacuum-only heating, would add a larger and unquantified shift. The
+temperature difference between the viewed surface and the specimen was not
+measured. No independent comparison against a thermocouple or a fixed
+point has yet been made.
+
+\begin{table}[htbp]
+\centering
+\caption{Uncertainty budget for the pyrometer-indicated temperature at
+three representative operating temperatures. Values are in \dC.
+Combined values are root-sum-square combinations of the instrument and
+emissivity-ratio terms for an assumed $\pm 1$\,\% emissivity-ratio
+uncertainty; they exclude the unmeasured terms in the last two rows.}
+\label{tab:s-uncertainty}
+\footnotesize
+\begin{tabular}{L{6.4cm}ccc}
+\toprule
+Term & 1200\dC & 1325\dC & 2500\dC \\
+\midrule
+Instrument measurement uncertainty (0.3\,\% of reading + 2\dC{} below
+1500\dC; 0.6\,\% of reading above) & $\pm 5.6$ & $\pm 6.0$ & $\pm 15$ \\
+Instrument repeatability (0.15\,\% of reading + 1\dC) & $\pm 2.8$ & $\pm 3.0$ & $\pm 4.8$ \\
+Emissivity-ratio mismatch, per 1\,\% (manufacturer's table, interpolated) & $\pm 14$ & $\pm 16$ & $\pm 35$ \\
+Emissivity-ratio mismatch, per 1\,\% (Wien estimate) & $\pm 9.5$ & $\pm 11$ & $\pm 34$ \\
+Clean-window transmittance ratio (quartz + sapphire, Fresnel losses) & $-1.3$ & $-1.5$ & $-4.5$ \\
+\midrule
+Combined, $\pm 1$\,\% emissivity-ratio uncertainty & $\pm 16$ & $\pm 17$ & $\pm 38$ \\
+\midrule
+Nongray window deposits & \multicolumn{3}{c}{not quantified} \\
+Viewed surface vs.\ specimen temperature difference & \multicolumn{3}{c}{not measured} \\
+\bottomrule
+\end{tabular}
+\alttext{Table of temperature-uncertainty terms at 1200, 1325, and 2500 degrees Celsius. The emissivity-ratio mismatch dominates and grows with temperature, giving combined uncertainties of about 16 degrees at 1200 and 38 degrees at 2500 degrees Celsius.}
+\end{table}
+
+\subsection{Power command, stability, and repeatability}
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.6\linewidth]{fig_calibration.png}
-\caption{Power-command\,$\rightarrow$\,temperature calibration for one fixed
-Ni (4N5, i.e., 99.995\,\% purity) configuration. The command is expressed in
-volts on the DAQ's 0--5\,V analog-output scale (top axis: the equivalent
-percent of full scale). Points are soak-mean values;
-horizontal bars are the in-soak standard deviation of the command. The
-dashed line is the linear operational calibration ($R^2 = 0.991$, $n = 4$).}
+\caption{Power-command\,$\rightarrow$\,temperature operating curve for one
+fixed Ni (4N5, i.e., 99.995\,\% purity) configuration, from four early
+anneals that carry no gas-flow record. The command is expressed in volts
+on the DAQ's 0--5\,V analog-output scale (top axis: the equivalent percent
+of full scale). Points are soak-mean values; horizontal bars are the
+in-soak standard deviation of the command. The dashed line is the linear
+fit $T = (931 \pm 24) + (632 \pm 42)\,V_{\mathrm{P}}$ (standard errors;
+$R^2 = 0.991$, $n = 4$). The residuals are $-9.2$, $+9.5$, $+2.2$, and
+$-2.6$\dC{} at 1200, 1250, 1300, and 1400\dC, the residual standard
+deviation is 9.7\dC, and the 95\,\% prediction interval is $\pm 46$ to
+$\pm 57$\dC{} across the fitted range. The 1300 and 1400\dC{} points come
+from 1\,h and 10\,min soaks. The fit is valid only for 0.44 to 0.74\,V in
+this configuration.}
 \label{fig:s-calibration}
 \alttext{Scatter plot of soak-mean temperature against power command, with four points between 1200 and 1400 degrees Celsius lying close to a dashed straight fit line, showing an approximately linear power-temperature relation.}
 \end{figure}
@@ -165,10 +259,17 @@ dashed line is the linear operational calibration ($R^2 = 0.991$, $n = 4$).}
 \centering
 \includegraphics[width=0.6\linewidth]{fig_representative.png}
 \caption{Representative closed-loop anneal (Ni (4N5), nominal
-1300\dC{} / 12\,h): pyrometer temperature with setpoint overlay (top) and
-power command in volts on the DAQ's 0--5\,V scale (bottom; the soak-mean
-command of 1.6\,V corresponds to approximately 32\,\% of full scale).
-Soak mean $1302.1 \pm 3.0$\dC, drift $-0.02$\dC/h.}
+1300\dC{} / 12\,h, under the logged 20\,SCCM argon flow): pyrometer
+temperature with setpoint overlay (top) and power command in volts on the
+DAQ's 0--5\,V scale (bottom; the soak-mean command of $1.61 \pm 0.05$\,V
+corresponds to approximately 32\,\% of full scale). Soak mean
+$1302.1 \pm 3.0$\dC, drift $-0.02$\dC/h. The command is nearly three times
+the 0.58\,V that the operating curve of Fig.~\ref{fig:s-calibration}
+gives for 1300\dC{} because this anneal belongs to the later campaign, which ran under the logged argon flow and
+needed 1.55 to 1.71\,V to hold 1200\dC{} (eight runs) and 1.0 to
+1.6\,V at 1300\dC. The early runs of Fig.~\ref{fig:s-calibration} carry
+no flow record, and the logs do not record the other configuration
+changes between the two campaigns.}
 \label{fig:s-representative}
 \alttext{Two stacked line plots covering twelve hours. The pyrometer temperature rises to and holds the 1300 degree Celsius setpoint, and the power command settles to a nearly constant value for the remainder of the run.}
 \end{figure}
@@ -176,9 +277,12 @@ Soak mean $1302.1 \pm 3.0$\dC, drift $-0.02$\dC/h.}
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.6\linewidth]{fig_repeatability.png}
-\caption{Repeatability of the Ni (4N5) 1200\dC{} / 12\,h cohort ($n = 8$).
-Points are per-run soak-mean temperatures; the band is
-mean\,$\pm$\,SD ($1201.2 \pm 1.3$\dC).}
+\caption{Repeatability of the Ni (4N5) 1200\dC{} / 12\,h cohort
+($n = 8$ runs). Points are per-run soak-mean temperatures; the band is
+the mean\,$\pm$\,sample standard deviation of those eight soak means
+($1201.2 \pm 1.3$\dC; range 1199.8 to 1204.2\dC; standard error of the
+mean 0.5\dC). Within individual soaks, the logged readings scattered with
+a pooled standard deviation of 3.1\dC.}
 \label{fig:s-repeatability}
 \alttext{Plot of eight per-run soak-mean temperatures, all clustered inside a narrow shaded band around 1200 degrees Celsius, showing run-to-run repeatability within about one degree.}
 \end{figure}
@@ -187,7 +291,12 @@ mean\,$\pm$\,SD ($1201.2 \pm 1.3$\dC).}
 \centering
 \includegraphics[width=0.6\linewidth]{fig_longsoak.png}
 \caption{Long-duration thermal stability: Ni200 (commercially pure wrought
-nickel, UNS N02200) anneals at 1325\dC{} held for 20\,h and 40\,h.}
+nickel, UNS N02200) anneals at 1325\dC{} held for 20\,h
+($1326.5 \pm 1.5$\dC) and 40\,h ($1328.7 \pm 7.1$\dC). Over the soaks,
+the power command averaged $1.054 \pm 0.019$\,V and $1.104 \pm 0.050$\,V,
+with linear drifts of $+0.17$ and $-0.08$\,\% per hour, and the logged
+argon flow stayed between 20.00 and 20.10\,SCCM. Chamber pressure was not
+logged.}
 \label{fig:s-longsoak}
 \alttext{Line plot of two anneal temperature traces at 1325 degrees Celsius, one held for twenty hours and one for forty hours, both remaining flat for the full soak.}
 \end{figure}
@@ -233,7 +342,11 @@ measurement on the original power controller); the two-block ramp reached
 2344\dC{} at a 33\,\% command before the chamber pressure interlock ended
 the test. (b)~Timed two-block ramp/soak: a constant 17\,\% command holds
 approximately 2000\dC{} ($2000 \pm 3$\dC{} over the final hour) before a
-stepped ramp-down.}
+stepped ramp-down. These heat-curve tests characterize the susceptor stack.
+They are separate runs from the 45\,min YSZ anneal at a pyrometer-indicated
+2500\dC{} reported in the main text, whose laboratory record is listed in
+Table~\ref{tab:ysz-survey}. All temperatures are pyrometer readings of the
+top tantalum face (Sec.~\ref{sec:s-pyrometry}).}
 \label{fig:s-heatcurve}
 \alttext{Two plots of tantalum-susceptor heating performance. Temperature rises with power command for one and two stacked blocks, reaching 2344 degrees Celsius, and a timed run holds a steady 2000 degrees Celsius for about an hour before ramping down.}
 \end{figure}
@@ -248,6 +361,110 @@ drawn in the main text (Fig.~8).}
 \label{fig:s-ysz}
 \alttext{Two optical micrographs of yttria-stabilized zirconia showing equiaxed grain structures with clearly delineated grain boundaries after high-temperature annealing.}
 \end{figure}
+
+% Round-1 review (Reviewer 2 comment 2; annotation A19): the
+% extreme-temperature YSZ survey table, transcribed from the laboratory
+% records "Grain Growth Summary.pdf" and "Induction Furnace Key Takeaways
+% (1).pdf" (repository root) and drafted in paper/ysz_survey_table_draft.tex,
+% is inserted here because the reviewers asked for the run identifier and
+% conditions of the 2500 C / 45 min anneal and for evidence behind the
+% failure-mode statement. NOTE: this reverses the authors' 2026-08-11
+% decision (R. Guymon, PR #12) not to include the table -- remove this
+% block to restore that decision. The ceramic part under the stack is
+% called a "stub" per R. Guymon (PR #3, 2026-07-10); the lab record of
+% 2024-03-11 says "Boron Nitride crucible".
+Table~\ref{tab:ysz-survey} lists the extreme-temperature YSZ runs in
+chronological order, as recorded in the laboratory's run summaries. The
+date identifies each run, because these runs predate the run-ID scheme
+used for the nickel anneals. The 45\,min anneal at a pyrometer-indicated
+2500\dC{} is the only run that produced a clean specimen with a measured
+grain size. No temperature trace was retained for it. The longer runs show
+the contact reactions among the susceptor, the specimen, the support
+materials, and the quartz tube that the main text describes.
+
+\begin{landscape}
+\begin{table}[htbp]
+\centering
+\caption{Extreme-temperature YSZ runs in the induction furnace, in
+chronological order. Configurations list the sample assembly top to bottom
+as loaded in the chamber. Temperatures are nominal pyrometer readings for
+the run, and durations are time at temperature. Grain sizes are
+line-intercept estimates from optical micrographs of the recovered
+specimens. Trace files name the raw heating-profile logs retained in the
+laboratory archive. A dash means the record is blank.}
+\label{tab:ysz-survey}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{L{1.9cm}L{1.5cm}L{1.3cm}L{4.0cm}L{2.3cm}L{6.6cm}L{2.7cm}}
+\toprule
+Date (run ID) & Nominal T & Duration & Configuration (top\,$\rightarrow$\,bottom) &
+YSZ grain growth & Outcome & Trace file(s) \\
+\midrule
+2023-07-04 & 2000\dC & 80\,h &
+BN / YSZ / Ta &
+--- &
+Specimen not usable for grain-size measurement. &
+\texttt{2000forWeek.fig}, \texttt{fullTime.xlsx} \\
+2024-01-31 & 2000\dC & 24\,h &
+Ta (20\,mm) / YSZ / Ta (20\,mm) / alumina rod / Teflon rod &
+10\um{} $\rightarrow$ 20\um &
+Growth too slow at 2000\dC{}; motivated moving subsequent runs to
+2500\dC{}. &
+--- \\
+2024-03-11 & 2500\dC & 45\,min &
+Ta (20\,mm) / YSZ / Ta (20\,mm) / BN stub / alumina rod / Teflon rod &
+20\um{} $\rightarrow$ 90\um &
+First successful 2500\dC{} run (main text Fig.~7); clean specimen. The
+quartz tube softened, deformed onto the Ta, and was punctured, which
+stopped the run. Lesson adopted: fixture the quartz with no-slack pyrometer
+cables. &
+--- \\
+2024-04-29 & 2475\dC & 8\,h &
+Ta / YSZ / BN &
+about 10\um{} $\rightarrow$ about 400\um{} (tentative) &
+Stable for the full 8\,h. Ta vapor deposited on the YSZ; the specimen was
+polished and thermally etched before grains could be measured, so the
+final size is uncertain. Quartz near the Ta softened slightly. &
+\texttt{Ta on top.xlsx}, \texttt{2500for8hr.xlsx} \\
+2024-05-23 to 05-27 & 2130\dC & 80.4\,h &
+Ta (large) / YSZ / Ta (thin) / BN / alumina / Teflon &
+--- (specimen unsalvageable) &
+Susceptor degraded mid-run (a shell, possibly silica--BN--Ta, formed
+around the Ta); temperature fell about 500\dC{} over about 5\,h. Quartz
+and BN required replacement. &
+\texttt{23May2024.lvm}, \texttt{weekLongHeat.fig} \\
+2024-07-22 & 1750\dC & 168\,h &
+Graphite crucible with YSZ inside, on BN &
+--- (specimen consumed) &
+YSZ reacted with the graphite and disappeared (carbothermal attack). The
+pyrometer likely under-read this run because the susceptor sat partly
+outside its view; the true temperature was probably closer to 2000\dC{}. &
+\texttt{22July2024.lvm} \\
+2024-08-07/08 & $>$2500\dC & 2\,h &
+Graphite crucible &
+--- &
+Pyrometer misaligned; the rise/drop interlock shut the furnace down.
+Graphite demanded excessive generator power above 2500\dC{}, motivating
+the switch to a large tantalum susceptor block. &
+--- \\
+2024-08 & 1800\dC & 115\,h &
+Ta susceptor (configuration not recorded) &
+--- &
+Quartz--Ta reaction products formed (``geode'' growths). &
+--- \\
+\bottomrule
+\end{tabular}
+\alttext{Table of eight extreme-temperature YSZ runs listing date, nominal
+temperature from 1750 to over 2500 degrees Celsius, duration from 45
+minutes to 168 hours, the stacked sample-assembly configuration, measured
+grain growth where a specimen survived, the outcome or failure mode, and
+the retained raw trace files. Only the 45-minute run at 2500 degrees
+Celsius produced a clean specimen with measured growth from 20 to 90
+micrometers; longer runs failed by contact reactions between the
+susceptor, specimen, and surrounding materials.}
+\end{table}
+\end{landscape}
 
 \clearpage
 
