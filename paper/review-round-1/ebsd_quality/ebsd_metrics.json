@@ -1,0 +1,3356 @@
+{
+  "files": [
+    {
+      "file": "/tmp/ebsd/data/200507_Ni4N5_081/scan1.ang",
+      "header": {
+        "n_header_lines": 109,
+        "phases": [
+          {
+            "MaterialName": "Silicon Germanium",
+            "Formula": "SiGe",
+            "Symmetry": "43",
+            "LatticeConstants": "5.537 5.537 5.537  90.000  90.000  90.000",
+            "NumberFamilies": "79",
+            "hkl_used_for_indexing": [
+              "1 -1 -1",
+              "0 -2 2",
+              "0 -4 0",
+              "1 -3 -1",
+              "2 -4 -2"
+            ],
+            "n_hkl_lines": 79
+          }
+        ],
+        "pattern_center_xyz_star": [
+          "0.459525",
+          "0.610074",
+          "0.733147"
+        ],
+        "working_distance_mm": "15.000000",
+        "sem_voltage_kV": "20.000000",
+        "interplanar_tolerance": "3.000000",
+        "ci_calc_method": "0",
+        "use_band_widths": "0",
+        "operator": "hrsem",
+        "sampleid": null,
+        "scanid": null,
+        "processing_hint_lines": []
+      },
+      "columns_assumed": [
+        "phi1",
+        "Phi",
+        "phi2",
+        "x",
+        "y",
+        "IQ",
+        "CI",
+        "phase",
+        "sem_signal",
+        "fit"
+      ],
+      "n_columns": 10,
+      "n_malformed_rows": 0,
+      "grid": {
+        "grid": "HexGrid",
+        "grid_from_header": true,
+        "xstep_um": 0.25,
+        "ystep_um": 0.21650637499999997,
+        "ncols_odd": 46,
+        "ncols_even": 45,
+        "nrows": 161,
+        "n_points": 7326,
+        "n_expected_full_grid": 7326,
+        "complete_rows": 161,
+        "row_major_order": true,
+        "fraction_points_on_grid": 1.0,
+        "n_within_row_out_of_order_steps": 0,
+        "n_unique_xy": 7326,
+        "even_row_x_offset_um": 0.125,
+        "hex_ystep_over_xstep": 0.8660254999999999,
+        "x_range_um": [
+          0.0,
+          11.25
+        ],
+        "y_range_um": [
+          0.0,
+          34.64102
+        ],
+        "dims_from_header": {},
+        "header_matches_inferred": {},
+        "cell_area_um2": 0.05412659374999999,
+        "mapped_area_mm2": 0.00039653142581249994,
+        "bbox_area_mm2": 0.0004008615533125
+      },
+      "sanity": {
+        "n_euler_4pi_sentinel": 0,
+        "sentinel_ci_values": [],
+        "sentinel_fit_values": [],
+        "euler_within_bounds_excl_sentinel": true,
+        "ci_quantum_denominator": 35,
+        "phi1_range": [
+          0.00179,
+          6.26296
+        ],
+        "Phi_range": [
+          0.07179,
+          3.0021
+        ],
+        "phi2_range": [
+          5e-05,
+          6.28314
+        ],
+        "euler_within_bounds": true,
+        "ci_within_minus1_1": true,
+        "iq_nonnegative": true,
+        "phase_ids": {
+          "0": 7326
+        },
+        "sem_signal_distinct_values": [
+          1.0
+        ],
+        "fit_range_deg": [
+          0.555,
+          2.958
+        ]
+      },
+      "quality_all_points": {
+        "n": 7326,
+        "count_unindexed_4pi": 0,
+        "frac_unindexed_4pi": 0.0,
+        "count_ci_ge_0.1": 5022,
+        "frac_ci_ge_0.1": 0.6855036855036855,
+        "count_ci_ge_0.2": 4183,
+        "frac_ci_ge_0.2": 0.570980070980071,
+        "count_ci_lt_0": 0,
+        "frac_ci_lt_0": 0.0,
+        "count_ci_eq_0": 709,
+        "frac_ci_eq_0": 0.09677859677859678,
+        "count_ci_eq_-1": 0,
+        "frac_ci_eq_-1": 0.0,
+        "ci_mean": 0.29601378651378646,
+        "ci_median": 0.229,
+        "ci_min": 0.0,
+        "ci_max": 0.971,
+        "iq_mean": 40441.67736595687,
+        "iq_median": 39430.791,
+        "iq_p5": 22468.06525,
+        "iq_p95": 60949.023,
+        "iq_min": 10423.709,
+        "iq_max": 75657.305,
+        "fit_mean_deg": 1.5710184275184276,
+        "fit_median_deg": 1.542,
+        "fit_mean_deg_ci_ge_0.1": 1.4054514137793708,
+        "fit_mean_deg_excl_4pi": 1.5710184275184276,
+        "sem_signal_mean": 1.0
+      },
+      "cleanup_diagnostics": {
+        "n_inrow_pairs_both_ci_gt_0": 5881,
+        "frac_pairs_identical_ci": 0.053392280224451624,
+        "frac_pairs_identical_euler": 0.0,
+        "n_distinct_ci_values": 35,
+        "top5_ci_values": [
+          [
+            0.029,
+            748,
+            0.1021021021021021
+          ],
+          [
+            0.0,
+            709,
+            0.09677859677859678
+          ],
+          [
+            0.057,
+            459,
+            0.06265356265356266
+          ],
+          [
+            0.086,
+            388,
+            0.05296205296205296
+          ],
+          [
+            0.171,
+            340,
+            0.04641004641004641
+          ]
+        ],
+        "n_euler_4pi_sentinel": 0
+      },
+      "iq_trend_along_y": {
+        "pearson_r_iq_vs_y": -0.047347727926489044,
+        "iq_mean_first_10pct_rows": 43905.11670144928,
+        "iq_mean_last_10pct_rows": 40564.25066319444,
+        "rows_per_10pct": 16,
+        "profile_10_row_segments": [
+          {
+            "segment": 0,
+            "y_range_um": [
+              0.0,
+              3.4641
+            ],
+            "n": 774,
+            "frac_ci_ge_0.1": 0.7493540051679587,
+            "ci_mean": 0.32642118863049097,
+            "iq_mean": 43746.082485788116
+          },
+          {
+            "segment": 1,
+            "y_range_um": [
+              3.68061,
+              6.9282
+            ],
+            "n": 728,
+            "frac_ci_ge_0.1": 0.7019230769230769,
+            "ci_mean": 0.32202747252747255,
+            "iq_mean": 41995.26884478022
+          },
+          {
+            "segment": 2,
+            "y_range_um": [
+              7.14471,
+              10.3923
+            ],
+            "n": 728,
+            "frac_ci_ge_0.1": 0.6497252747252747,
+            "ci_mean": 0.2773063186813187,
+            "iq_mean": 39868.90587225275
+          },
+          {
+            "segment": 3,
+            "y_range_um": [
+              10.60881,
+              13.85641
+            ],
+            "n": 728,
+            "frac_ci_ge_0.1": 0.6222527472527473,
+            "ci_mean": 0.2596167582417582,
+            "iq_mean": 37516.500692307694
+          },
+          {
+            "segment": 4,
+            "y_range_um": [
+              14.07291,
+              17.32051
+            ],
+            "n": 728,
+            "frac_ci_ge_0.1": 0.6785714285714286,
+            "ci_mean": 0.2780315934065934,
+            "iq_mean": 39235.908975274724
+          },
+          {
+            "segment": 5,
+            "y_range_um": [
+              17.53701,
+              20.78461
+            ],
+            "n": 728,
+            "frac_ci_ge_0.1": 0.657967032967033,
+            "ci_mean": 0.2777651098901099,
+            "iq_mean": 39125.078501373624
+          },
+          {
+            "segment": 6,
+            "y_range_um": [
+              21.00112,
+              24.24871
+            ],
+            "n": 728,
+            "frac_ci_ge_0.1": 0.7335164835164835,
+            "ci_mean": 0.33446016483516483,
+            "iq_mean": 41540.11949175825
+          },
+          {
+            "segment": 7,
+            "y_range_um": [
+              24.46522,
+              27.71281
+            ],
+            "n": 728,
+            "frac_ci_ge_0.1": 0.7087912087912088,
+            "ci_mean": 0.30152060439560435,
+            "iq_mean": 41551.95094093407
+          },
+          {
+            "segment": 8,
+            "y_range_um": [
+              27.92932,
+              31.17691
+            ],
+            "n": 728,
+            "frac_ci_ge_0.1": 0.6785714285714286,
+            "ci_mean": 0.2925576923076923,
+            "iq_mean": 39071.453755494505
+          },
+          {
+            "segment": 9,
+            "y_range_um": [
+              31.39342,
+              34.64102
+            ],
+            "n": 728,
+            "frac_ci_ge_0.1": 0.6703296703296703,
+            "ci_mean": 0.2885096153846154,
+            "iq_mean": 40556.70927060439
+          }
+        ]
+      },
+      "box_path": "200507_Ni4N5_081/scan1.ang",
+      "provenance": {
+        "box_path": "200507_Ni4N5_081/scan1.ang",
+        "file_id": "662277413980",
+        "folder_id": "112467157675",
+        "listed_size": 671015,
+        "downloaded_size": 671015,
+        "sha256": "db8a5e86545f4df12a80e7dd01391184c9b1491cb902397a3d34b5f58b6c6860",
+        "listing_page": 1,
+        "shared_link": "https://byu.box.com/s/myzj1xxrty9phulplxjqhrgzeqg0y32u",
+        "fetched_utc": "2026-12-11T15:59:54Z"
+      }
+    },
+    {
+      "file": "/tmp/ebsd/data/200511_Ni4N5_081_postEP/boxscan_001.ang",
+      "header": {
+        "n_header_lines": 99,
+        "phases": [
+          {
+            "MaterialName": "Nickel",
+            "Formula": "Ni",
+            "Symmetry": "43",
+            "LatticeConstants": "3.560 3.560 3.560  90.000  90.000  90.000",
+            "NumberFamilies": "69",
+            "hkl_used_for_indexing": [
+              "1 -1 -1",
+              "0 -2 0",
+              "0 -2 2",
+              "1 -3 -1"
+            ],
+            "n_hkl_lines": 69
+          }
+        ],
+        "pattern_center_xyz_star": [
+          "0.520436",
+          "0.358619",
+          "0.681444"
+        ],
+        "working_distance_mm": "25.000000",
+        "sem_voltage_kV": "20.000000",
+        "interplanar_tolerance": "3.000000",
+        "ci_calc_method": "0",
+        "use_band_widths": "0",
+        "operator": "hrsem",
+        "sampleid": null,
+        "scanid": null,
+        "processing_hint_lines": []
+      },
+      "columns_assumed": [
+        "phi1",
+        "Phi",
+        "phi2",
+        "x",
+        "y",
+        "IQ",
+        "CI",
+        "phase",
+        "sem_signal",
+        "fit"
+      ],
+      "n_columns": 10,
+      "n_malformed_rows": 0,
+      "grid": {
+        "grid": "SqrGrid",
+        "grid_from_header": true,
+        "xstep_um": 0.005,
+        "ystep_um": 0.004999999999999999,
+        "ncols_odd": 4,
+        "ncols_even": 4,
+        "nrows": 1063,
+        "n_points": 4252,
+        "n_expected_full_grid": 4252,
+        "complete_rows": 1063,
+        "row_major_order": true,
+        "fraction_points_on_grid": 1.0,
+        "n_within_row_out_of_order_steps": 0,
+        "n_unique_xy": 4252,
+        "even_row_x_offset_um": 0.0,
+        "hex_ystep_over_xstep": 0.9999999999999998,
+        "x_range_um": [
+          0.0,
+          0.015
+        ],
+        "y_range_um": [
+          0.0,
+          5.31
+        ],
+        "dims_from_header": {},
+        "header_matches_inferred": {},
+        "cell_area_um2": 2.4999999999999998e-05,
+        "mapped_area_mm2": 1.0629999999999999e-07,
+        "bbox_area_mm2": 1.0629999999999999e-07
+      },
+      "sanity": {
+        "n_euler_4pi_sentinel": 1,
+        "sentinel_ci_values": [
+          0.0
+        ],
+        "sentinel_fit_values": [
+          180.0
+        ],
+        "euler_within_bounds_excl_sentinel": true,
+        "ci_quantum_denominator": 35,
+        "phi1_range": [
+          0.07284,
+          12.56637
+        ],
+        "Phi_range": [
+          0.36821,
+          12.56637
+        ],
+        "phi2_range": [
+          0.14844,
+          12.56637
+        ],
+        "euler_within_bounds": false,
+        "ci_within_minus1_1": true,
+        "iq_nonnegative": true,
+        "phase_ids": {
+          "0": 4252
+        },
+        "sem_signal_distinct_values": [
+          1.0
+        ],
+        "fit_range_deg": [
+          0.933,
+          180.0
+        ]
+      },
+      "quality_all_points": {
+        "n": 4252,
+        "count_unindexed_4pi": 1,
+        "frac_unindexed_4pi": 0.00023518344308560678,
+        "count_ci_ge_0.1": 2491,
+        "frac_ci_ge_0.1": 0.5858419567262465,
+        "count_ci_ge_0.2": 1449,
+        "frac_ci_ge_0.2": 0.34078080903104424,
+        "count_ci_lt_0": 0,
+        "frac_ci_lt_0": 0.0,
+        "count_ci_eq_0": 299,
+        "frac_ci_eq_0": 0.07031984948259642,
+        "count_ci_eq_-1": 0,
+        "frac_ci_eq_-1": 0.0,
+        "ci_mean": 0.15575141110065852,
+        "ci_median": 0.114,
+        "ci_min": 0.0,
+        "ci_max": 0.857,
+        "iq_mean": 37945.20275446848,
+        "iq_median": 38598.154500000004,
+        "iq_p5": 29066.99365,
+        "iq_p95": 44611.6334,
+        "iq_min": 16628.23,
+        "iq_max": 47873.117,
+        "fit_mean_deg": 1.6598499529633115,
+        "fit_median_deg": 1.614,
+        "fit_mean_deg_ci_ge_0.1": 1.5147872340425532,
+        "fit_mean_deg_excl_4pi": 1.617897435897436,
+        "sem_signal_mean": 1.0
+      },
+      "cleanup_diagnostics": {
+        "n_inrow_pairs_both_ci_gt_0": 2779,
+        "frac_pairs_identical_ci": 0.0975170924793091,
+        "frac_pairs_identical_euler": 0.0,
+        "n_distinct_ci_values": 29,
+        "top5_ci_values": [
+          [
+            0.029,
+            539,
+            0.12676387582314205
+          ],
+          [
+            0.057,
+            510,
+            0.11994355597365945
+          ],
+          [
+            0.086,
+            413,
+            0.0971307619943556
+          ],
+          [
+            0.114,
+            402,
+            0.09454374412041393
+          ],
+          [
+            0.171,
+            365,
+            0.08584195672624648
+          ]
+        ],
+        "n_euler_4pi_sentinel": 1
+      },
+      "iq_trend_along_y": {
+        "pearson_r_iq_vs_y": -0.6814783154478321,
+        "iq_mean_first_10pct_rows": 42222.48698820755,
+        "iq_mean_last_10pct_rows": 35885.65146226415,
+        "rows_per_10pct": 106,
+        "profile_10_row_segments": [
+          {
+            "segment": 0,
+            "y_range_um": [
+              0.0,
+              0.53
+            ],
+            "n": 428,
+            "frac_ci_ge_0.1": 0.719626168224299,
+            "ci_mean": 0.18113084112149533,
+            "iq_mean": 42213.613014018694
+          },
+          {
+            "segment": 1,
+            "y_range_um": [
+              0.535,
+              1.06
+            ],
+            "n": 424,
+            "frac_ci_ge_0.1": 0.7264150943396226,
+            "ci_mean": 0.18040801886792454,
+            "iq_mean": 42479.81034669812
+          },
+          {
+            "segment": 2,
+            "y_range_um": [
+              1.065,
+              1.59
+            ],
+            "n": 424,
+            "frac_ci_ge_0.1": 0.7712264150943396,
+            "ci_mean": 0.20999292452830187,
+            "iq_mean": 42146.308349056606
+          },
+          {
+            "segment": 3,
+            "y_range_um": [
+              1.595,
+              2.125
+            ],
+            "n": 428,
+            "frac_ci_ge_0.1": 0.7453271028037384,
+            "ci_mean": 0.19019392523364484,
+            "iq_mean": 42415.51550700934
+          },
+          {
+            "segment": 4,
+            "y_range_um": [
+              2.13,
+              2.655
+            ],
+            "n": 424,
+            "frac_ci_ge_0.1": 0.7476415094339622,
+            "ci_mean": 0.18564858490566039,
+            "iq_mean": 41775.046658018866
+          },
+          {
+            "segment": 5,
+            "y_range_um": [
+              2.66,
+              3.185
+            ],
+            "n": 424,
+            "frac_ci_ge_0.1": 0.3113207547169811,
+            "ci_mean": 0.08291037735849058,
+            "iq_mean": 30426.80888443396
+          },
+          {
+            "segment": 6,
+            "y_range_um": [
+              3.19,
+              3.72
+            ],
+            "n": 428,
+            "frac_ci_ge_0.1": 0.43457943925233644,
+            "ci_mean": 0.11930373831775701,
+            "iq_mean": 34188.68241588785
+          },
+          {
+            "segment": 7,
+            "y_range_um": [
+              3.725,
+              4.25
+            ],
+            "n": 424,
+            "frac_ci_ge_0.1": 0.5165094339622641,
+            "ci_mean": 0.1497735849056604,
+            "iq_mean": 34639.48495283019
+          },
+          {
+            "segment": 8,
+            "y_range_um": [
+              4.255,
+              4.78
+            ],
+            "n": 424,
+            "frac_ci_ge_0.1": 0.46226415094339623,
+            "ci_mean": 0.13686084905660376,
+            "iq_mean": 33234.10404245283
+          },
+          {
+            "segment": 9,
+            "y_range_um": [
+              4.785,
+              5.31
+            ],
+            "n": 424,
+            "frac_ci_ge_0.1": 0.4221698113207547,
+            "ci_mean": 0.12107075471698114,
+            "iq_mean": 35885.65146226415
+          }
+        ]
+      },
+      "box_path": "200511_Ni4N5_081_postEP/boxscan_001.ang",
+      "provenance": {
+        "box_path": "200511_Ni4N5_081_postEP/boxscan_001.ang",
+        "file_id": "664089760492",
+        "folder_id": "112858439692",
+        "listed_size": 390822,
+        "downloaded_size": 390822,
+        "sha256": "0249bd326da3ec7988792a6590e7a3494b7bf2c3ca6a705f920cd0d90d8e67db",
+        "listing_page": 1,
+        "shared_link": "https://byu.box.com/s/myzj1xxrty9phulplxjqhrgzeqg0y32u",
+        "fetched_utc": "2026-12-11T15:59:54Z"
+      }
+    },
+    {
+      "file": "/tmp/ebsd/data/200303_Ni4N5_034_specialHolder1stTry/reg1.ang",
+      "header": {
+        "n_header_lines": 99,
+        "phases": [
+          {
+            "MaterialName": "Nickel",
+            "Formula": "Ni",
+            "Symmetry": "43",
+            "LatticeConstants": "3.560 3.560 3.560  90.000  90.000  90.000",
+            "NumberFamilies": "69",
+            "hkl_used_for_indexing": [
+              "1 -1 -1",
+              "0 -2 0",
+              "0 -2 2",
+              "1 -3 -1"
+            ],
+            "n_hkl_lines": 69
+          }
+        ],
+        "pattern_center_xyz_star": [
+          "0.493067",
+          "0.551891",
+          "0.730700"
+        ],
+        "working_distance_mm": "20.000000",
+        "sem_voltage_kV": "20.000000",
+        "interplanar_tolerance": "3.000000",
+        "ci_calc_method": "0",
+        "use_band_widths": "0",
+        "operator": "hrsem",
+        "sampleid": null,
+        "scanid": null,
+        "processing_hint_lines": []
+      },
+      "columns_assumed": [
+        "phi1",
+        "Phi",
+        "phi2",
+        "x",
+        "y",
+        "IQ",
+        "CI",
+        "phase",
+        "sem_signal",
+        "fit"
+      ],
+      "n_columns": 10,
+      "n_malformed_rows": 0,
+      "grid": {
+        "grid": "HexGrid",
+        "grid_from_header": true,
+        "xstep_um": 3.0,
+        "ystep_um": 2.5980761979166664,
+        "ncols_odd": 167,
+        "ncols_even": 166,
+        "nrows": 193,
+        "n_points": 32135,
+        "n_expected_full_grid": 32135,
+        "complete_rows": 193,
+        "row_major_order": true,
+        "fraction_points_on_grid": 1.0,
+        "n_within_row_out_of_order_steps": 0,
+        "n_unique_xy": 32135,
+        "even_row_x_offset_um": 1.5,
+        "hex_ystep_over_xstep": 0.8660253993055554,
+        "x_range_um": [
+          0.0,
+          498.0
+        ],
+        "y_range_um": [
+          0.0,
+          498.83063
+        ],
+        "dims_from_header": {},
+        "header_matches_inferred": {},
+        "cell_area_um2": 7.794228593749999,
+        "mapped_area_mm2": 0.2504675358601562,
+        "bbox_area_mm2": 0.2512157818051562
+      },
+      "sanity": {
+        "n_euler_4pi_sentinel": 5,
+        "sentinel_ci_values": [
+          0.0
+        ],
+        "sentinel_fit_values": [
+          180.0
+        ],
+        "euler_within_bounds_excl_sentinel": true,
+        "ci_quantum_denominator": 35,
+        "phi1_range": [
+          0.00018,
+          12.56637
+        ],
+        "Phi_range": [
+          0.03997,
+          12.56637
+        ],
+        "phi2_range": [
+          0.00013,
+          12.56637
+        ],
+        "euler_within_bounds": false,
+        "ci_within_minus1_1": true,
+        "iq_nonnegative": true,
+        "phase_ids": {
+          "0": 32135
+        },
+        "sem_signal_distinct_values": [
+          1.0
+        ],
+        "fit_range_deg": [
+          0.238,
+          180.0
+        ]
+      },
+      "quality_all_points": {
+        "n": 32135,
+        "count_unindexed_4pi": 5,
+        "frac_unindexed_4pi": 0.00015559358954411078,
+        "count_ci_ge_0.1": 28605,
+        "frac_ci_ge_0.1": 0.8901509257818578,
+        "count_ci_ge_0.2": 26609,
+        "frac_ci_ge_0.2": 0.8280379648358488,
+        "count_ci_lt_0": 0,
+        "frac_ci_lt_0": 0.0,
+        "count_ci_eq_0": 1160,
+        "frac_ci_eq_0": 0.0360977127742337,
+        "count_ci_eq_-1": 0,
+        "frac_ci_eq_-1": 0.0,
+        "ci_mean": 0.4724957522950055,
+        "ci_median": 0.457,
+        "ci_min": 0.0,
+        "ci_max": 0.971,
+        "iq_mean": 33132.271818297806,
+        "iq_median": 33468.969,
+        "iq_p5": 23557.7182,
+        "iq_p95": 40663.4167,
+        "iq_min": 2893.547,
+        "iq_max": 104227.172,
+        "fit_mean_deg": 1.189545448887506,
+        "fit_median_deg": 1.127,
+        "fit_mean_deg_ci_ge_0.1": 1.0818265687816815,
+        "fit_mean_deg_excl_4pi": 1.1617193588546528,
+        "sem_signal_mean": 1.0
+      },
+      "cleanup_diagnostics": {
+        "n_inrow_pairs_both_ci_gt_0": 29761,
+        "frac_pairs_identical_ci": 0.12361815799200296,
+        "frac_pairs_identical_euler": 0.0,
+        "n_distinct_ci_values": 35,
+        "top5_ci_values": [
+          [
+            0.543,
+            3244,
+            0.10094912089621907
+          ],
+          [
+            0.257,
+            3053,
+            0.09500544577563404
+          ],
+          [
+            0.457,
+            2820,
+            0.08775478450287848
+          ],
+          [
+            0.886,
+            2554,
+            0.07947720553913179
+          ],
+          [
+            0.514,
+            2446,
+            0.076116384004979
+          ]
+        ],
+        "n_euler_4pi_sentinel": 5
+      },
+      "iq_trend_along_y": {
+        "pearson_r_iq_vs_y": 0.05021395010901605,
+        "iq_mean_first_10pct_rows": 32303.936932753397,
+        "iq_mean_last_10pct_rows": 32657.972168015905,
+        "rows_per_10pct": 19,
+        "profile_10_row_segments": [
+          {
+            "segment": 0,
+            "y_range_um": [
+              0.0,
+              49.36345
+            ],
+            "n": 3330,
+            "frac_ci_ge_0.1": 0.9123123123123124,
+            "ci_mean": 0.48630030030030036,
+            "iq_mean": 32373.8346987988
+          },
+          {
+            "segment": 1,
+            "y_range_um": [
+              51.96152,
+              98.7269
+            ],
+            "n": 3164,
+            "frac_ci_ge_0.1": 0.8865360303413401,
+            "ci_mean": 0.49318426042983554,
+            "iq_mean": 32540.628983565108
+          },
+          {
+            "segment": 2,
+            "y_range_um": [
+              101.32497,
+              148.09034
+            ],
+            "n": 3163,
+            "frac_ci_ge_0.1": 0.8877647802718938,
+            "ci_mean": 0.4619238065128043,
+            "iq_mean": 32938.85112108757
+          },
+          {
+            "segment": 3,
+            "y_range_um": [
+              150.68842,
+              200.05187
+            ],
+            "n": 3330,
+            "frac_ci_ge_0.1": 0.9213213213213213,
+            "ci_mean": 0.4948492492492492,
+            "iq_mean": 33212.30798468469
+          },
+          {
+            "segment": 4,
+            "y_range_um": [
+              202.64994,
+              249.41532
+            ],
+            "n": 3164,
+            "frac_ci_ge_0.1": 0.9127686472819216,
+            "ci_mean": 0.48863621997471557,
+            "iq_mean": 32683.066763906445
+          },
+          {
+            "segment": 5,
+            "y_range_um": [
+              252.01339,
+              298.77876
+            ],
+            "n": 3163,
+            "frac_ci_ge_0.1": 0.8741700916851091,
+            "ci_mean": 0.4418450837812204,
+            "iq_mean": 33646.30932184635
+          },
+          {
+            "segment": 6,
+            "y_range_um": [
+              301.37684,
+              350.74029
+            ],
+            "n": 3330,
+            "frac_ci_ge_0.1": 0.8639639639639639,
+            "ci_mean": 0.4304264264264264,
+            "iq_mean": 34253.482524924926
+          },
+          {
+            "segment": 7,
+            "y_range_um": [
+              353.33836,
+              400.10374
+            ],
+            "n": 3164,
+            "frac_ci_ge_0.1": 0.8934892541087232,
+            "ci_mean": 0.4731817319848293,
+            "iq_mean": 33228.22210998736
+          },
+          {
+            "segment": 8,
+            "y_range_um": [
+              402.70181,
+              449.46718
+            ],
+            "n": 3163,
+            "frac_ci_ge_0.1": 0.9038887132469174,
+            "ci_mean": 0.5158030350932659,
+            "iq_mean": 33765.438885551695
+          },
+          {
+            "segment": 9,
+            "y_range_um": [
+              452.06526,
+              498.83063
+            ],
+            "n": 3164,
+            "frac_ci_ge_0.1": 0.8438685208596713,
+            "ci_mean": 0.43911820480404545,
+            "iq_mean": 32657.645120101137
+          }
+        ]
+      },
+      "box_path": "200303_Ni4N5_034_specialHolder1stTry/reg1.ang",
+      "provenance": {
+        "box_path": "200303_Ni4N5_034_specialHolder1stTry/reg1.ang",
+        "file_id": "628647386729",
+        "folder_id": "105824749679",
+        "listed_size": 2928184,
+        "downloaded_size": 2928184,
+        "sha256": "303d34fcacff3b22df5b7e1592ad2cd2b6631d1cddc808954ac3e0e14434889b",
+        "listing_page": 1,
+        "shared_link": "https://byu.box.com/s/myzj1xxrty9phulplxjqhrgzeqg0y32u",
+        "fetched_utc": "2026-12-11T15:59:54Z"
+      }
+    },
+    {
+      "file": "/tmp/ebsd/data/200303_Ni4N5_034_specialHolder1stTry/reg1_otherSide.ang",
+      "header": {
+        "n_header_lines": 99,
+        "phases": [
+          {
+            "MaterialName": "Nickel",
+            "Formula": "Ni",
+            "Symmetry": "43",
+            "LatticeConstants": "3.560 3.560 3.560  90.000  90.000  90.000",
+            "NumberFamilies": "69",
+            "hkl_used_for_indexing": [
+              "1 -1 -1",
+              "0 -2 0",
+              "0 -2 2",
+              "1 -3 -1"
+            ],
+            "n_hkl_lines": 69
+          }
+        ],
+        "pattern_center_xyz_star": [
+          "0.496967",
+          "0.450691",
+          "1.089700"
+        ],
+        "working_distance_mm": "20.000000",
+        "sem_voltage_kV": "20.000000",
+        "interplanar_tolerance": "3.000000",
+        "ci_calc_method": "0",
+        "use_band_widths": "0",
+        "operator": "hrsem",
+        "sampleid": null,
+        "scanid": null,
+        "processing_hint_lines": []
+      },
+      "columns_assumed": [
+        "phi1",
+        "Phi",
+        "phi2",
+        "x",
+        "y",
+        "IQ",
+        "CI",
+        "phase",
+        "sem_signal",
+        "fit"
+      ],
+      "n_columns": 10,
+      "n_malformed_rows": 0,
+      "grid": {
+        "grid": "HexGrid",
+        "grid_from_header": true,
+        "xstep_um": 3.0,
+        "ystep_um": 2.5980761979166664,
+        "ncols_odd": 167,
+        "ncols_even": 166,
+        "nrows": 193,
+        "n_points": 32135,
+        "n_expected_full_grid": 32135,
+        "complete_rows": 193,
+        "row_major_order": true,
+        "fraction_points_on_grid": 1.0,
+        "n_within_row_out_of_order_steps": 7,
+        "n_unique_xy": 32135,
+        "even_row_x_offset_um": 1.5,
+        "hex_ystep_over_xstep": 0.8660253993055554,
+        "x_range_um": [
+          0.0,
+          498.0
+        ],
+        "y_range_um": [
+          0.0,
+          498.83063
+        ],
+        "dims_from_header": {},
+        "header_matches_inferred": {},
+        "cell_area_um2": 7.794228593749999,
+        "mapped_area_mm2": 0.2504675358601562,
+        "bbox_area_mm2": 0.2512157818051562
+      },
+      "sanity": {
+        "n_euler_4pi_sentinel": 270,
+        "sentinel_ci_values": [
+          0.0
+        ],
+        "sentinel_fit_values": [
+          180.0
+        ],
+        "euler_within_bounds_excl_sentinel": true,
+        "ci_quantum_denominator": 35,
+        "phi1_range": [
+          2e-05,
+          12.56637
+        ],
+        "Phi_range": [
+          0.00186,
+          12.56637
+        ],
+        "phi2_range": [
+          0.0,
+          12.56637
+        ],
+        "euler_within_bounds": false,
+        "ci_within_minus1_1": true,
+        "iq_nonnegative": true,
+        "phase_ids": {
+          "0": 32135
+        },
+        "sem_signal_distinct_values": [
+          1.0
+        ],
+        "fit_range_deg": [
+          0.816,
+          180.0
+        ]
+      },
+      "quality_all_points": {
+        "n": 32135,
+        "count_unindexed_4pi": 270,
+        "frac_unindexed_4pi": 0.008402053835381982,
+        "count_ci_ge_0.1": 965,
+        "frac_ci_ge_0.1": 0.03002956278201338,
+        "count_ci_ge_0.2": 431,
+        "frac_ci_ge_0.2": 0.01341216741870235,
+        "count_ci_lt_0": 0,
+        "frac_ci_lt_0": 0.0,
+        "count_ci_eq_0": 19994,
+        "frac_ci_eq_0": 0.6221876458689902,
+        "count_ci_eq_-1": 0,
+        "frac_ci_eq_-1": 0.0,
+        "ci_mean": 0.02478260463668897,
+        "ci_median": 0.0,
+        "ci_min": 0.0,
+        "ci_max": 0.543,
+        "iq_mean": 94116.75294930761,
+        "iq_median": 96027.43,
+        "iq_p5": 69000.33959999999,
+        "iq_p95": 112465.1567,
+        "iq_min": 12441.214,
+        "iq_max": 131285.406,
+        "fit_mean_deg": 3.455511965147036,
+        "fit_median_deg": 1.987,
+        "fit_mean_deg_ci_ge_0.1": 1.5581803108808292,
+        "fit_mean_deg_excl_4pi": 1.9596069982739683,
+        "sem_signal_mean": 1.0
+      },
+      "cleanup_diagnostics": {
+        "n_inrow_pairs_both_ci_gt_0": 6163,
+        "frac_pairs_identical_ci": 0.46941424630861595,
+        "frac_pairs_identical_euler": 0.003082914165179296,
+        "n_distinct_ci_values": 15,
+        "top5_ci_values": [
+          [
+            0.0,
+            19994,
+            0.6221876458689902
+          ],
+          [
+            0.029,
+            5134,
+            0.15976349774389295
+          ],
+          [
+            0.086,
+            4292,
+            0.1335615372646647
+          ],
+          [
+            0.057,
+            1750,
+            0.05445775634043878
+          ],
+          [
+            0.114,
+            351,
+            0.010922669985996577
+          ]
+        ],
+        "n_euler_4pi_sentinel": 270
+      },
+      "iq_trend_along_y": {
+        "pearson_r_iq_vs_y": -0.32230097808933184,
+        "iq_mean_first_10pct_rows": 94494.59509177394,
+        "iq_mean_last_10pct_rows": 85410.72281892964,
+        "rows_per_10pct": 19,
+        "profile_10_row_segments": [
+          {
+            "segment": 0,
+            "y_range_um": [
+              0.0,
+              49.36345
+            ],
+            "n": 3330,
+            "frac_ci_ge_0.1": 0.011711711711711712,
+            "ci_mean": 0.017843243243243247,
+            "iq_mean": 94631.5854948949
+          },
+          {
+            "segment": 1,
+            "y_range_um": [
+              51.96152,
+              98.7269
+            ],
+            "n": 3164,
+            "frac_ci_ge_0.1": 0.0022123893805309734,
+            "ci_mean": 0.018375158027812893,
+            "iq_mean": 98671.65196997472
+          },
+          {
+            "segment": 2,
+            "y_range_um": [
+              101.32497,
+              148.09034
+            ],
+            "n": 3163,
+            "frac_ci_ge_0.1": 0.003161555485298767,
+            "ci_mean": 0.018811255137527665,
+            "iq_mean": 98737.84756718305
+          },
+          {
+            "segment": 3,
+            "y_range_um": [
+              150.68842,
+              200.05187
+            ],
+            "n": 3330,
+            "frac_ci_ge_0.1": 0.011111111111111112,
+            "ci_mean": 0.016815915915915917,
+            "iq_mean": 98967.11559849851
+          },
+          {
+            "segment": 4,
+            "y_range_um": [
+              202.64994,
+              249.41532
+            ],
+            "n": 3164,
+            "frac_ci_ge_0.1": 0.04013906447534766,
+            "ci_mean": 0.029374841972187107,
+            "iq_mean": 98290.43492383059
+          },
+          {
+            "segment": 5,
+            "y_range_um": [
+              252.01339,
+              298.77876
+            ],
+            "n": 3163,
+            "frac_ci_ge_0.1": 0.023079355042681,
+            "ci_mean": 0.024983243755927913,
+            "iq_mean": 97861.74712741068
+          },
+          {
+            "segment": 6,
+            "y_range_um": [
+              301.37684,
+              350.74029
+            ],
+            "n": 3330,
+            "frac_ci_ge_0.1": 0.04864864864864865,
+            "ci_mean": 0.02912042042042042,
+            "iq_mean": 94964.60761141141
+          },
+          {
+            "segment": 7,
+            "y_range_um": [
+              353.33836,
+              400.10374
+            ],
+            "n": 3164,
+            "frac_ci_ge_0.1": 0.0632111251580278,
+            "ci_mean": 0.03322692793931732,
+            "iq_mean": 88577.28851896332
+          },
+          {
+            "segment": 8,
+            "y_range_um": [
+              402.70181,
+              449.46718
+            ],
+            "n": 3163,
+            "frac_ci_ge_0.1": 0.03951944356623459,
+            "ci_mean": 0.026923806512804297,
+            "iq_mean": 84729.36478343346
+          },
+          {
+            "segment": 9,
+            "y_range_um": [
+              452.06526,
+              498.83063
+            ],
+            "n": 3164,
+            "frac_ci_ge_0.1": 0.05847029077117573,
+            "ci_mean": 0.032904551201011385,
+            "iq_mean": 85409.59399620733
+          }
+        ]
+      },
+      "box_path": "200303_Ni4N5_034_specialHolder1stTry/reg1_otherSide.ang",
+      "provenance": {
+        "box_path": "200303_Ni4N5_034_specialHolder1stTry/reg1_otherSide.ang",
+        "file_id": "628645257908",
+        "folder_id": "105824749679",
+        "listed_size": 2939949,
+        "downloaded_size": 2939949,
+        "sha256": "b868785dc843f990d01cbba35638c04b66737ad6fac5cec618559d4d4c16f76c",
+        "listing_page": 1,
+        "shared_link": "https://byu.box.com/s/myzj1xxrty9phulplxjqhrgzeqg0y32u",
+        "fetched_utc": "2026-12-11T15:59:54Z"
+      }
+    },
+    {
+      "file": "/tmp/ebsd/data/200423_Ni4N5_069_s2/Scan1.ang",
+      "header": {
+        "n_header_lines": 99,
+        "phases": [
+          {
+            "MaterialName": "Nickel",
+            "Formula": "Ni",
+            "Symmetry": "43",
+            "LatticeConstants": "3.560 3.560 3.560  90.000  90.000  90.000",
+            "NumberFamilies": "69",
+            "hkl_used_for_indexing": [
+              "1 -1 -1",
+              "0 -2 0",
+              "0 -2 2",
+              "1 -3 -1"
+            ],
+            "n_hkl_lines": 69
+          }
+        ],
+        "pattern_center_xyz_star": [
+          "0.449066",
+          "0.335491",
+          "0.674082"
+        ],
+        "working_distance_mm": "27.000000",
+        "sem_voltage_kV": "20.000000",
+        "interplanar_tolerance": "3.000000",
+        "ci_calc_method": "0",
+        "use_band_widths": "0",
+        "operator": "hrsem",
+        "sampleid": null,
+        "scanid": null,
+        "processing_hint_lines": []
+      },
+      "columns_assumed": [
+        "phi1",
+        "Phi",
+        "phi2",
+        "x",
+        "y",
+        "IQ",
+        "CI",
+        "phase",
+        "sem_signal",
+        "fit"
+      ],
+      "n_columns": 10,
+      "n_malformed_rows": 0,
+      "grid": {
+        "grid": "SqrGrid",
+        "grid_from_header": true,
+        "xstep_um": 5.0,
+        "ystep_um": 5.0,
+        "ncols_odd": 575,
+        "ncols_even": 575,
+        "nrows": 539,
+        "n_points": 309925,
+        "n_expected_full_grid": 309925,
+        "complete_rows": 539,
+        "row_major_order": true,
+        "fraction_points_on_grid": 1.0,
+        "n_within_row_out_of_order_steps": 70,
+        "n_unique_xy": 309925,
+        "even_row_x_offset_um": 0.0,
+        "hex_ystep_over_xstep": 1.0,
+        "x_range_um": [
+          0.0,
+          2870.0
+        ],
+        "y_range_um": [
+          0.0,
+          2690.0
+        ],
+        "dims_from_header": {},
+        "header_matches_inferred": {},
+        "cell_area_um2": 25.0,
+        "mapped_area_mm2": 7.748125,
+        "bbox_area_mm2": 7.748125
+      },
+      "sanity": {
+        "n_euler_4pi_sentinel": 1933,
+        "sentinel_ci_values": [
+          0.0
+        ],
+        "sentinel_fit_values": [
+          180.0
+        ],
+        "euler_within_bounds_excl_sentinel": true,
+        "ci_quantum_denominator": 35,
+        "phi1_range": [
+          1e-05,
+          12.56637
+        ],
+        "Phi_range": [
+          0.00628,
+          12.56637
+        ],
+        "phi2_range": [
+          0.0,
+          12.56637
+        ],
+        "euler_within_bounds": false,
+        "ci_within_minus1_1": true,
+        "iq_nonnegative": true,
+        "phase_ids": {
+          "0": 309925
+        },
+        "sem_signal_distinct_values": [
+          1.0
+        ],
+        "fit_range_deg": [
+          0.34,
+          180.0
+        ]
+      },
+      "quality_all_points": {
+        "n": 309925,
+        "count_unindexed_4pi": 1933,
+        "frac_unindexed_4pi": 0.006236992820843753,
+        "count_ci_ge_0.1": 184920,
+        "frac_ci_ge_0.1": 0.5966604823747681,
+        "count_ci_ge_0.2": 158539,
+        "frac_ci_ge_0.2": 0.5115398886827458,
+        "count_ci_lt_0": 0,
+        "frac_ci_lt_0": 0.0,
+        "count_ci_eq_0": 74551,
+        "frac_ci_eq_0": 0.24054529321610066,
+        "count_ci_eq_-1": 0,
+        "frac_ci_eq_-1": 0.0,
+        "ci_mean": 0.26195343389529724,
+        "ci_median": 0.2,
+        "ci_min": 0.0,
+        "ci_max": 0.971,
+        "iq_mean": 17759.502769631363,
+        "iq_median": 19096.293,
+        "iq_p5": 7990.6222,
+        "iq_p95": 27346.9712,
+        "iq_min": 1090.906,
+        "iq_max": 39122.652,
+        "fit_mean_deg": 2.7144478825522302,
+        "fit_median_deg": 1.567,
+        "fit_mean_deg_ci_ge_0.1": 1.3203419046073979,
+        "fit_mean_deg_excl_4pi": 1.6017794618042027,
+        "sem_signal_mean": 1.0
+      },
+      "cleanup_diagnostics": {
+        "n_inrow_pairs_both_ci_gt_0": 207946,
+        "frac_pairs_identical_ci": 0.09055235493830129,
+        "frac_pairs_identical_euler": 1.9235763130812806e-05,
+        "n_distinct_ci_values": 35,
+        "top5_ci_values": [
+          [
+            0.0,
+            74551,
+            0.24054529321610066
+          ],
+          [
+            0.029,
+            25624,
+            0.08267806727434057
+          ],
+          [
+            0.257,
+            15684,
+            0.050605791723804146
+          ],
+          [
+            0.086,
+            13971,
+            0.04507864806001452
+          ],
+          [
+            0.457,
+            13943,
+            0.04498830362184399
+          ]
+        ],
+        "n_euler_4pi_sentinel": 1933
+      },
+      "iq_trend_along_y": {
+        "pearson_r_iq_vs_y": -0.02235691333020642,
+        "iq_mean_first_10pct_rows": 13805.994409844137,
+        "iq_mean_last_10pct_rows": 12016.839515602956,
+        "rows_per_10pct": 53,
+        "profile_10_row_segments": [
+          {
+            "segment": 0,
+            "y_range_um": [
+              0.0,
+              265.0
+            ],
+            "n": 31050,
+            "frac_ci_ge_0.1": 0.26711755233494366,
+            "ci_mean": 0.13142760064412237,
+            "iq_mean": 13861.741238067634
+          },
+          {
+            "segment": 1,
+            "y_range_um": [
+              270.0,
+              535.0
+            ],
+            "n": 31050,
+            "frac_ci_ge_0.1": 0.654074074074074,
+            "ci_mean": 0.3003057004830918,
+            "iq_mean": 17512.54618547504
+          },
+          {
+            "segment": 2,
+            "y_range_um": [
+              540.0,
+              805.0
+            ],
+            "n": 31050,
+            "frac_ci_ge_0.1": 0.7522383252818036,
+            "ci_mean": 0.3468954911433172,
+            "iq_mean": 19095.46402982287
+          },
+          {
+            "segment": 3,
+            "y_range_um": [
+              810.0,
+              1075.0
+            ],
+            "n": 31050,
+            "frac_ci_ge_0.1": 0.720096618357488,
+            "ci_mean": 0.3291620289855072,
+            "iq_mean": 18462.301842286633
+          },
+          {
+            "segment": 4,
+            "y_range_um": [
+              1080.0,
+              1345.0
+            ],
+            "n": 31050,
+            "frac_ci_ge_0.1": 0.7212238325281803,
+            "ci_mean": 0.33422676328502415,
+            "iq_mean": 18982.740009758454
+          },
+          {
+            "segment": 5,
+            "y_range_um": [
+              1350.0,
+              1615.0
+            ],
+            "n": 31050,
+            "frac_ci_ge_0.1": 0.7730756843800322,
+            "ci_mean": 0.3493908212560386,
+            "iq_mean": 20148.885616006442
+          },
+          {
+            "segment": 6,
+            "y_range_um": [
+              1620.0,
+              1885.0
+            ],
+            "n": 31050,
+            "frac_ci_ge_0.1": 0.755330112721417,
+            "ci_mean": 0.3091793880837359,
+            "iq_mean": 20677.7472078905
+          },
+          {
+            "segment": 7,
+            "y_range_um": [
+              1890.0,
+              2155.0
+            ],
+            "n": 31050,
+            "frac_ci_ge_0.1": 0.6707246376811594,
+            "ci_mean": 0.2703264090177134,
+            "iq_mean": 19766.278450595815
+          },
+          {
+            "segment": 8,
+            "y_range_um": [
+              2160.0,
+              2425.0
+            ],
+            "n": 31050,
+            "frac_ci_ge_0.1": 0.49826086956521737,
+            "ci_mean": 0.18920821256038647,
+            "iq_mean": 16964.13798499195
+          },
+          {
+            "segment": 9,
+            "y_range_um": [
+              2430.0,
+              2690.0
+            ],
+            "n": 30475,
+            "frac_ci_ge_0.1": 0.1461197703035275,
+            "ci_mean": 0.05559038556193601,
+            "iq_mean": 12016.839515602955
+          }
+        ]
+      },
+      "iq_region": {
+        "region_geometry": {
+          "centroid_um": [
+            1482.2426888939463,
+            1322.657387915339
+          ],
+          "equivalent_circle_diameter_um": 2591.049492286777,
+          "frac_region_within_equivalent_circle": 0.8961794492489759,
+          "x_extent_um": [
+            5.0,
+            2870.0
+          ],
+          "y_extent_um": [
+            65.0,
+            2690.0
+          ],
+          "touches_map_edge": true
+        },
+        "criterion": "Otsu threshold T on per-point IQ (256-bin histogram); specimen region = points whose mean IQ over the 7x7 grid neighbourhood (NaN-aware box filter) is >= T",
+        "otsu_threshold_iq": 16541.3028125,
+        "otsu_effectiveness": 0.7846392313357168,
+        "k": 3,
+        "n_region": 210912,
+        "region_area_mm2": 5.2728,
+        "frac_region_points_with_pointwise_iq_below_T": 0.13493305264754968,
+        "inside_region": {
+          "n": 210912,
+          "count_unindexed_4pi": 63,
+          "frac_unindexed_4pi": 0.0002987027765134274,
+          "count_ci_ge_0.1": 177075,
+          "frac_ci_ge_0.1": 0.839568161128812,
+          "count_ci_ge_0.2": 152413,
+          "frac_ci_ge_0.2": 0.7226378774085874,
+          "count_ci_lt_0": 0,
+          "frac_ci_lt_0": 0.0,
+          "count_ci_eq_0": 9636,
+          "frac_ci_eq_0": 0.04568730086481566,
+          "count_ci_eq_-1": 0,
+          "frac_ci_eq_-1": 0.0,
+          "ci_mean": 0.3657701268775603,
+          "ci_median": 0.343,
+          "ci_min": 0.0,
+          "ci_max": 0.971,
+          "iq_mean": 21344.955167131317,
+          "iq_median": 21642.275,
+          "iq_p5": 13361.258000000002,
+          "iq_p95": 28079.412799999995,
+          "iq_min": 1090.906,
+          "iq_max": 39122.652,
+          "fit_mean_deg": 1.4548509994689727,
+          "fit_median_deg": 1.384,
+          "fit_mean_deg_ci_ge_0.1": 1.317541527601299,
+          "fit_mean_deg_excl_4pi": 1.4015031325735479,
+          "sem_signal_mean": 1.0
+        },
+        "outside_region": {
+          "n": 99013,
+          "count_unindexed_4pi": 1870,
+          "frac_unindexed_4pi": 0.018886408855402825,
+          "count_ci_ge_0.1": 7845,
+          "frac_ci_ge_0.1": 0.07923202003777281,
+          "count_ci_ge_0.2": 6126,
+          "frac_ci_ge_0.2": 0.06187066344823407,
+          "count_ci_lt_0": 0,
+          "frac_ci_lt_0": 0.0,
+          "count_ci_eq_0": 64915,
+          "frac_ci_eq_0": 0.6556209790633554,
+          "count_ci_eq_-1": 0,
+          "frac_ci_eq_-1": 0.0,
+          "ci_mean": 0.04080887358225688,
+          "ci_median": 0.0,
+          "ci_min": 0.0,
+          "ci_max": 0.971,
+          "iq_mean": 10121.970970155435,
+          "iq_median": 9438.643,
+          "iq_p5": 7319.1294,
+          "iq_p95": 16266.754399999993,
+          "iq_min": 1175.301,
+          "iq_max": 32851.645,
+          "fit_mean_deg": 5.397571288618667,
+          "fit_median_deg": 2.083,
+          "fit_mean_deg_ci_ge_0.1": 1.383551179094965,
+          "fit_mean_deg_excl_4pi": 2.0364794787066494,
+          "sem_signal_mean": 1.0
+        },
+        "pointwise_iq_ge_T": {
+          "n": 187109,
+          "count_unindexed_4pi": 7,
+          "frac_unindexed_4pi": 3.7411348465333044e-05,
+          "count_ci_ge_0.1": 166553,
+          "frac_ci_ge_0.1": 0.8901389029923734,
+          "count_ci_ge_0.2": 144942,
+          "frac_ci_ge_0.2": 0.774639381323186,
+          "count_ci_lt_0": 0,
+          "frac_ci_lt_0": 0.0,
+          "count_ci_eq_0": 3676,
+          "frac_ci_eq_0": 0.019646302422652036,
+          "count_ci_eq_-1": 0,
+          "frac_ci_eq_-1": 0.0,
+          "ci_mean": 0.392576209589063,
+          "ci_median": 0.371,
+          "ci_min": 0.0,
+          "ci_max": 0.971,
+          "iq_mean": 22470.22663083016,
+          "iq_median": 22245.438,
+          "iq_p5": 17440.2058,
+          "iq_p95": 28290.982000000004,
+          "iq_min": 16541.428,
+          "iq_max": 39122.652,
+          "fit_mean_deg": 1.3648628820633961,
+          "fit_median_deg": 1.352,
+          "fit_mean_deg_ci_ge_0.1": 1.3088715664082904,
+          "fit_mean_deg_excl_4pi": 1.3581796506718262,
+          "sem_signal_mean": 1.0
+        },
+        "sensitivity_window": {
+          "k=1": {
+            "window_points": "3x3",
+            "n": 201919,
+            "frac_ci_ge_0.1": 0.856803965946741,
+            "ci_mean": 0.37467013505415536
+          },
+          "k=2": {
+            "window_points": "5x5",
+            "n": 207892,
+            "frac_ci_ge_0.1": 0.8451215053970331,
+            "ci_mean": 0.36858360591076134
+          },
+          "k=5": {
+            "window_points": "11x11",
+            "n": 214081,
+            "frac_ci_ge_0.1": 0.8328296299064373,
+            "ci_mean": 0.3622898622484013
+          },
+          "k=8": {
+            "window_points": "17x17",
+            "n": 216086,
+            "frac_ci_ge_0.1": 0.8269716686874671,
+            "ci_mean": 0.3592709569338134
+          }
+        }
+      },
+      "box_path": "200423_Ni4N5_069_s2/Scan1.ang",
+      "provenance": {
+        "box_path": "200423_Ni4N5_069_s2/Scan1.ang",
+        "file_id": "656965041039",
+        "folder_id": "111268364991",
+        "listed_size": 28145303,
+        "downloaded_size": 28145303,
+        "sha256": "f6e12d4c42e87198623404ce791095e7d70c782f0ef2086ba2311460c1d5a663",
+        "listing_page": 1,
+        "shared_link": "https://byu.box.com/s/myzj1xxrty9phulplxjqhrgzeqg0y32u",
+        "fetched_utc": "2026-12-11T15:59:54Z"
+      }
+    },
+    {
+      "file": "/tmp/ebsd/data/200423_Ni4N5_069_s2/Scan1_as_is_export.ang",
+      "header": {
+        "n_header_lines": 95,
+        "phases": [
+          {
+            "Phase": "1",
+            "MaterialName": "Nickel",
+            "Formula": "Ni",
+            "Symmetry": "43",
+            "LatticeConstants": "3.560 3.560 3.560  90.000  90.000  90.000",
+            "NumberFamilies": "69",
+            "hkl_used_for_indexing": [
+              "1 -1 -1",
+              "0 -2 0",
+              "0 -2 2",
+              "1 -3 -1"
+            ],
+            "n_hkl_lines": 69
+          }
+        ],
+        "pattern_center_xyz_star": [
+          "0.449066",
+          "0.335491",
+          "0.674082"
+        ],
+        "working_distance_mm": "27.000000",
+        "sem_voltage_kV": null,
+        "interplanar_tolerance": null,
+        "ci_calc_method": null,
+        "use_band_widths": null,
+        "operator": "hrsem",
+        "sampleid": "",
+        "scanid": "",
+        "processing_hint_lines": [
+          "# TEM_PIXperUM          1.000000"
+        ]
+      },
+      "columns_assumed": [
+        "phi1",
+        "Phi",
+        "phi2",
+        "x",
+        "y",
+        "IQ",
+        "CI",
+        "phase",
+        "sem_signal",
+        "fit",
+        "extra11",
+        "extra12",
+        "extra13",
+        "extra14"
+      ],
+      "n_columns": 14,
+      "n_malformed_rows": 0,
+      "grid": {
+        "grid": "SqrGrid",
+        "grid_from_header": true,
+        "xstep_um": 5.0,
+        "ystep_um": 5.0,
+        "ncols_odd": 575,
+        "ncols_even": 575,
+        "nrows": 539,
+        "n_points": 309925,
+        "n_expected_full_grid": 309925,
+        "complete_rows": 539,
+        "row_major_order": true,
+        "fraction_points_on_grid": 1.0,
+        "n_within_row_out_of_order_steps": 0,
+        "n_unique_xy": 309925,
+        "even_row_x_offset_um": 0.0,
+        "hex_ystep_over_xstep": 1.0,
+        "x_range_um": [
+          0.0,
+          2870.0
+        ],
+        "y_range_um": [
+          0.0,
+          2690.0
+        ],
+        "dims_from_header": {
+          "XSTEP": "5.000000",
+          "YSTEP": "5.000000",
+          "NCOLS_ODD": "575",
+          "NCOLS_EVEN": "575",
+          "NROWS": "539"
+        },
+        "header_matches_inferred": {
+          "XSTEP": true,
+          "YSTEP": true,
+          "NCOLS_ODD": true,
+          "NCOLS_EVEN": true,
+          "NROWS": true
+        },
+        "cell_area_um2": 25.0,
+        "mapped_area_mm2": 7.748125,
+        "bbox_area_mm2": 7.748125
+      },
+      "sanity": {
+        "n_euler_4pi_sentinel": 1933,
+        "sentinel_ci_values": [
+          -1.0
+        ],
+        "sentinel_fit_values": [
+          180.0
+        ],
+        "euler_within_bounds_excl_sentinel": true,
+        "ci_quantum_denominator": 35,
+        "phi1_range": [
+          1e-05,
+          12.56637
+        ],
+        "Phi_range": [
+          0.00628,
+          12.56637
+        ],
+        "phi2_range": [
+          0.0,
+          12.56637
+        ],
+        "euler_within_bounds": false,
+        "ci_within_minus1_1": true,
+        "iq_nonnegative": true,
+        "phase_ids": {
+          "0": 309925
+        },
+        "sem_signal_distinct_values": [
+          1.0
+        ],
+        "fit_range_deg": [
+          0.34,
+          180.0
+        ],
+        "extra11_all_zero": true,
+        "extra11_range": [
+          0.0,
+          0.0
+        ],
+        "extra12_all_zero": true,
+        "extra12_range": [
+          0.0,
+          0.0
+        ],
+        "extra13_all_zero": true,
+        "extra13_range": [
+          0.0,
+          0.0
+        ],
+        "extra14_all_zero": true,
+        "extra14_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "quality_all_points": {
+        "n": 309925,
+        "count_unindexed_4pi": 1933,
+        "frac_unindexed_4pi": 0.006236992820843753,
+        "count_ci_ge_0.1": 184920,
+        "frac_ci_ge_0.1": 0.5966604823747681,
+        "count_ci_ge_0.2": 158539,
+        "frac_ci_ge_0.2": 0.5115398886827458,
+        "count_ci_lt_0": 1933,
+        "frac_ci_lt_0": 0.006236992820843753,
+        "count_ci_eq_0": 72618,
+        "frac_ci_eq_0": 0.2343083003952569,
+        "count_ci_eq_-1": 1933,
+        "frac_ci_eq_-1": 0.006236992820843753,
+        "ci_mean": 0.2557164410744535,
+        "ci_median": 0.2,
+        "ci_min": -1.0,
+        "ci_max": 0.971,
+        "iq_mean": 17759.50288198758,
+        "iq_median": 19096.3,
+        "iq_p5": 7990.62,
+        "iq_p95": 27346.96,
+        "iq_min": 1090.9,
+        "iq_max": 39122.7,
+        "fit_mean_deg": 2.7144478825522302,
+        "fit_median_deg": 1.567,
+        "fit_mean_deg_ci_ge_0.1": 1.3203419046073979,
+        "fit_mean_deg_excl_4pi": 1.6017794618042027,
+        "sem_signal_mean": 1.0
+      },
+      "cleanup_diagnostics": {
+        "n_inrow_pairs_both_ci_gt_0": 208069,
+        "frac_pairs_identical_ci": 0.09054688588881572,
+        "frac_pairs_identical_euler": 1.9224391908453445e-05,
+        "n_distinct_ci_values": 36,
+        "top5_ci_values": [
+          [
+            0.0,
+            72618,
+            0.2343083003952569
+          ],
+          [
+            0.029,
+            25624,
+            0.08267806727434057
+          ],
+          [
+            0.257,
+            15684,
+            0.050605791723804146
+          ],
+          [
+            0.086,
+            13971,
+            0.04507864806001452
+          ],
+          [
+            0.457,
+            13943,
+            0.04498830362184399
+          ]
+        ],
+        "n_euler_4pi_sentinel": 1933
+      },
+      "iq_trend_along_y": {
+        "pearson_r_iq_vs_y": -0.022356915934584977,
+        "iq_mean_first_10pct_rows": 13805.994493847415,
+        "iq_mean_last_10pct_rows": 12016.839822805574,
+        "rows_per_10pct": 53,
+        "profile_10_row_segments": [
+          {
+            "segment": 0,
+            "y_range_um": [
+              0.0,
+              265.0
+            ],
+            "n": 31050,
+            "frac_ci_ge_0.1": 0.26711755233494366,
+            "ci_mean": 0.11439056360708534,
+            "iq_mean": 13861.741336553945
+          },
+          {
+            "segment": 1,
+            "y_range_um": [
+              270.0,
+              535.0
+            ],
+            "n": 31050,
+            "frac_ci_ge_0.1": 0.654074074074074,
+            "ci_mean": 0.29547478260869564,
+            "iq_mean": 17512.546428341382
+          },
+          {
+            "segment": 2,
+            "y_range_um": [
+              540.0,
+              805.0
+            ],
+            "n": 31050,
+            "frac_ci_ge_0.1": 0.7522383252818036,
+            "ci_mean": 0.34393252818035425,
+            "iq_mean": 19095.46433816425
+          },
+          {
+            "segment": 3,
+            "y_range_um": [
+              810.0,
+              1075.0
+            ],
+            "n": 31050,
+            "frac_ci_ge_0.1": 0.720096618357488,
+            "ci_mean": 0.3252006763285024,
+            "iq_mean": 18462.301893719807
+          },
+          {
+            "segment": 4,
+            "y_range_um": [
+              1080.0,
+              1345.0
+            ],
+            "n": 31050,
+            "frac_ci_ge_0.1": 0.7212238325281803,
+            "ci_mean": 0.33026541062801934,
+            "iq_mean": 18982.740022544283
+          },
+          {
+            "segment": 5,
+            "y_range_um": [
+              1350.0,
+              1615.0
+            ],
+            "n": 31050,
+            "frac_ci_ge_0.1": 0.7730756843800322,
+            "ci_mean": 0.34726521739130434,
+            "iq_mean": 20148.88574879227
+          },
+          {
+            "segment": 6,
+            "y_range_um": [
+              1620.0,
+              1885.0
+            ],
+            "n": 31050,
+            "frac_ci_ge_0.1": 0.755330112721417,
+            "ci_mean": 0.30731143317230275,
+            "iq_mean": 20677.74712721417
+          },
+          {
+            "segment": 7,
+            "y_range_um": [
+              1890.0,
+              2155.0
+            ],
+            "n": 31050,
+            "frac_ci_ge_0.1": 0.6707246376811594,
+            "ci_mean": 0.26688035426731077,
+            "iq_mean": 19766.278444444444
+          },
+          {
+            "segment": 8,
+            "y_range_um": [
+              2160.0,
+              2425.0
+            ],
+            "n": 31050,
+            "frac_ci_ge_0.1": 0.49826086956521737,
+            "ci_mean": 0.1819296296296296,
+            "iq_mean": 16964.13804508857
+          },
+          {
+            "segment": 9,
+            "y_range_um": [
+              2430.0,
+              2690.0
+            ],
+            "n": 30475,
+            "frac_ci_ge_0.1": 0.1461197703035275,
+            "ci_mean": 0.040528859721082854,
+            "iq_mean": 12016.839822805578
+          }
+        ]
+      },
+      "iq_region": {
+        "region_geometry": {
+          "centroid_um": [
+            1482.2426888939463,
+            1322.657387915339
+          ],
+          "equivalent_circle_diameter_um": 2591.049492286777,
+          "frac_region_within_equivalent_circle": 0.8961794492489759,
+          "x_extent_um": [
+            5.0,
+            2870.0
+          ],
+          "y_extent_um": [
+            65.0,
+            2690.0
+          ],
+          "touches_map_edge": true
+        },
+        "criterion": "Otsu threshold T on per-point IQ (256-bin histogram); specimen region = points whose mean IQ over the 7x7 grid neighbourhood (NaN-aware box filter) is >= T",
+        "otsu_threshold_iq": 16541.31875,
+        "otsu_effectiveness": 0.7846386080985581,
+        "k": 3,
+        "n_region": 210912,
+        "region_area_mm2": 5.2728,
+        "frac_region_points_with_pointwise_iq_below_T": 0.13493305264754968,
+        "inside_region": {
+          "n": 210912,
+          "count_unindexed_4pi": 63,
+          "frac_unindexed_4pi": 0.0002987027765134274,
+          "count_ci_ge_0.1": 177075,
+          "frac_ci_ge_0.1": 0.839568161128812,
+          "count_ci_ge_0.2": 152413,
+          "frac_ci_ge_0.2": 0.7226378774085874,
+          "count_ci_lt_0": 63,
+          "frac_ci_lt_0": 0.0002987027765134274,
+          "count_ci_eq_0": 9573,
+          "frac_ci_eq_0": 0.04538859808830223,
+          "count_ci_eq_-1": 63,
+          "frac_ci_eq_-1": 0.0002987027765134274,
+          "ci_mean": 0.3654714241010468,
+          "ci_median": 0.343,
+          "ci_min": -1.0,
+          "ci_max": 0.971,
+          "iq_mean": 21344.955265703233,
+          "iq_median": 21642.3,
+          "iq_p5": 13361.285000000002,
+          "iq_p95": 28079.389999999996,
+          "iq_min": 1090.9,
+          "iq_max": 39122.7,
+          "fit_mean_deg": 1.4548509994689727,
+          "fit_median_deg": 1.384,
+          "fit_mean_deg_ci_ge_0.1": 1.317541527601299,
+          "fit_mean_deg_excl_4pi": 1.4015031325735479,
+          "sem_signal_mean": 1.0
+        },
+        "outside_region": {
+          "n": 99013,
+          "count_unindexed_4pi": 1870,
+          "frac_unindexed_4pi": 0.018886408855402825,
+          "count_ci_ge_0.1": 7845,
+          "frac_ci_ge_0.1": 0.07923202003777281,
+          "count_ci_ge_0.2": 6126,
+          "frac_ci_ge_0.2": 0.06187066344823407,
+          "count_ci_lt_0": 1870,
+          "frac_ci_lt_0": 0.018886408855402825,
+          "count_ci_eq_0": 63045,
+          "frac_ci_eq_0": 0.6367345702079525,
+          "count_ci_eq_-1": 1870,
+          "frac_ci_eq_-1": 0.018886408855402825,
+          "ci_mean": 0.02192246472685405,
+          "ci_median": 0.0,
+          "ci_min": -1.0,
+          "ci_max": 0.971,
+          "iq_mean": 10121.971111874198,
+          "iq_median": 9438.6,
+          "iq_p5": 7319.16,
+          "iq_p95": 16266.759999999993,
+          "iq_min": 1175.3,
+          "iq_max": 32851.6,
+          "fit_mean_deg": 5.397571288618667,
+          "fit_median_deg": 2.083,
+          "fit_mean_deg_ci_ge_0.1": 1.383551179094965,
+          "fit_mean_deg_excl_4pi": 2.0364794787066494,
+          "sem_signal_mean": 1.0
+        },
+        "pointwise_iq_ge_T": {
+          "n": 187109,
+          "count_unindexed_4pi": 7,
+          "frac_unindexed_4pi": 3.7411348465333044e-05,
+          "count_ci_ge_0.1": 166553,
+          "frac_ci_ge_0.1": 0.8901389029923734,
+          "count_ci_ge_0.2": 144942,
+          "frac_ci_ge_0.2": 0.774639381323186,
+          "count_ci_lt_0": 7,
+          "frac_ci_lt_0": 3.7411348465333044e-05,
+          "count_ci_eq_0": 3669,
+          "frac_ci_eq_0": 0.019608891074186705,
+          "count_ci_eq_-1": 7,
+          "frac_ci_eq_-1": 3.7411348465333044e-05,
+          "ci_mean": 0.3925387982405977,
+          "ci_median": 0.371,
+          "ci_min": -1.0,
+          "ci_max": 0.971,
+          "iq_mean": 22470.226749114154,
+          "iq_median": 22245.4,
+          "iq_p5": 17440.18,
+          "iq_p95": 28290.960000000003,
+          "iq_min": 16541.4,
+          "iq_max": 39122.7,
+          "fit_mean_deg": 1.3648628820633961,
+          "fit_median_deg": 1.352,
+          "fit_mean_deg_ci_ge_0.1": 1.3088715664082904,
+          "fit_mean_deg_excl_4pi": 1.3581796506718262,
+          "sem_signal_mean": 1.0
+        },
+        "sensitivity_window": {
+          "k=1": {
+            "window_points": "3x3",
+            "n": 201919,
+            "frac_ci_ge_0.1": 0.856803965946741,
+            "ci_mean": 0.3745067031829595
+          },
+          "k=2": {
+            "window_points": "5x5",
+            "n": 207892,
+            "frac_ci_ge_0.1": 0.8451215053970331,
+            "ci_mean": 0.36832385565582126
+          },
+          "k=5": {
+            "window_points": "11x11",
+            "n": 214081,
+            "frac_ci_ge_0.1": 0.8328296299064373,
+            "ci_mean": 0.3619208430453894
+          },
+          "k=8": {
+            "window_points": "17x17",
+            "n": 216086,
+            "frac_ci_ge_0.1": 0.8269716686874671,
+            "ci_mean": 0.35874801699323416
+          }
+        }
+      },
+      "box_path": "200423_Ni4N5_069_s2/Scan1_as_is_export.ang",
+      "provenance": {
+        "box_path": "200423_Ni4N5_069_s2/Scan1_as_is_export.ang",
+        "file_id": "657808871847",
+        "folder_id": "111268364991",
+        "listed_size": 40231781,
+        "downloaded_size": 40231781,
+        "sha256": "c50ba24ac6091f5177fe85c71690137640c6f4d4ee064f4237a38091d01add85",
+        "listing_page": 1,
+        "shared_link": "https://byu.box.com/s/myzj1xxrty9phulplxjqhrgzeqg0y32u",
+        "fetched_utc": "2026-12-11T15:59:54Z"
+      }
+    },
+    {
+      "file": "/tmp/ebsd/data/200423_Ni4N5_069/Scan4_lowQualityRegion.ang",
+      "header": {
+        "n_header_lines": 99,
+        "phases": [
+          {
+            "MaterialName": "Nickel",
+            "Formula": "Ni",
+            "Symmetry": "43",
+            "LatticeConstants": "3.560 3.560 3.560  90.000  90.000  90.000",
+            "NumberFamilies": "69",
+            "hkl_used_for_indexing": [
+              "1 -1 -1",
+              "0 -2 0",
+              "0 -2 2",
+              "1 -3 -1"
+            ],
+            "n_hkl_lines": 69
+          }
+        ],
+        "pattern_center_xyz_star": [
+          "0.520436",
+          "0.358619",
+          "0.681444"
+        ],
+        "working_distance_mm": "25.000000",
+        "sem_voltage_kV": "20.000000",
+        "interplanar_tolerance": "3.000000",
+        "ci_calc_method": "0",
+        "use_band_widths": "0",
+        "operator": "hrsem",
+        "sampleid": null,
+        "scanid": null,
+        "processing_hint_lines": []
+      },
+      "columns_assumed": [
+        "phi1",
+        "Phi",
+        "phi2",
+        "x",
+        "y",
+        "IQ",
+        "CI",
+        "phase",
+        "sem_signal",
+        "fit"
+      ],
+      "n_columns": 10,
+      "n_malformed_rows": 0,
+      "grid": {
+        "grid": "HexGrid",
+        "grid_from_header": true,
+        "xstep_um": 1.0,
+        "ystep_um": 0.8660253992395437,
+        "ncols_odd": 103,
+        "ncols_even": 102,
+        "nrows": 264,
+        "n_points": 27060,
+        "n_expected_full_grid": 27060,
+        "complete_rows": 264,
+        "row_major_order": true,
+        "fraction_points_on_grid": 1.0,
+        "n_within_row_out_of_order_steps": 7,
+        "n_unique_xy": 27060,
+        "even_row_x_offset_um": 0.5,
+        "hex_ystep_over_xstep": 0.8660253992395437,
+        "x_range_um": [
+          0.0,
+          102.0
+        ],
+        "y_range_um": [
+          0.0,
+          227.76468
+        ],
+        "dims_from_header": {},
+        "header_matches_inferred": {},
+        "cell_area_um2": 0.8660253992395437,
+        "mapped_area_mm2": 0.02343464730342205,
+        "bbox_area_mm2": 0.02354896265612167
+      },
+      "sanity": {
+        "n_euler_4pi_sentinel": 203,
+        "sentinel_ci_values": [
+          0.0
+        ],
+        "sentinel_fit_values": [
+          180.0
+        ],
+        "euler_within_bounds_excl_sentinel": true,
+        "ci_quantum_denominator": 35,
+        "phi1_range": [
+          6e-05,
+          12.56637
+        ],
+        "Phi_range": [
+          0.02025,
+          12.56637
+        ],
+        "phi2_range": [
+          0.00015,
+          12.56637
+        ],
+        "euler_within_bounds": false,
+        "ci_within_minus1_1": true,
+        "iq_nonnegative": true,
+        "phase_ids": {
+          "0": 27060
+        },
+        "sem_signal_distinct_values": [
+          1.0
+        ],
+        "fit_range_deg": [
+          0.262,
+          180.0
+        ]
+      },
+      "quality_all_points": {
+        "n": 27060,
+        "count_unindexed_4pi": 203,
+        "frac_unindexed_4pi": 0.0075018477457501846,
+        "count_ci_ge_0.1": 14192,
+        "frac_ci_ge_0.1": 0.5244641537324464,
+        "count_ci_ge_0.2": 13814,
+        "frac_ci_ge_0.2": 0.5104951958610495,
+        "count_ci_lt_0": 0,
+        "frac_ci_lt_0": 0.0,
+        "count_ci_eq_0": 9083,
+        "frac_ci_eq_0": 0.3356614929785661,
+        "count_ci_eq_-1": 0,
+        "frac_ci_eq_-1": 0.0,
+        "ci_mean": 0.3987611973392461,
+        "ci_median": 0.229,
+        "ci_min": 0.0,
+        "ci_max": 0.971,
+        "iq_mean": 72049.57798780488,
+        "iq_median": 66182.109,
+        "iq_p5": 34568.542550000006,
+        "iq_p95": 121472.25004999999,
+        "iq_min": 4332.823,
+        "iq_max": 155972.5,
+        "fit_mean_deg": 2.786527716186253,
+        "fit_median_deg": 1.435,
+        "fit_mean_deg_ci_ge_0.1": 0.8598080608793687,
+        "fit_mean_deg_excl_4pi": 1.4470506758014672,
+        "sem_signal_mean": 1.0
+      },
+      "cleanup_diagnostics": {
+        "n_inrow_pairs_both_ci_gt_0": 15120,
+        "frac_pairs_identical_ci": 0.1458994708994709,
+        "frac_pairs_identical_euler": 6.613756613756614e-05,
+        "n_distinct_ci_values": 35,
+        "top5_ci_values": [
+          [
+            0.0,
+            9083,
+            0.3356614929785661
+          ],
+          [
+            0.029,
+            2507,
+            0.0926459719142646
+          ],
+          [
+            0.886,
+            2163,
+            0.07993348115299335
+          ],
+          [
+            0.943,
+            2160,
+            0.07982261640798226
+          ],
+          [
+            0.971,
+            2032,
+            0.07509238728750924
+          ]
+        ],
+        "n_euler_4pi_sentinel": 203
+      },
+      "iq_trend_along_y": {
+        "pearson_r_iq_vs_y": 0.3059130582795465,
+        "iq_mean_first_10pct_rows": 94899.45839564572,
+        "iq_mean_last_10pct_rows": 96561.87458111848,
+        "rows_per_10pct": 26,
+        "profile_10_row_segments": [
+          {
+            "segment": 0,
+            "y_range_um": [
+              0.0,
+              22.51666
+            ],
+            "n": 2768,
+            "frac_ci_ge_0.1": 0.8908959537572254,
+            "ci_mean": 0.6397633670520231,
+            "iq_mean": 95092.68921784683
+          },
+          {
+            "segment": 1,
+            "y_range_um": [
+              23.38269,
+              45.03332
+            ],
+            "n": 2665,
+            "frac_ci_ge_0.1": 0.6105065666041276,
+            "ci_mean": 0.4369189493433395,
+            "iq_mean": 75358.20184953096
+          },
+          {
+            "segment": 2,
+            "y_range_um": [
+              45.89935,
+              68.41601
+            ],
+            "n": 2767,
+            "frac_ci_ge_0.1": 0.012287676183592338,
+            "ci_mean": 0.01601590169859053,
+            "iq_mean": 41172.59273473076
+          },
+          {
+            "segment": 3,
+            "y_range_um": [
+              69.28203,
+              90.93267
+            ],
+            "n": 2665,
+            "frac_ci_ge_0.1": 0.004127579737335835,
+            "ci_mean": 0.011735834896810507,
+            "iq_mean": 40944.73114221389
+          },
+          {
+            "segment": 4,
+            "y_range_um": [
+              91.79869,
+              113.44933
+            ],
+            "n": 2665,
+            "frac_ci_ge_0.1": 0.00525328330206379,
+            "ci_mean": 0.012028142589118199,
+            "iq_mean": 40426.87654596623
+          },
+          {
+            "segment": 5,
+            "y_range_um": [
+              114.31535,
+              136.83201
+            ],
+            "n": 2768,
+            "frac_ci_ge_0.1": 0.19797687861271676,
+            "ci_mean": 0.10034754335260115,
+            "iq_mean": 50617.95576119942
+          },
+          {
+            "segment": 6,
+            "y_range_um": [
+              137.69804,
+              159.34867
+            ],
+            "n": 2665,
+            "frac_ci_ge_0.1": 0.8101313320825516,
+            "ci_mean": 0.5917737335834897,
+            "iq_mean": 86971.42137035647
+          },
+          {
+            "segment": 7,
+            "y_range_um": [
+              160.2147,
+              182.73136
+            ],
+            "n": 2767,
+            "frac_ci_ge_0.1": 0.9118178532706903,
+            "ci_mean": 0.731880737260571,
+            "iq_mean": 97700.30697723167
+          },
+          {
+            "segment": 8,
+            "y_range_um": [
+              183.59739,
+              205.24802
+            ],
+            "n": 2665,
+            "frac_ci_ge_0.1": 0.8690431519699813,
+            "ci_mean": 0.7060307692307692,
+            "iq_mean": 95784.95338986866
+          },
+          {
+            "segment": 9,
+            "y_range_um": [
+              206.11405,
+              227.76468
+            ],
+            "n": 2665,
+            "frac_ci_ge_0.1": 0.9358348968105066,
+            "ci_mean": 0.7452352720450282,
+            "iq_mean": 96563.79752007504
+          }
+        ]
+      },
+      "iq_region": {
+        "region_geometry": {
+          "centroid_um": [
+            51.31665946413138,
+            133.3507588562374
+          ],
+          "equivalent_circle_diameter_um": 123.73075885861698,
+          "frac_region_within_equivalent_circle": 0.3965715932008067,
+          "x_extent_um": [
+            0.0,
+            102.0
+          ],
+          "y_extent_um": [
+            0.0,
+            227.76468
+          ],
+          "touches_map_edge": true
+        },
+        "criterion": "Otsu threshold T on per-point IQ (256-bin histogram); specimen region = points whose mean IQ over the 7x7 grid neighbourhood (NaN-aware box filter) is >= T",
+        "otsu_threshold_iq": 73636.89412890625,
+        "otsu_effectiveness": 0.8673804566130373,
+        "k": 3,
+        "n_region": 13884,
+        "region_area_mm2": 0.012023896643041824,
+        "frac_region_points_with_pointwise_iq_below_T": 0.10652549697493517,
+        "inside_region": {
+          "n": 13884,
+          "count_unindexed_4pi": 3,
+          "frac_unindexed_4pi": 0.000216076058772688,
+          "count_ci_ge_0.1": 13250,
+          "frac_ci_ge_0.1": 0.9543359262460386,
+          "count_ci_ge_0.2": 13025,
+          "frac_ci_ge_0.2": 0.938130221838087,
+          "count_ci_lt_0": 0,
+          "frac_ci_lt_0": 0.0,
+          "count_ci_eq_0": 241,
+          "frac_ci_eq_0": 0.017358110054739268,
+          "count_ci_eq_-1": 0,
+          "frac_ci_eq_-1": 0.0,
+          "ci_mean": 0.7318020743301642,
+          "ci_median": 0.886,
+          "ci_min": 0.0,
+          "ci_max": 0.971,
+          "iq_mean": 99772.05069648515,
+          "iq_median": 103812.04699999999,
+          "iq_p5": 59907.18985,
+          "iq_p95": 125366.64249999999,
+          "iq_min": 6088.456,
+          "iq_max": 155972.5,
+          "fit_mean_deg": 0.9255091472198214,
+          "fit_median_deg": 0.802,
+          "fit_mean_deg_ci_ge_0.1": 0.8373212830188679,
+          "fit_mean_deg_excl_4pi": 0.8868070744182696,
+          "sem_signal_mean": 1.0
+        },
+        "outside_region": {
+          "n": 13176,
+          "count_unindexed_4pi": 200,
+          "frac_unindexed_4pi": 0.015179113539769277,
+          "count_ci_ge_0.1": 942,
+          "frac_ci_ge_0.1": 0.0714936247723133,
+          "count_ci_ge_0.2": 789,
+          "frac_ci_ge_0.2": 0.0598816029143898,
+          "count_ci_lt_0": 0,
+          "frac_ci_lt_0": 0.0,
+          "count_ci_eq_0": 8842,
+          "frac_ci_eq_0": 0.6710686095931998,
+          "count_ci_eq_-1": 0,
+          "frac_ci_eq_-1": 0.0,
+          "ci_mean": 0.04782468123861568,
+          "ci_median": 0.0,
+          "ci_min": 0.0,
+          "ci_max": 0.971,
+          "iq_mean": 42837.46421372191,
+          "iq_median": 41277.623,
+          "iq_p5": 31125.4265,
+          "iq_p95": 65035.497,
+          "iq_min": 4332.823,
+          "iq_max": 130778.375,
+          "fit_mean_deg": 4.747546372191864,
+          "fit_median_deg": 2.102,
+          "fit_mean_deg_ci_ge_0.1": 1.1761029723991507,
+          "fit_mean_deg_excl_4pi": 2.046367987053021,
+          "sem_signal_mean": 1.0
+        },
+        "pointwise_iq_ge_T": {
+          "n": 12910,
+          "count_unindexed_4pi": 0,
+          "frac_unindexed_4pi": 0.0,
+          "count_ci_ge_0.1": 12821,
+          "frac_ci_ge_0.1": 0.9931061192873741,
+          "count_ci_ge_0.2": 12694,
+          "frac_ci_ge_0.2": 0.9832687838884585,
+          "count_ci_lt_0": 0,
+          "frac_ci_lt_0": 0.0,
+          "count_ci_eq_0": 7,
+          "frac_ci_eq_0": 0.0005422153369481022,
+          "count_ci_eq_-1": 0,
+          "frac_ci_eq_-1": 0.0,
+          "ci_mean": 0.7772030983733539,
+          "ci_median": 0.886,
+          "ci_min": 0.0,
+          "ci_max": 0.971,
+          "iq_mean": 104234.48303857473,
+          "iq_median": 105572.5275,
+          "iq_p5": 79046.7211,
+          "iq_p95": 125793.41075,
+          "iq_min": 73642.758,
+          "iq_max": 155972.5,
+          "fit_mean_deg": 0.8197841982958947,
+          "fit_median_deg": 0.772,
+          "fit_mean_deg_ci_ge_0.1": 0.8149869744949693,
+          "fit_mean_deg_excl_4pi": 0.8197841982958947,
+          "sem_signal_mean": 1.0
+        },
+        "sensitivity_window": {
+          "k=1": {
+            "window_points": "3x3",
+            "n": 13364,
+            "frac_ci_ge_0.1": 0.9800957797066746,
+            "ci_mean": 0.7569655791679137
+          },
+          "k=2": {
+            "window_points": "5x5",
+            "n": 13626,
+            "frac_ci_ge_0.1": 0.9680023484514898,
+            "ci_mean": 0.7440148979891384
+          },
+          "k=5": {
+            "window_points": "11x11",
+            "n": 14301,
+            "frac_ci_ge_0.1": 0.9357387595273058,
+            "ci_mean": 0.7153862666946367
+          },
+          "k=8": {
+            "window_points": "17x17",
+            "n": 14723,
+            "frac_ci_ge_0.1": 0.9134008014670923,
+            "ci_mean": 0.6979440331454188
+          }
+        }
+      },
+      "box_path": "200423_Ni4N5_069/Scan4_lowQualityRegion.ang",
+      "provenance": {
+        "box_path": "200423_Ni4N5_069/Scan4_lowQualityRegion.ang",
+        "file_id": "656961273759",
+        "folder_id": "111263829384",
+        "listed_size": 2474602,
+        "downloaded_size": 2474602,
+        "sha256": "072a388ba0b3a1b6373f555d39dfef086df6751b058a155779a127fafb809ccd",
+        "listing_page": 1,
+        "shared_link": "https://byu.box.com/s/myzj1xxrty9phulplxjqhrgzeqg0y32u",
+        "fetched_utc": "2026-12-11T15:59:54Z"
+      }
+    },
+    {
+      "file": "/tmp/ebsd/data/200205_Ni4N5_028_s1/reg1_step5um.ang",
+      "header": {
+        "n_header_lines": 99,
+        "phases": [
+          {
+            "MaterialName": "Nickel",
+            "Formula": "Ni",
+            "Symmetry": "43",
+            "LatticeConstants": "3.560 3.560 3.560  90.000  90.000  90.000",
+            "NumberFamilies": "69",
+            "hkl_used_for_indexing": [
+              "1 -1 -1",
+              "0 -2 0",
+              "0 -2 2",
+              "1 -3 -1"
+            ],
+            "n_hkl_lines": 69
+          }
+        ],
+        "pattern_center_xyz_star": [
+          "0.529425",
+          "0.650074",
+          "0.712047"
+        ],
+        "working_distance_mm": "15.000000",
+        "sem_voltage_kV": "20.000000",
+        "interplanar_tolerance": "3.000000",
+        "ci_calc_method": "0",
+        "use_band_widths": "0",
+        "operator": "hrsem",
+        "sampleid": null,
+        "scanid": null,
+        "processing_hint_lines": []
+      },
+      "columns_assumed": [
+        "phi1",
+        "Phi",
+        "phi2",
+        "x",
+        "y",
+        "IQ",
+        "CI",
+        "phase",
+        "sem_signal",
+        "fit"
+      ],
+      "n_columns": 10,
+      "n_malformed_rows": 0,
+      "grid": {
+        "grid": "HexGrid",
+        "grid_from_header": true,
+        "xstep_um": 5.0,
+        "ystep_um": 4.330127,
+        "ncols_odd": 201,
+        "ncols_even": 200,
+        "nrows": 231,
+        "n_points": 46316,
+        "n_expected_full_grid": 46316,
+        "complete_rows": 231,
+        "row_major_order": true,
+        "fraction_points_on_grid": 1.0,
+        "n_within_row_out_of_order_steps": 79,
+        "n_unique_xy": 46316,
+        "even_row_x_offset_um": 2.5,
+        "hex_ystep_over_xstep": 0.8660254000000001,
+        "x_range_um": [
+          0.0,
+          1000.0
+        ],
+        "y_range_um": [
+          0.0,
+          995.92921
+        ],
+        "dims_from_header": {},
+        "header_matches_inferred": {},
+        "cell_area_um2": 21.650635,
+        "mapped_area_mm2": 1.0027708106600002,
+        "bbox_area_mm2": 1.005260633685
+      },
+      "sanity": {
+        "n_euler_4pi_sentinel": 14,
+        "sentinel_ci_values": [
+          0.0
+        ],
+        "sentinel_fit_values": [
+          180.0
+        ],
+        "euler_within_bounds_excl_sentinel": true,
+        "ci_quantum_denominator": 35,
+        "phi1_range": [
+          0.00025,
+          12.56637
+        ],
+        "Phi_range": [
+          0.00077,
+          12.56637
+        ],
+        "phi2_range": [
+          1e-05,
+          12.56637
+        ],
+        "euler_within_bounds": false,
+        "ci_within_minus1_1": true,
+        "iq_nonnegative": true,
+        "phase_ids": {
+          "0": 46316
+        },
+        "sem_signal_distinct_values": [
+          1.0
+        ],
+        "fit_range_deg": [
+          0.298,
+          180.0
+        ]
+      },
+      "quality_all_points": {
+        "n": 46316,
+        "count_unindexed_4pi": 14,
+        "frac_unindexed_4pi": 0.0003022713533120304,
+        "count_ci_ge_0.1": 43051,
+        "frac_ci_ge_0.1": 0.9295060022454443,
+        "count_ci_ge_0.2": 41694,
+        "frac_ci_ge_0.2": 0.9002072717851283,
+        "count_ci_lt_0": 0,
+        "frac_ci_lt_0": 0.0,
+        "count_ci_eq_0": 1244,
+        "frac_ci_eq_0": 0.02685896882286899,
+        "count_ci_eq_-1": 0,
+        "frac_ci_eq_-1": 0.0,
+        "ci_mean": 0.6520365100613179,
+        "ci_median": 0.771,
+        "ci_min": 0.0,
+        "ci_max": 0.971,
+        "iq_mean": 64282.751562807665,
+        "iq_median": 66732.39850000001,
+        "iq_p5": 36249.7215,
+        "iq_p95": 84229.127,
+        "iq_min": 6656.176,
+        "iq_max": 101504.188,
+        "fit_mean_deg": 1.0853217678556006,
+        "fit_median_deg": 0.952,
+        "fit_mean_deg_ci_ge_0.1": 0.9663811293582031,
+        "fit_mean_deg_excl_4pi": 1.0312246339251003,
+        "sem_signal_mean": 1.0
+      },
+      "cleanup_diagnostics": {
+        "n_inrow_pairs_both_ci_gt_0": 43687,
+        "frac_pairs_identical_ci": 0.13443358436148053,
+        "frac_pairs_identical_euler": 0.0,
+        "n_distinct_ci_values": 35,
+        "top5_ci_values": [
+          [
+            0.886,
+            9563,
+            0.2064729251230676
+          ],
+          [
+            0.943,
+            3171,
+            0.06846446152517488
+          ],
+          [
+            0.543,
+            3030,
+            0.06542015718110372
+          ],
+          [
+            0.971,
+            2677,
+            0.05779860091545039
+          ],
+          [
+            0.829,
+            2380,
+            0.05138613006304517
+          ]
+        ],
+        "n_euler_4pi_sentinel": 14
+      },
+      "iq_trend_along_y": {
+        "pearson_r_iq_vs_y": -0.06267549217017662,
+        "iq_mean_first_10pct_rows": 67359.80202669693,
+        "iq_mean_last_10pct_rows": 65160.537248927096,
+        "rows_per_10pct": 23,
+        "profile_10_row_segments": [
+          {
+            "segment": 0,
+            "y_range_um": [
+              0.0,
+              99.59292
+            ],
+            "n": 4812,
+            "frac_ci_ge_0.1": 0.9736076475477972,
+            "ci_mean": 0.7509887780548627,
+            "iq_mean": 67452.73653034082
+          },
+          {
+            "segment": 1,
+            "y_range_um": [
+              103.92305,
+              199.18584
+            ],
+            "n": 4612,
+            "frac_ci_ge_0.1": 0.9635732870771899,
+            "ci_mean": 0.7338729401561146,
+            "iq_mean": 65425.06332025152
+          },
+          {
+            "segment": 2,
+            "y_range_um": [
+              203.51597,
+              298.77876
+            ],
+            "n": 4611,
+            "frac_ci_ge_0.1": 0.9527217523313815,
+            "ci_mean": 0.6787278247668619,
+            "iq_mean": 65511.42768683583
+          },
+          {
+            "segment": 3,
+            "y_range_um": [
+              303.10889,
+              398.37169
+            ],
+            "n": 4612,
+            "frac_ci_ge_0.1": 0.931266261925412,
+            "ci_mean": 0.6815602775368603,
+            "iq_mean": 64138.0155
+          },
+          {
+            "segment": 4,
+            "y_range_um": [
+              402.70181,
+              497.96461
+            ],
+            "n": 4611,
+            "frac_ci_ge_0.1": 0.9529386250271091,
+            "ci_mean": 0.6995638690088918,
+            "iq_mean": 65789.95153914552
+          },
+          {
+            "segment": 5,
+            "y_range_um": [
+              502.29473,
+              597.55753
+            ],
+            "n": 4612,
+            "frac_ci_ge_0.1": 0.853642671292281,
+            "ci_mean": 0.6070932350390286,
+            "iq_mean": 59794.97292454467
+          },
+          {
+            "segment": 6,
+            "y_range_um": [
+              601.88766,
+              697.15045
+            ],
+            "n": 4611,
+            "frac_ci_ge_0.1": 0.9139015397961396,
+            "ci_mean": 0.6232394274560832,
+            "iq_mean": 62155.06927282585
+          },
+          {
+            "segment": 7,
+            "y_range_um": [
+              701.48058,
+              796.74337
+            ],
+            "n": 4612,
+            "frac_ci_ge_0.1": 0.9306157849089333,
+            "ci_mean": 0.6154598872506505,
+            "iq_mean": 63198.86174631397
+          },
+          {
+            "segment": 8,
+            "y_range_um": [
+              801.0735,
+              896.33629
+            ],
+            "n": 4611,
+            "frac_ci_ge_0.1": 0.9178052483192366,
+            "ci_mean": 0.5940646280633268,
+            "iq_mean": 64063.41326219909
+          },
+          {
+            "segment": 9,
+            "y_range_um": [
+              900.66642,
+              995.92921
+            ],
+            "n": 4612,
+            "frac_ci_ge_0.1": 0.9030789245446661,
+            "ci_mean": 0.5315004336513443,
+            "iq_mean": 65160.62133521249
+          }
+        ]
+      },
+      "box_path": "200205_Ni4N5_028_s1/reg1_step5um.ang",
+      "provenance": {
+        "box_path": "200205_Ni4N5_028_s1/reg1_step5um.ang",
+        "file_id": "617383506644",
+        "folder_id": "103645388900",
+        "listed_size": 4218667,
+        "downloaded_size": 4218667,
+        "sha256": "bba4a1c599f4ad3ed0fa517b8dc46d15d5089662e4ee023efc621a584b9cb37c",
+        "listing_page": 1,
+        "shared_link": "https://byu.box.com/s/myzj1xxrty9phulplxjqhrgzeqg0y32u",
+        "fetched_utc": "2026-12-11T15:59:54Z"
+      }
+    },
+    {
+      "file": "/tmp/ebsd/data/200305_Ni4N5_033,053_sharpie_grooving/Ni4N5_053_grooves/reg1.ang",
+      "header": {
+        "n_header_lines": 101,
+        "phases": [
+          {
+            "MaterialName": "Nickel",
+            "Formula": "Ni",
+            "Symmetry": "43",
+            "LatticeConstants": "3.560 3.560 3.560  90.000  90.000  90.000",
+            "NumberFamilies": "69",
+            "hkl_used_for_indexing": [
+              "1 -1 -1",
+              "0 -2 0",
+              "0 -2 2",
+              "1 -3 -1"
+            ],
+            "n_hkl_lines": 69
+          }
+        ],
+        "pattern_center_xyz_star": [
+          "0.459525",
+          "0.610074",
+          "0.733147"
+        ],
+        "working_distance_mm": "15.000000",
+        "sem_voltage_kV": "20.000000",
+        "interplanar_tolerance": "3.000000",
+        "ci_calc_method": "0",
+        "use_band_widths": "0",
+        "operator": "hrsem",
+        "sampleid": "hrsem",
+        "scanid": "hrsem",
+        "processing_hint_lines": []
+      },
+      "columns_assumed": [
+        "phi1",
+        "Phi",
+        "phi2",
+        "x",
+        "y",
+        "IQ",
+        "CI",
+        "phase",
+        "sem_signal",
+        "fit"
+      ],
+      "n_columns": 10,
+      "n_malformed_rows": 0,
+      "grid": {
+        "grid": "HexGrid",
+        "grid_from_header": true,
+        "xstep_um": 2.0,
+        "ystep_um": 1.732050798611111,
+        "ncols_odd": 251,
+        "ncols_even": 250,
+        "nrows": 289,
+        "n_points": 72395,
+        "n_expected_full_grid": 72395,
+        "complete_rows": 289,
+        "row_major_order": true,
+        "fraction_points_on_grid": 1.0,
+        "n_within_row_out_of_order_steps": 5,
+        "n_unique_xy": 72395,
+        "even_row_x_offset_um": 1.0,
+        "hex_ystep_over_xstep": 0.8660253993055556,
+        "x_range_um": [
+          0.0,
+          500.0
+        ],
+        "y_range_um": [
+          0.0,
+          498.83063
+        ],
+        "dims_from_header": {},
+        "header_matches_inferred": {},
+        "cell_area_um2": 3.464101597222222,
+        "mapped_area_mm2": 0.2507836351309028,
+        "bbox_area_mm2": 0.25128246576090274
+      },
+      "sanity": {
+        "n_euler_4pi_sentinel": 87,
+        "sentinel_ci_values": [
+          0.0
+        ],
+        "sentinel_fit_values": [
+          180.0
+        ],
+        "euler_within_bounds_excl_sentinel": true,
+        "ci_quantum_denominator": 35,
+        "phi1_range": [
+          0.00085,
+          12.56637
+        ],
+        "Phi_range": [
+          0.02689,
+          12.56637
+        ],
+        "phi2_range": [
+          0.00035,
+          12.56637
+        ],
+        "euler_within_bounds": false,
+        "ci_within_minus1_1": true,
+        "iq_nonnegative": true,
+        "phase_ids": {
+          "0": 72395
+        },
+        "sem_signal_distinct_values": [
+          1.0
+        ],
+        "fit_range_deg": [
+          0.58,
+          180.0
+        ]
+      },
+      "quality_all_points": {
+        "n": 72395,
+        "count_unindexed_4pi": 87,
+        "frac_unindexed_4pi": 0.0012017404516886526,
+        "count_ci_ge_0.1": 24932,
+        "frac_ci_ge_0.1": 0.3443884246149596,
+        "count_ci_ge_0.2": 16499,
+        "frac_ci_ge_0.2": 0.2279024794530009,
+        "count_ci_lt_0": 0,
+        "frac_ci_lt_0": 0.0,
+        "count_ci_eq_0": 15298,
+        "frac_ci_eq_0": 0.21131293597624146,
+        "count_ci_eq_-1": 0,
+        "frac_ci_eq_-1": 0.0,
+        "ci_mean": 0.11299643621797086,
+        "ci_median": 0.086,
+        "ci_min": 0.0,
+        "ci_max": 0.971,
+        "iq_mean": 101115.4654811382,
+        "iq_median": 99974.391,
+        "iq_p5": 80288.2234,
+        "iq_p95": 127698.5338,
+        "iq_min": 26842.123,
+        "iq_max": 172558.828,
+        "fit_mean_deg": 2.0186023344153603,
+        "fit_median_deg": 1.817,
+        "fit_mean_deg_ci_ge_0.1": 1.5461472404941443,
+        "fit_mean_deg_excl_4pi": 1.8044575427338607,
+        "sem_signal_mean": 1.0
+      },
+      "cleanup_diagnostics": {
+        "n_inrow_pairs_both_ci_gt_0": 48182,
+        "frac_pairs_identical_ci": 0.2960026565937487,
+        "frac_pairs_identical_euler": 0.005126395749450002,
+        "n_distinct_ci_values": 35,
+        "top5_ci_values": [
+          [
+            0.086,
+            17358,
+            0.23976793977484634
+          ],
+          [
+            0.0,
+            15298,
+            0.21131293597624146
+          ],
+          [
+            0.029,
+            8399,
+            0.11601629946819532
+          ],
+          [
+            0.257,
+            8019,
+            0.11076731818495753
+          ],
+          [
+            0.057,
+            6408,
+            0.0885144001657573
+          ]
+        ],
+        "n_euler_4pi_sentinel": 87
+      },
+      "iq_trend_along_y": {
+        "pearson_r_iq_vs_y": 0.0748810504298721,
+        "iq_mean_first_10pct_rows": 101825.83080014114,
+        "iq_mean_last_10pct_rows": 103109.74476429027,
+        "rows_per_10pct": 28,
+        "profile_10_row_segments": [
+          {
+            "segment": 0,
+            "y_range_um": [
+              0.0,
+              48.49742
+            ],
+            "n": 7265,
+            "frac_ci_ge_0.1": 0.3135581555402615,
+            "ci_mean": 0.09674094975911907,
+            "iq_mean": 101735.71369483827
+          },
+          {
+            "segment": 1,
+            "y_range_um": [
+              50.22947,
+              98.7269
+            ],
+            "n": 7264,
+            "frac_ci_ge_0.1": 0.34347466960352424,
+            "ci_mean": 0.11891685022026433,
+            "iq_mean": 98489.12865170705
+          },
+          {
+            "segment": 2,
+            "y_range_um": [
+              100.45895,
+              148.95637
+            ],
+            "n": 7265,
+            "frac_ci_ge_0.1": 0.4364762560220234,
+            "ci_mean": 0.141942876806607,
+            "iq_mean": 97685.38417990363
+          },
+          {
+            "segment": 3,
+            "y_range_um": [
+              150.68842,
+              199.18584
+            ],
+            "n": 7264,
+            "frac_ci_ge_0.1": 0.4955947136563877,
+            "ci_mean": 0.1563820209251101,
+            "iq_mean": 101563.08077684471
+          },
+          {
+            "segment": 4,
+            "y_range_um": [
+              200.91789,
+              249.41532
+            ],
+            "n": 7265,
+            "frac_ci_ge_0.1": 0.34645560908465245,
+            "ci_mean": 0.11819284239504474,
+            "iq_mean": 103096.12618059186
+          },
+          {
+            "segment": 5,
+            "y_range_um": [
+              251.14737,
+              299.64479
+            ],
+            "n": 7264,
+            "frac_ci_ge_0.1": 0.35077092511013214,
+            "ci_mean": 0.11947260462555066,
+            "iq_mean": 99824.21339895374
+          },
+          {
+            "segment": 6,
+            "y_range_um": [
+              301.37684,
+              349.87426
+            ],
+            "n": 7265,
+            "frac_ci_ge_0.1": 0.3420509291121817,
+            "ci_mean": 0.11464556090846525,
+            "iq_mean": 100325.44687818308
+          },
+          {
+            "segment": 7,
+            "y_range_um": [
+              351.60631,
+              400.10374
+            ],
+            "n": 7264,
+            "frac_ci_ge_0.1": 0.2955671806167401,
+            "ci_mean": 0.09714262114537445,
+            "iq_mean": 100927.92124105176
+          },
+          {
+            "segment": 8,
+            "y_range_um": [
+              401.83579,
+              450.33321
+            ],
+            "n": 7265,
+            "frac_ci_ge_0.1": 0.2551961459050241,
+            "ci_mean": 0.08155732966276669,
+            "iq_mean": 104466.4280452856
+          },
+          {
+            "segment": 9,
+            "y_range_um": [
+              452.06526,
+              498.83063
+            ],
+            "n": 7014,
+            "frac_ci_ge_0.1": 0.2619047619047619,
+            "ci_mean": 0.08397348160821215,
+            "iq_mean": 103109.60423609923
+          }
+        ]
+      },
+      "box_path": "200305_Ni4N5_033,053_sharpie_grooving/Ni4N5_053_grooves/reg1.ang",
+      "provenance": {
+        "box_path": "200305_Ni4N5_033,053_sharpie_grooving/Ni4N5_053_grooves/reg1.ang",
+        "file_id": "628636121670",
+        "folder_id": "105825269959",
+        "listed_size": 6628084,
+        "downloaded_size": 6628084,
+        "sha256": "57706af7f45c39506836c9f8b01bac26f7eee96227753fed5f7183a626e2299d",
+        "listing_page": 1,
+        "shared_link": "https://byu.box.com/s/myzj1xxrty9phulplxjqhrgzeqg0y32u",
+        "fetched_utc": "2026-12-11T15:59:54Z"
+      }
+    }
+  ],
+  "pair_comparisons": [
+    {
+      "a": "/tmp/ebsd/data/200423_Ni4N5_069_s2/Scan1.ang",
+      "b": "/tmp/ebsd/data/200423_Ni4N5_069_s2/Scan1_as_is_export.ang",
+      "n_a": 309925,
+      "n_b": 309925,
+      "phi1": {
+        "max_abs_diff": 9.000499999999999,
+        "n_differing": 121
+      },
+      "Phi": {
+        "max_abs_diff": 10.961969999999999,
+        "n_differing": 121
+      },
+      "phi2": {
+        "max_abs_diff": 10.39003,
+        "n_differing": 119
+      },
+      "x": {
+        "max_abs_diff": 20.0,
+        "n_differing": 121
+      },
+      "y": {
+        "max_abs_diff": 0.0,
+        "n_differing": 0
+      },
+      "IQ": {
+        "max_abs_diff": 19185.011,
+        "n_differing": 306326
+      },
+      "CI": {
+        "max_abs_diff": 1.029,
+        "n_differing": 2021
+      },
+      "phase": {
+        "max_abs_diff": 0.0,
+        "n_differing": 0
+      },
+      "sem_signal": {
+        "max_abs_diff": 0.0,
+        "n_differing": 0
+      },
+      "fit": {
+        "max_abs_diff": 177.865,
+        "n_differing": 119
+      },
+      "after_sort_by_y_then_x": {
+        "phi1": {
+          "max_abs_diff": 0.0,
+          "n_differing": 0
+        },
+        "Phi": {
+          "max_abs_diff": 0.0,
+          "n_differing": 0
+        },
+        "phi2": {
+          "max_abs_diff": 0.0,
+          "n_differing": 0
+        },
+        "x": {
+          "max_abs_diff": 0.0,
+          "n_differing": 0
+        },
+        "y": {
+          "max_abs_diff": 0.0,
+          "n_differing": 0
+        },
+        "IQ": {
+          "max_abs_diff": 0.05000000000291038,
+          "n_differing": 306324
+        },
+        "CI": {
+          "max_abs_diff": 1.0,
+          "n_differing": 1933
+        },
+        "phase": {
+          "max_abs_diff": 0.0,
+          "n_differing": 0
+        },
+        "sem_signal": {
+          "max_abs_diff": 0.0,
+          "n_differing": 0
+        },
+        "fit": {
+          "max_abs_diff": 0.0,
+          "n_differing": 0
+        },
+        "CI_differences_all_at_4pi_points_set_to_-1_in_b": true
+      }
+    }
+  ]
+}

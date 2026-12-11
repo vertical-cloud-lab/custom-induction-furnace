@@ -1,0 +1,376 @@
+# Response to reviewers, round 1 (draft for the authors)
+
+This is a working draft of the point-by-point response, prepared alongside
+the revised `paper/real_person_paper.tex` and `paper/SI.tex` in this pull
+request. The reviewer comments are transcribed verbatim in
+[`reviewer_comments.md`](reviewer_comments.md); annotation IDs (A1–A21)
+refer to the table at the end of that file.
+
+Each item gives a **draft reply** (wording the authors can send, in the
+journal's voice), the **change** made in this revision, and a **status**:
+
+- **Done**: answered with the existing records; no new work needed.
+- **Partly done**: the text is revised, but the authors must supply a fact
+  marked `\todo{...}` in the source (visible in `make draft`).
+- **Needs new data**: requires a measurement or analysis that the repository
+  cannot supply.
+- **Decision**: the authors need to choose between options.
+
+---
+
+## Decisions and actions for the authors before resubmission
+
+Ordered by how much they affect the response.
+
+1. **Which generator ran the nickel campaign? (Decision, important.)**
+   While answering Reviewer 2's comment 3, the raw nickel logs turned out to
+   be dated 2019–2020 (for example `IFrun081` starts on 2020-05-02, and the
+   Sept 2020 SOP in `paper/extracted-context/` on `main` is titled "LEPEL
+   Induction Furnace Standard Operating Procedure"). The East Coast
+   Induction quotes for the 6 kW generator are dated 2020-05-20 and
+   2021, and its manuals are dated 2022. If the nickel anneals (operating
+   curve, repeatability, long soaks, EBSD specimens) were run on the earlier
+   generator, the submitted text overstates the link to the 6 kW reference
+   build. This revision removes the one explicit claim ("On a modern
+   solid-state generator, the nickel campaign produced …" in the
+   Conclusions). The abstract's "Our reference build uses a 6 kW solid-state
+   generator. Surprisingly, nickel annealed in this system …" and the
+   generator-portability framing still need an author decision. The
+   reviewers did not raise this, but Reviewer 2's comment 3 asks about
+   "controller configuration", so a correct answer may need to mention it.
+2. **Independent temperature check (Needs new data).** Both reviewers ask for
+   it. Options: a sheathed type B or C thermocouple at the crucible
+   position with RF off (or briefly paused) over about 900–1400 °C; or
+   in-situ fixed points: melting of a pure Ni (1455 °C) or Pd (1555 °C)
+   wire in the graphite configuration, and of Nb (2477 °C) or Mo (2623 °C)
+   on the tantalum stack. Without it, the revision consistently says
+   "pyrometer-indicated" and gives an uncertainty budget, which Reviewer 2
+   explicitly accepts as the alternative.
+3. **Polished-control EBSD comparison (Needs new data).** See R1.1 below.
+   The only before/after pair in the Box archive (`Ni4N5_081`) cannot serve:
+   the as-annealed scan was indexed against a SiGe phase file and the
+   post-electropolish scan is a drifting 5 nm-step line strip at a
+   different working distance (`ebsd_quality/EBSD_SUMMARY.md`). Options:
+   electropolish half of an annealed specimen and map both halves in one
+   session, or check the uncatalogued Box folders (for example
+   `191116_Ni200_002_side1`, `191108_Ni_003b2a_side1`) for an older
+   polished scan. The repository's `CATALOG.csv` lists only the first page
+   of each Box folder, so these folders were not in it.
+4. **Grain-size statistics for Ni and YSZ (Needs new data).** Grain-size
+   distributions (number of grains, mean ± SD, histograms) from comparable
+   pre- and post-anneal micrographs, plus the measurement method. The YSZ
+   values in the paper are single-micrograph line-intercept estimates
+   (four test lines on the Fig. 7 micrograph, labeled 865.9, 413.4, 384.4,
+   and 840.3 µm long; intercept counts were not recorded).
+5. **XRD or Raman phase check of the annealed YSZ (Needs new data).**
+6. **Cost table (Decision).** Reviewer 1 asks for actual numbers. The prices
+   were removed from the manuscript and SI on 2026-08-13 because RSI does
+   not allow prices in the text (relayed by R. Guymon in PR 12). This
+   revision therefore removes the unquantified cost claims ("costs far
+   less", "small fraction of turn-key cost", "relatively low-cost",
+   "affordable"). If the editor permits a supplementary cost table, the
+   priced BOM can be restored from commit `67c995d^` (generator package
+   about $16.5k; retrofit components itemized; total about $38k).
+7. **YSZ survey table in the SI (Decision).** The authors decided on
+   2026-08-11 not to include the extreme-temperature YSZ survey table. This
+   revision inserts it (SI Table S3), because Reviewer 2 asks for the run
+   identifier and conditions of the 2500 °C anneal and Reviewer 1's
+   annotation A19 asks for evidence behind the failure-mode statement. To
+   undo, delete the marked block in `SI.tex`. Note a conflict to resolve:
+   the lab record gives the tantalum blocks as "20 mm", while main-text
+   Fig. 8 says "two 25.5 mm tantalum susceptor blocks" (perhaps diameter
+   vs. thickness).
+8. **Fill in the `\todo{}` facts** (all render in `make draft`):
+   - pyrometer working distance and spot size, t90 setting, emissivity slope
+     K actually used, alignment procedure;
+   - valid-signal criterion for the open- to closed-loop handover; which
+     interlocks live in the VI vs. the generator controller, thresholds, and
+     the coolant-fault path;
+   - whether 1e-6 to 1e-8 Torr is a cold base pressure or holds with the hot
+     assembly; pump-down time;
+   - argon grade, purifier/getter use, MFC full scale, chamber pressure and
+     exhaust path during flow, confirmation that no O2/H2O sensor was used;
+   - 3D-printed housing material, temperature rating, distance from the hot
+     zone;
+   - what changed between the early runs (IFrun032–040) and the later flow
+     runs (IFrun052 onward), and the early runs' atmosphere.
+9. **Data deposit (Partly done).** Reviewer 1 (A21) asks that the archive
+   contain a tagged software version, wiring diagrams, interlock logic,
+   calibration data, raw EBSD files, licenses, and a build/run guide. The
+   raw `.ang`/`.osc` EBSD scans and most SEM data are only on Box; the
+   current branch carries no license file (the SI's licensing sentence was
+   removed on 2026-08-12). A new tagged Zenodo version is needed.
+10. **Length.** The added material lengthens the main text by about one
+    page (the compiled PDF goes from 8 to 9 pages including references).
+    Most of the new detail went into the SI; trim if needed. The abstract
+    is about 245 words (was about 235); check it against the journal's
+    limit.
+
+---
+
+## Reviewer 1
+
+### R1.1. Preparation-free EBSD is "largely qualitative" (also A3, A5 item 1)
+
+> The manuscript does not report: 1 EBSD indexing rate, 2 confidence index,
+> 3 image quality maps, 4 pattern quality statistics, 5 comparison against
+> polished controls …
+
+**Draft reply.** We thank the reviewer for highlighting this result and
+agree that it needs numbers. We computed the statistics the reviewer lists directly from the raw
+orientation-map files (TSL `.ang`) of the unprepared specimens, with no
+data cleanup. In the map of Fig. 4(a), 89 % of points index with a
+confidence index (CI) of at least 0.1 (83 % with CI ≥ 0.2; mean CI 0.47;
+mean band fit 1.16°; 0.02 % of points without a solution). In a 2.9 by
+2.7 mm map of the Fig. 4(b) specimen, 84 % of points on the specimen do
+(mean CI 0.37). A 1 mm² map of the specimen of Fig. 3 reaches 93 % (mean
+CI 0.65). We also report the scans that indexed poorly: a region chosen
+for its rough surface (52 %), a specimen from a separate grooving trial
+(34 %), and a scan shadowed by a trial specimen holder (3 %). New SI
+Sec. SIII.A and Table S2 list all nine scans, with grid, step size, area,
+number of points, CI fractions, mean CI, no-solution fraction, and band
+fit. Image-quality values are not compared between sessions because they
+depend on detector settings that the files do not record. As an
+independent check, the open-source PyEBSDIndex package indexes all nine
+saved raw patterns as face-centered cubic nickel (3–8 of 9 bands matched;
+mean band fit 0.22–0.62°). On the polished control, our archive holds an
+as-annealed map and a post-electropolishing scan of one specimen, but they
+are not comparable: the as-annealed map was indexed against a
+silicon–germanium phase file, and the electropolished scan is a single
+drifting line strip at 5 nm steps taken at a different working distance.
+We therefore removed the claim that the patterns rival those of polished
+specimens and now state that the values show that unprepared surfaces
+index well, not that they match polished ones. [If a polished control is
+measured (action item 3), add the comparison here.]
+
+**Change.** Sec. V: new quantitative paragraph (indexed fractions, mean CI, the
+poorly indexing scans, no polished control); abstract ("84 to 89 % of map
+points indexed with a confidence index of at least 0.1"); new SI
+Sec. SIII.A and Table S2 (nine scans), plus the PyEBSDIndex re-indexing;
+analysis files in `paper/review-round-1/ebsd_quality/`. The overstated phrase "rivaling that of
+high-quality polishing procedures and without scratch artifacts" was
+removed.
+
+**Status.** Partly done. Statistics are done. A polished control under identical
+conditions is action item 3; the authors should also confirm that the
+`069_s2/Scan1` map is the source of Fig. 4(b) (a `\todo` in Sec. V) and
+add a citation for the CI ≥ 0.1 criterion (suggested: D. P. Field,
+Ultramicroscopy 67, 1 (1997); not yet in `references.bib`).
+
+### R1.2. Repeatability is not accuracy; quantify the emissivity uncertainty (also A4, A13, A16)
+
+**Draft reply.** We agree. Because the control loop and the measurement
+share one pyrometer, our stability and repeatability figures describe the
+loop, not the absolute specimen temperature. We now (i) state throughout
+that all temperatures are pyrometer-indicated values; (ii) give the
+pyrometer's model, channels, optics, and the exact surface it views in each
+configuration (Sec. II); and (iii) add an uncertainty budget (Sec. IV and
+new SI Sec. SII.A with Table S1). The budget combines the manufacturer's
+measurement uncertainty (0.3 % of reading + 2 °C below 1500 °C; 0.6 % of
+reading above) with the sensitivity of a two-color instrument to a mismatch
+between the emissivities at its 0.9 and 1.05 µm channels (about 14 °C per
+1 % at 1200 °C and 35 °C per 1 % at 2500 °C, from the manufacturer's error
+table; a Wien-approximation estimate gives 9.5 and 34 °C). For a ±1 %
+emissivity-ratio uncertainty, the combined uncertainty is about ±16 °C at
+1200 °C and ±38 °C at 2500 °C. We also state the bias direction for bare
+metal targets such as the tantalum susceptor (the emissivity ratio of
+metals is normally slightly above unity, which makes a graybody reading
+high), the clean-window transmittance term (0.13 %, under 5 °C), and the
+terms we could not quantify (nongray window deposits; viewed surface vs.
+specimen). [If the independent check in action item 2 is done, add it
+here.]
+
+**Change.** Abstract; Sec. II temperature paragraph; Sec. IV final
+paragraph; SI Sec. SII.A and Table S1; "pyrometer-indicated" wording in the
+abstract, Sec. II, Sec. V A, and the Conclusions.
+
+**Status.** Partly done (uncertainty budget done; independent validation is
+action item 2; K setting and working distance are `\todo`s).
+
+### R1.3. YSZ grain growth needs statistics (also A5 item 3, A15, A17)
+
+**Draft reply.** We agree that the 20 → 90 µm values are estimates. They
+come from line-intercept measurements on single optical micrographs (the
+measurement lines are visible in Fig. 7), and we now say so. We also now
+present the box-furnace comparison as a demonstration of what the higher
+temperature makes accessible, not as a controlled comparison of growth
+rates, since the two anneals differ by 900 °C and in starting grain size.
+[Add: grain-size distributions with n, mean ± SD, and histograms for
+comparable pre- and post-anneal micrographs; an n-value fit is not possible
+from one time point per temperature, which we would state.]
+
+**Change.** Sec. V A (measurement method, cautious framing, pyrometer-
+indicated 2500 °C); Conclusions; abstract (box-furnace comparison removed
+from the abstract).
+
+**Status.** Partly done; statistics are action item 4.
+
+### R1.4. "Fraction of turn-key cost" without numbers (also A1, A18)
+
+**Draft reply.** We agree that an unquantified cost claim is not useful.
+Because the journal does not allow prices in the text, we have removed the
+cost comparisons ("costs far less", "a small fraction of turn-key cost",
+"relatively low-cost"). In their place, Sec. II now gives a technical
+benchmark of the system's capabilities (specimen size, temperature range,
+ramp times, atmosphere) and the minimum requirements a generator must meet
+to host the retrofit. [If the editor allows prices in the supplementary
+material, we would add the itemized cost table instead; see action item 6.]
+
+**Change.** Fig. 1 caption; Sec. II capability and interface paragraphs;
+Conclusions; abstract ("affordable" → "accessible").
+
+**Status.** Decision (action item 6).
+
+---
+
+## Annotations in Reviewer 1's PDF
+
+| ID | Topic | Response / change | Status |
+|---|---|---|---|
+| A1 | Benchmark vs. commercial furnaces (cost, temperature, chamber size, ramp rate, atmosphere) | Sec. II now states specimen size (up to about 14 mm across in the graphite crucible), pyrometer-indicated temperature range (1400–1500 °C metals; 2500 °C ceramic assembly), logged 10–90 % rise times (9–56 min, set by the programmed ramp), and atmosphere (high vacuum or flowing argon). Commercial prices/specs are not quoted (see R1.4). | Partly done |
+| A2 | Define minimum interface requirements and operating limits | New Sec. II paragraph: five requirements (monotonic 0–5 V or 4–20 mA setpoint; enough RF power, with the 6 kW data point of 2344 °C at 33 % command for the two-block Ta stack; a liquid-cooled head for the chamber-sized coil; isolation of the control input; independent RF-off protection) and what must be re-established when porting. | Done |
+| A3 | Quantify preparation-free EBSD | See R1.1. | see R1.1 |
+| A4 | Uncertainty budget and independent calibration | See R1.2. | Partly done |
+| A5 | Overall assessment (five principal revisions) | Items 1–4 above; item 5 (safety, calibration, gas purity, interlocks) under A6–A10. | — |
+| A6 | Pressure: where measured, gauge type and range, base pressure, pump-down, hot assembly | Sec. II: combined Pirani/inverted-magnetron wide-range gauge, rated 100 to 1e-9 mbar, located between the bellows and the turbopump inlet (pump side, below the hot zone); the 1e-6 to 1e-8 Torr figure is that gauge's reading. Cold vs. hot base pressure and pump-down time are `\todo`. | Partly done |
+| A7 | Chamber pressure during flow, gas purity, purifier, MFC accuracy, exhaust, O2/H2O | Sec. II: logged flow stayed within 0.12 SCCM of 20 SCCM over the soaks; MFC rated accuracy 1 % of full scale (Sierra SmartTrak 100L manual); O2/H2O not measured. Argon grade, purifier (an early run log, `IFrun034`, mentions a heated gas purifier), MFC full scale, pressure/exhaust during flow are `\todo`. | Partly done |
+| A8 | Pyrometer model, bands, spot size, response time, transmission assumptions, alignment, traceability | Sec. II and SI Sec. SII.A: LumaSense IMPAC ISR 6 Advanced, 800–2500 °C, channels 0.9/1.05 µm, distance ratio about 350:1 (spot < 3.5 mm bore below about 1.2 m working distance; 0.9/1.5/2.3 mm at 300/500/800 mm), t90 2 ms–10 s, laser aiming light, factory graybody calibration (bought used; not re-verified), windows' transmission ratio quantified. Actual working distance, t90, K are `\todo`. | Partly done |
+| A9 | Open/closed-loop handover, valid-signal criteria, overshoot, interlocks, failure response | Sec. II: overshoot 7–27 °C in the later logged anneals; interlocks end a run on a too-fast temperature rise/drop (also catching a lost pyrometer signal) and on chamber over-pressure (e.g., quartz breach), as documented in the lab's YSZ run summaries and SI Fig. S9. Valid-signal criterion, thresholds, and coolant-fault path are `\todo`. | Partly done |
+| A10 | 3D-printed housing: material, rating, distance, outgassing, not part of seal | Sec. III: the housing is outside the vacuum envelope (the quartz disc and O-ring form the seal), carries no vacuum load, cannot outgas into the chamber, and sits at the top end of the tube. Material, rating, distance are `\todo`. | Partly done |
+| A11 | Four calibration points and R² are insufficient | Renamed "operating curve" (it is not a temperature calibration). Sec. IV and SI Fig. S4 now give coefficient standard errors (931 ± 24 °C, 632 ± 42 °C/V), residuals (−9.2, +9.5, +2.2, −2.6 °C), residual SD 9.7 °C, 95 % prediction interval ±46–57 °C, the valid domain (0.44–0.74 V, that configuration), and note that two points are short soaks. The closed loop does not depend on it. | Done |
+| A12 | Define ±1.3 °C; give n in caption | It is the sample standard deviation of the eight per-run soak means (n = 8, range 1199.8–1204.2 °C, SE of the mean 0.5 °C); the pooled within-run SD is 3.1 °C. Stated in Sec. IV and the SI Fig. S6 caption. | Done |
+| A13 | Quantify "absolute temperature still depends on emissivity" | See R1.2. | Partly done |
+| A14 | Label mechanisms as hypotheses | "We surmise" → "We hypothesize"; "would" in place of "plausibly keeps"; new sentence saying they remain hypotheses and naming XPS/AES and a vacuum-only vs. argon-flow comparison as the tests. | Done |
+| A15 | Grain-size distributions, method, n, pre-anneal data | See R1.3 (YSZ) and action item 4 (Ni). | Needs new data |
+| A16 | Calibration/uncertainty evidence at 2500 °C | Sec. V A now states that the 2500 °C value is the pyrometer reading of the top tantalum face and carries the largest emissivity-ratio uncertainty (±38 °C for ±1 %; reads high for metals with K = 1); SI Table S1. Fixed-point check at this temperature is action item 2. | Partly done |
+| A17 | Box vs. induction furnace is not a controlled comparison | Reframed as a demonstration (Sec. V A, Conclusions); removed from the abstract. | Done |
+| A18 | Cost claim needs numbers | See R1.4. | Decision |
+| A19 | "Every failure mode was a contact reaction" is too absolute | Now "The failures observed in the tested configurations were associated with contact reactions …, as summarized in the supplementary material", with the run record as SI Table S3. | Done (pending decision 7) |
+| A20 | Show power drift and pressure/gas stability over long soaks | Sec. IV and SI Fig. S7: command 1.054 ± 0.019 V (20 h) and 1.104 ± 0.050 V (40 h), drift +0.17 and −0.08 % per hour; flow 20.00–20.10 SCCM; chamber pressure was not logged (stated). Conclusions mention the < 0.2 %/h drift. | Done |
+| A21 | Archive contents (tagged software, wiring, interlocks, calibration data, raw EBSD, licenses, build guide) | See action item 9. | Needs author action |
+
+---
+
+## Reviewer 2
+
+### R2.1. Temperature validation
+
+> … clarify the pyrometer wavelengths, spot size, alignment, and the exact
+> surface observed in both the Ni/graphite and YSZ/tantalum configurations
+> … whether the wavelength-dependent transmission of the quartz and
+> sapphire windows, possible window contamination, and the
+> spectral-emissivity ratio of the observed surface were considered … An
+> independent temperature validation should be provided where feasible …
+> Otherwise, the manuscript should consistently use "pyrometer-indicated
+> temperature" and discuss the associated uncertainty.
+
+**Draft reply.** We thank the reviewer. The pyrometer is a LumaSense IMPAC
+ISR 6 Advanced (800–2500 °C) with channels at 0.9 and 1.05 µm and a distance
+ratio of about 350:1 (spot 0.9–2.3 mm at 300–800 mm working distance,
+smaller than the 3.5 mm sighting bore below about 1.2 m). It is aligned
+with its built-in laser aiming light and sights down the chamber axis
+through the quartz disc that seals the chamber. In the Ni/graphite
+configuration it looks through the 0.5 mm sapphire lid window and down the
+3.5 mm lid bore onto the alumina disc that covers the specimen. In the
+YSZ/tantalum configuration it views the top face of the upper tantalum
+block. In neither case does it view the specimen itself; we now say so in
+Sec. II and the SI. We evaluated the window transmission ratio: for clean
+fused quartz and sapphire, the Fresnel reflection losses differ between
+the two channels by 0.13 %, a shift of less than 5 °C at 2500 °C. Gray
+contamination cancels in ratio mode, but a nongray deposit such as
+sublimed graphite would not, and we state this as an unquantified term.
+The spectral-emissivity ratio is the dominant term, and the new uncertainty
+budget (SI Table S1) gives its effect. [Independent validation: add if
+action item 2 is done.] Otherwise, the manuscript now consistently refers
+to pyrometer-indicated temperatures. [Optional: a cross-sectional schematic
+of the optical path, which the reviewer suggested, is not yet drawn; the SI
+text describes the path element by element with the dimensions of
+SI Fig. S1.]
+
+**Change.** Sec. II temperature paragraph; Sec. IV uncertainty paragraph;
+SI Sec. SII.A and Table S1; "pyrometer-indicated" wording.
+
+**Status.** Partly done (validation and optical-path schematic remain;
+working distance, t90, K, alignment are `\todo`).
+
+### R2.2. YSZ 2500 °C experiment and grain-growth analysis
+
+> … Please provide the temperature-time trace, run identifier,
+> atmosphere/pressure conditions, and specimen linkage corresponding to the
+> reported 2500 degrees C experiment. … comparable pre- and post-anneal
+> micrographs, … grain-size measurement method, … number of grains …
+> distribution, and uncertainty. The comparison with 228 h at 1600 degrees C
+> should be presented cautiously … A phase check by XRD or Raman …
+
+**Draft reply.** The reviewer is right that Fig. S9 does not document the
+2500 °C anneal. Fig. S9 shows separate heat-curve tests of the tantalum
+susceptor stack (a two-block ramp to 2344 °C and a timed hold near
+2000 °C); we now say so in its caption. The 45 min anneal at a
+pyrometer-indicated 2500 °C was run on 11 March 2024 with the sample
+assembly 20 mm Ta / YSZ / 20 mm Ta / boron nitride stub / alumina rod /
+Teflon rod. It ended when the softened quartz tube sagged onto the
+tantalum and was punctured, which tripped the system's interlock. This run
+predates systematic retention of temperature traces in the ceramic work,
+so no time–temperature trace exists for it; we state this explicitly. We
+have added the laboratory record of all extreme-temperature YSZ runs as SI
+Table S3, which links each run (identified by date) to its sample assembly,
+duration, grain growth, outcome, and retained trace files, including an
+8 h run at a pyrometer-indicated 2475 °C with retained traces. [Atmosphere
+and pressure for the 2500 °C run: the main text says the ceramic work used
+argon flow with the turbopump running; confirm and give the pressure.]
+The grain sizes are line-intercept estimates from optical micrographs; we
+now state the method and present the box-furnace comparison as a
+demonstration, not a rate comparison. [Add statistics and XRD/Raman:
+action items 4 and 5.]
+
+**Change.** Sec. V A; SI Fig. S9 caption; new SI Table S3 (decision 7).
+
+**Status.** Partly done (no trace exists; statistics and phase check need
+new work).
+
+### R2.3. 0.45–0.75 V (Fig. S4) vs. about 1.6 V at 1300 °C (Fig. S5)
+
+**Draft reply.** We thank the reviewer for catching this. The four points
+in Fig. S4 come from early anneals (logs `IFrun032`, `IFrun038`–`IFrun040`)
+that carry no gas-flow record. The representative run of Fig. S5
+(`IFrun079`), the repeatability cohort, and the long soaks belong to the
+later campaign, which ran under a logged constant 20 SCCM argon flow. The
+later anneals need much larger commands: 1.55–1.71 V to hold 1200 °C in the
+eight repeatability runs (vs. 0.44 V in the early configuration) and
+1.0–1.6 V at 1300 °C. The flow itself carries away little heat at 20 SCCM,
+so the shift most likely reflects [the change from an evacuated to an
+argon-filled chamber, adding gas conduction and convection to the quartz
+wall — **authors to confirm the early runs' atmosphere**] together with
+configuration changes that the logs do not record [list: crucible
+replacement, one vs. two specimens per run, coil position, controller
+settings]. We now describe Fig. S4 as an operating curve valid only for
+that configuration, explain the difference in Sec. IV and in the Fig. S5
+caption, and state that the curve must be re-established after any change.
+The closed-loop control does not depend on it.
+
+**Change.** Sec. IV (new paragraph); SI Figs. S4 and S5 captions.
+
+**Status.** Partly done (authors must confirm what changed between the
+campaigns; see also action item 1).
+
+---
+
+## Provenance of the new numbers
+
+| Quantity | Value | Source |
+|---|---|---|
+| Operating-curve fit | T = (931 ± 24) + (632 ± 42) V (SE), R² = 0.991, residual SD 9.7 °C, residuals −9.2/+9.5/+2.2/−2.6 °C, 95 % PI ±46–57 °C | Soak means of `IFrun039`, `IFrun040`, `IFrun038`, `IFrun032` (processed CSVs on `main`, soak window ±15 °C after first reach, as in `paper/build_validation_figures.py` on `main`) |
+| Repeatability | 1201.2 ± 1.3 °C (sample SD of 8 soak means), range 1199.8–1204.2 °C, SE 0.5 °C, pooled within-run SD 3.1 °C | `IFrun052`, `IFrun054`–`IFrun060` |
+| Commands under flow | 1.55–1.71 V at 1200 °C; 1.01 (`IFrun082`), 1.13 (`IFrun083`), 1.61 (`IFrun079`) V at 1300 °C; 2.04 V at 1400 °C (`IFrun072`) | same |
+| Long soaks | 20 h: 1326.5 ± 1.5 °C, 1.054 ± 0.019 V, +0.17 %/h; 40 h: 1328.7 ± 7.1 °C, 1.104 ± 0.050 V, −0.08 %/h; flow 20.00–20.10 SCCM | `IFrun081`, `IFrun080` |
+| Flow at 20 SCCM setting | within 0.12 SCCM of 20 SCCM (min 20.00, max 20.12) | `IFrun055`–`IFrun083` (`IFrun052`/`IFrun054` logged a constant 21.38 SCCM) |
+| Overshoot | 7–27 °C | `IFrun052`–`IFrun083` |
+| 10–90 % rise time | 9.3–55.6 min | 19 processed logs, `IFrun032`–`IFrun083` |
+| Pyrometer specs | ISR 6 Advanced MB25: 800–2500 °C; 0.9/1.05 µm; uncertainty 0.3 % + 2 °C (< 1500 °C), 0.6 % (> 1500 °C); repeatability 0.15 % + 1 °C; distance ratio about 350:1; t90 < 2 ms to 10 s; K = ε1/ε2 adjustable 0.8–1.2; 1 % error table | `EN-IMPAC-Pyrometer-ISR6-Advanced_Manual.pdf` (repository root) |
+| Emissivity-ratio sensitivity (Wien) | 9.5 °C (1200), 11.2 °C (1325), 33.9 °C (2500) per 1 % | λ_eq = λ1λ2/(λ2 − λ1) = 6.3 µm, c2 = 14 388 µm·K |
+| Window transmission ratio | τ(0.9)/τ(1.05) = 0.99866 (fused silica 0.99952 × sapphire 0.99913) | Sellmeier dispersion (Malitson 1965; Malitson & Dodge 1972, ordinary ray), Fresnel losses at normal incidence, incoherent slab |
+| Gauge | Combined Pirani + inverted magnetron, 100 to 1e-9 mbar | `Edwards_wide_range_gauge_manual.pdf` |
+| MFC accuracy | 1 % of full scale | `100L_Sierra_MFC.pdf` |
+| 2500 °C / 45 min YSZ run | 11 Mar 2024; 20 mm Ta / YSZ / 20 mm Ta / BN / alumina rod / Teflon rod; 20 → 90 µm; quartz punctured, system stopped; no trace file | `Grain Growth Summary.pdf` p. 14 (repository root) |
+| PyEBSDIndex re-indexing | 9/9 patterns indexed as FCC Ni; mean band fit 0.22–0.62° | `paper/kikuchi_indexing/results.csv` |
+| EBSD indexing statistics | Fig. 4(a) map (`Ni4N5_034` `reg1`): CI ≥ 0.1 89.0 %, mean CI 0.47; `Ni4N5_069` `069_s2/Scan1` specimen region: 84.0 %, mean CI 0.37 (82.7–85.7 % for 15–85 µm averaging windows); `Ni4N5_028` 1 mm² map: 93.0 %, mean CI 0.65; low cases 52.4 / 34.4 / 3.0 % | `paper/review-round-1/ebsd_quality/ebsd_metrics.json` (raw `.ang` files from the lab's public Box share; SHA-256 recorded) |

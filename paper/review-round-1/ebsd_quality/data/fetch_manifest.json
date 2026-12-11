@@ -1,0 +1,1691 @@
+{
+  "shared_link": "https://byu.box.com/s/myzj1xxrty9phulplxjqhrgzeqg0y32u",
+  "root_folder_id": "56390371269",
+  "fetched_utc": "2026-12-11T15:59:54Z",
+  "files": [
+    {
+      "box_path": "200507_Ni4N5_081/scan1.ang",
+      "status": "ok",
+      "file_id": "662277413980",
+      "folder_id": "112467157675",
+      "listed_size": 671015,
+      "listing_page": 1,
+      "download_seconds": 0.72,
+      "local_path": "/tmp/ebsd/data/200507_Ni4N5_081/scan1.ang",
+      "downloaded_size": 671015,
+      "sha256": "db8a5e86545f4df12a80e7dd01391184c9b1491cb902397a3d34b5f58b6c6860",
+      "size_matches_listing": true
+    },
+    {
+      "box_path": "200511_Ni4N5_081_postEP/boxscan_001.ang",
+      "status": "ok",
+      "file_id": "664089760492",
+      "folder_id": "112858439692",
+      "listed_size": 390822,
+      "listing_page": 1,
+      "download_seconds": 0.57,
+      "local_path": "/tmp/ebsd/data/200511_Ni4N5_081_postEP/boxscan_001.ang",
+      "downloaded_size": 390822,
+      "sha256": "0249bd326da3ec7988792a6590e7a3494b7bf2c3ca6a705f920cd0d90d8e67db",
+      "size_matches_listing": true
+    },
+    {
+      "box_path": "200303_Ni4N5_034_specialHolder1stTry/reg1.ang",
+      "status": "ok",
+      "file_id": "628647386729",
+      "folder_id": "105824749679",
+      "listed_size": 2928184,
+      "listing_page": 1,
+      "download_seconds": 0.72,
+      "local_path": "/tmp/ebsd/data/200303_Ni4N5_034_specialHolder1stTry/reg1.ang",
+      "downloaded_size": 2928184,
+      "sha256": "303d34fcacff3b22df5b7e1592ad2cd2b6631d1cddc808954ac3e0e14434889b",
+      "size_matches_listing": true
+    },
+    {
+      "box_path": "200303_Ni4N5_034_specialHolder1stTry/reg1_otherSide.ang",
+      "status": "ok",
+      "file_id": "628645257908",
+      "folder_id": "105824749679",
+      "listed_size": 2939949,
+      "listing_page": 1,
+      "download_seconds": 0.71,
+      "local_path": "/tmp/ebsd/data/200303_Ni4N5_034_specialHolder1stTry/reg1_otherSide.ang",
+      "downloaded_size": 2939949,
+      "sha256": "b868785dc843f990d01cbba35638c04b66737ad6fac5cec618559d4d4c16f76c",
+      "size_matches_listing": true
+    },
+    {
+      "box_path": "200423_Ni4N5_069/Scan4_lowQualityRegion.ang",
+      "status": "ok",
+      "file_id": "656961273759",
+      "folder_id": "111263829384",
+      "listed_size": 2474602,
+      "listing_page": 1,
+      "download_seconds": 0.68,
+      "local_path": "/tmp/ebsd/data/200423_Ni4N5_069/Scan4_lowQualityRegion.ang",
+      "downloaded_size": 2474602,
+      "sha256": "072a388ba0b3a1b6373f555d39dfef086df6751b058a155779a127fafb809ccd",
+      "size_matches_listing": true
+    },
+    {
+      "box_path": "200423_Ni4N5_069_s2/Scan1.ang",
+      "status": "ok",
+      "file_id": "656965041039",
+      "folder_id": "111268364991",
+      "listed_size": 28145303,
+      "listing_page": 1,
+      "download_seconds": 1.46,
+      "local_path": "/tmp/ebsd/data/200423_Ni4N5_069_s2/Scan1.ang",
+      "downloaded_size": 28145303,
+      "sha256": "f6e12d4c42e87198623404ce791095e7d70c782f0ef2086ba2311460c1d5a663",
+      "size_matches_listing": true
+    },
+    {
+      "box_path": "200423_Ni4N5_069_s2/Scan1_as_is_export.ang",
+      "status": "ok",
+      "file_id": "657808871847",
+      "folder_id": "111268364991",
+      "listed_size": 40231781,
+      "listing_page": 1,
+      "download_seconds": 1.51,
+      "local_path": "/tmp/ebsd/data/200423_Ni4N5_069_s2/Scan1_as_is_export.ang",
+      "downloaded_size": 40231781,
+      "sha256": "c50ba24ac6091f5177fe85c71690137640c6f4d4ee064f4237a38091d01add85",
+      "size_matches_listing": true
+    },
+    {
+      "box_path": "200205_Ni4N5_028_s1/reg1_step5um.ang",
+      "status": "ok",
+      "file_id": "617383506644",
+      "folder_id": "103645388900",
+      "listed_size": 4218667,
+      "listing_page": 1,
+      "download_seconds": 0.8,
+      "local_path": "/tmp/ebsd/data/200205_Ni4N5_028_s1/reg1_step5um.ang",
+      "downloaded_size": 4218667,
+      "sha256": "bba4a1c599f4ad3ed0fa517b8dc46d15d5089662e4ee023efc621a584b9cb37c",
+      "size_matches_listing": true
+    },
+    {
+      "box_path": "200305_Ni4N5_033,053_sharpie_grooving/Ni4N5_053_grooves/reg1.ang",
+      "status": "ok",
+      "file_id": "628636121670",
+      "folder_id": "105825269959",
+      "listed_size": 6628084,
+      "listing_page": 1,
+      "download_seconds": 0.94,
+      "local_path": "/tmp/ebsd/data/200305_Ni4N5_033,053_sharpie_grooving/Ni4N5_053_grooves/reg1.ang",
+      "downloaded_size": 6628084,
+      "sha256": "57706af7f45c39506836c9f8b01bac26f7eee96227753fed5f7183a626e2299d",
+      "size_matches_listing": true
+    }
+  ],
+  "folder_listings": {
+    "/": [
+      {
+        "type": "folder",
+        "id": "117776990536",
+        "name": "200711_NiCube_001",
+        "size": 5739,
+        "page": 1
+      },
+      {
+        "type": "folder",
+        "id": "115826705184",
+        "name": "200616_Ni4N5_007,081_Ni_003b2",
+        "size": 2313776987,
+        "page": 1
+      },
+      {
+        "type": "folder",
+        "id": "112858439692",
+        "name": "200511_Ni4N5_081_postEP",
+        "size": 130400305,
+        "page": 1
+      },
+      {
+        "type": "folder",
+        "id": "112467157675",
+        "name": "200507_Ni4N5_081",
+        "size": 64725949,
+        "page": 1
+      },
+      {
+        "type": "folder",
+        "id": "112201670572",
+        "name": "200504_Ni4N5_069",
+        "size": 93969252,
+        "page": 1
+      },
+      {
+        "type": "folder",
+        "id": "111263829384",
+        "name": "200423_Ni4N5_069",
+        "size": 8220619946,
+        "page": 1
+      },
+      {
+        "type": "folder",
+        "id": "111269662224",
+        "name": "DREAM.3D",
+        "size": 3572212893,
+        "page": 1
+      },
+      {
+        "type": "folder",
+        "id": "111435516731",
+        "name": "MTEX",
+        "size": 519497998,
+        "page": 1
+      },
+      {
+        "type": "folder",
+        "id": "111268364991",
+        "name": "200423_Ni4N5_069_s2",
+        "size": 614160334,
+        "page": 1
+      },
+      {
+        "type": "folder",
+        "id": "107686617913",
+        "name": "EDS",
+        "size": 109126766,
+        "page": 1
+      },
+      {
+        "type": "folder",
+        "id": "107686433445",
+        "name": "200321_Ni4N5_075",
+        "size": 37115844,
+        "page": 1
+      },
+      {
+        "type": "folder",
+        "id": "105825708478",
+        "name": "200305_Ni4N5_033,053_sharpie_grooving",
+        "size": 821504077,
+        "page": 1
+      },
+      {
+        "type": "folder",
+        "id": "105826798521",
+        "name": "200227_Ni4N5_028",
+        "size": 382449066,
+        "page": 1
+      },
+      {
+        "type": "folder",
+        "id": "105824749679",
+        "name": "200303_Ni4N5_034_specialHolder1stTry",
+        "size": 277867582,
+        "page": 1
+      },
+      {
+        "type": "folder",
+        "id": "105416038953",
+        "name": "accessories",
+        "size": 437675,
+        "page": 1
+      },
+      {
+        "type": "folder",
+        "id": "103945120584",
+        "name": "200218_Ni4N5_039",
+        "size": 2818734,
+        "page": 1
+      },
+      {
+        "type": "folder",
+        "id": "103645354313",
+        "name": "200212_Ni4N5_030_s1",
+        "size": 373198434,
+        "page": 1
+      },
+      {
+        "type": "folder",
+        "id": "103644330722",
+        "name": "200206_Ni4N5_028_stack",
+        "size": 130304342,
+        "page": 1
+      },
+      {
+        "type": "folder",
+        "id": "103646064119",
+        "name": "200206_Ni4N5_028_s2",
+        "size": 482164999,
+        "page": 1
+      },
+      {
+        "type": "folder",
+        "id": "103645388900",
+        "name": "200205_Ni4N5_028_s1",
+        "size": 360820799,
+        "page": 1
+      },
+      {
+        "type": "folder",
+        "id": "103644053113",
+        "name": "200203_Ni4N5_028_s1",
+        "size": 812448678,
+        "page": 2
+      },
+      {
+        "type": "folder",
+        "id": "103645313806",
+        "name": "191231_Ni4N5_007_s2",
+        "size": 30935015,
+        "page": 2
+      },
+      {
+        "type": "folder",
+        "id": "103645053910",
+        "name": "191204_Ni4N5_001a_side1",
+        "size": 153578523,
+        "page": 2
+      },
+      {
+        "type": "folder",
+        "id": "103644968165",
+        "name": "200215_Ni4N5_038",
+        "size": 348164837,
+        "page": 2
+      },
+      {
+        "type": "folder",
+        "id": "103642070633",
+        "name": "191119_Ni4N5_001_side1",
+        "size": 12549050,
+        "page": 2
+      },
+      {
+        "type": "folder",
+        "id": "92883239500",
+        "name": "191108_Ni_003b2a_side1",
+        "size": 1998900986,
+        "page": 2
+      },
+      {
+        "type": "folder",
+        "id": "93743931875",
+        "name": "191116_Ni200_002_side1",
+        "size": 500845153,
+        "page": 2
+      },
+      {
+        "type": "folder",
+        "id": "91359004247",
+        "name": "191026_Ni_003b1a",
+        "size": 153841828,
+        "page": 2
+      },
+      {
+        "type": "folder",
+        "id": "91852100361",
+        "name": "191031_Ni_003b1a",
+        "size": 426096959,
+        "page": 2
+      },
+      {
+        "type": "folder",
+        "id": "90765690421",
+        "name": "191021_Si_004_SOP",
+        "size": 747058242,
+        "page": 2
+      },
+      {
+        "type": "folder",
+        "id": "90560890230",
+        "name": "191018_Si_004_SOP",
+        "size": 30828128,
+        "page": 2
+      },
+      {
+        "type": "folder",
+        "id": "58507726061",
+        "name": "EBSD - Sterling Baird (Shared Data)",
+        "size": 3801597675,
+        "page": 2
+      },
+      {
+        "type": "folder",
+        "id": "58780534890",
+        "name": "EBSD - Sterling Baird (SEM-OIM)",
+        "size": 114568030,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "660040036391",
+        "name": "circumCircleSquare.nb",
+        "size": 10303,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "657495283723",
+        "name": "clean.txt",
+        "size": 2878,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "657477425024",
+        "name": "clean_rotate.txt",
+        "size": 2879,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "656974758903",
+        "name": "test2.txt",
+        "size": 2877,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "619168915062",
+        "name": "EBSD_shadowing.nb",
+        "size": 109053,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "625498393101",
+        "name": "EBSD_shadowing_CB165backup.nb",
+        "size": 109567,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "625509064284",
+        "name": "EBSD_shadowing_cropped.mp4",
+        "size": 130514,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "625507472224",
+        "name": "EBSD_shadowing_CB165backup.nb~",
+        "size": 106589,
+        "page": 3
+      },
+      {
+        "type": "file",
+        "id": "625507332205",
+        "name": "wolframEBSDholderFigure.JPG",
+        "size": 29551,
+        "page": 3
+      },
+      {
+        "type": "file",
+        "id": "625506777184",
+        "name": "EBSD_shadowing_backup.nb~",
+        "size": 86617,
+        "page": 3
+      },
+      {
+        "type": "file",
+        "id": "624788979362",
+        "name": "micro_vise.txt",
+        "size": 150,
+        "page": 3
+      },
+      {
+        "type": "file",
+        "id": "621935236429",
+        "name": "EBSD_chamber_stubHolders.pptx",
+        "size": 134328,
+        "page": 3
+      },
+      {
+        "type": "file",
+        "id": "624122360356",
+        "name": "EBSD_shadowing.nb~",
+        "size": 98867,
+        "page": 3
+      },
+      {
+        "type": "file",
+        "id": "623781746014",
+        "name": "EBSD_shadowing.nb~~",
+        "size": 91539,
+        "page": 3
+      },
+      {
+        "type": "file",
+        "id": "619167644383",
+        "name": "EBSD_shadowing_backup.nb",
+        "size": 86203,
+        "page": 3
+      },
+      {
+        "type": "file",
+        "id": "615797287155",
+        "name": "191231-200212.zip",
+        "size": 1168523814,
+        "page": 3
+      },
+      {
+        "type": "file",
+        "id": "549711745313",
+        "name": "191031_Ni_003b1a.zip",
+        "size": 741011134,
+        "page": 3
+      },
+      {
+        "type": "file",
+        "id": "547576174602",
+        "name": "191026_Ni_003b1a.zip",
+        "size": 909067865,
+        "page": 3
+      },
+      {
+        "type": "file",
+        "id": "543673407819",
+        "name": "EBSD_SOP.docx",
+        "size": 11106,
+        "page": 3
+      },
+      {
+        "type": "file",
+        "id": "385696121653",
+        "name": "OIM DC 7.2 Manual.pdf",
+        "size": 43715349,
+        "page": 3
+      },
+      {
+        "type": "file",
+        "id": "385695179974",
+        "name": "OIM Analysis 5_3  Manual.pdf",
+        "size": 62023777,
+        "page": 3
+      },
+      {
+        "type": "file",
+        "id": "382538122828",
+        "name": "pre_processing.mlx",
+        "size": 7191,
+        "page": 3
+      }
+    ],
+    "200507_Ni4N5_081": [
+      {
+        "type": "file",
+        "id": "662286522475",
+        "name": "Thumbs.db",
+        "size": 130560,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "662287293127",
+        "name": "scan1_IQ.bmp",
+        "size": 1024054,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "662280196261",
+        "name": "scan1_IPF.bmp",
+        "size": 1024054,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "662285880781",
+        "name": "scan1_ExtraSlns.txt",
+        "size": 681225,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "662285141837",
+        "name": "scan1.osc",
+        "size": 4160551,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "662286056826",
+        "name": "scan1.ohp",
+        "size": 3029751,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "662277413980",
+        "name": "scan1.ang",
+        "size": 671015,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "662288855458",
+        "name": "overview.tif",
+        "size": 26962568,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "662290049720",
+        "name": "im_tilt.tif",
+        "size": 6760563,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "662288010539",
+        "name": "im_001.tif",
+        "size": 6760541,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "662282298883",
+        "name": "im_.tif",
+        "size": 6760542,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "662287041312",
+        "name": "200x.tif",
+        "size": 6760525,
+        "page": 1
+      }
+    ],
+    "200511_Ni4N5_081_postEP": [
+      {
+        "type": "file",
+        "id": "666844051519",
+        "name": "boxscan_001andRepeat_IQvsYpos.png",
+        "size": 162303,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "664168755243",
+        "name": "run.m",
+        "size": 1154,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "664089774892",
+        "name": "GB_001_postScans_exp15.tif",
+        "size": 6760611,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "664089773692",
+        "name": "GB.tif",
+        "size": 6760621,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "664089772492",
+        "name": "boxscan_001_repeat.JPG",
+        "size": 58105,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "664089771292",
+        "name": "GB_001_postScans_exp15_autoBrightCont.tif",
+        "size": 6760611,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "664089768892",
+        "name": "CCD_topview_001.tif",
+        "size": 20202426,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "664089767692",
+        "name": "comments.txt",
+        "size": 161,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "664089766492",
+        "name": "boxscan_001_repeat_ExtraSlns.txt",
+        "size": 394878,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "664089765292",
+        "name": "GB_overview_repeat.tif",
+        "size": 6760609,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "664089764092",
+        "name": "boxscan_001.bmp",
+        "size": 12000054,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "664089761692",
+        "name": "boxscan_001.osc",
+        "size": 2856975,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "664089760492",
+        "name": "boxscan_001.ang",
+        "size": 390822,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "664089759292",
+        "name": "GB_repeat.tif",
+        "size": 6760621,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "664089758092",
+        "name": "CCD_topview_002.tif",
+        "size": 20202425,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "664089756892",
+        "name": "boxscan_001_repeat.ohp",
+        "size": 1728225,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "664089755692",
+        "name": "GB_001.tif",
+        "size": 6760611,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "664089754492",
+        "name": "GB_001_repeat_001.tif",
+        "size": 6760611,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "664089753292",
+        "name": "boxscan_001.ohp",
+        "size": 1722849,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "664089752092",
+        "name": "boxscan_001_repeat.ang",
+        "size": 390823,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "664089750892",
+        "name": "boxscan_001_ExtraSlns.txt",
+        "size": 395064,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "664089749692",
+        "name": "boxscan_001.JPG",
+        "size": 57162,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "664089748492",
+        "name": "CCD_sideview.tif",
+        "size": 6128224,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "664089747292",
+        "name": "boxscan_001_repeat.osc",
+        "size": 2856863,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "664089746092",
+        "name": "GB_overview.tif",
+        "size": 6760609,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "664089744892",
+        "name": "GB_001_repeat.tif",
+        "size": 6760611,
+        "page": 2
+      }
+    ],
+    "200303_Ni4N5_034_specialHolder1stTry": [
+      {
+        "type": "file",
+        "id": "628646175250",
+        "name": "Thumbs.db",
+        "size": 18944,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628647491544",
+        "name": "sampTilt70_navMontage_grphx.tif",
+        "size": 26962539,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628633730668",
+        "name": "sampTilt70_navMontage.tif",
+        "size": 26962539,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628636586190",
+        "name": "reg2_otherSide.tif",
+        "size": 26962552,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628636661783",
+        "name": "reg1_otherSide_IPF.bmp",
+        "size": 3141686,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628644909944",
+        "name": "reg1_otherSide_ExtraSlns.txt",
+        "size": 2852124,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628647677639",
+        "name": "reg1_otherSide.osc",
+        "size": 14606751,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628636518427",
+        "name": "reg1_otherSide.ohp",
+        "size": 12658847,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628645257908",
+        "name": "reg1_otherSide.ang",
+        "size": 2939949,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628647160810",
+        "name": "reg1_IPF.bmp",
+        "size": 3141686,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628636759766",
+        "name": "reg1_ExtraSlns.txt",
+        "size": 2983068,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628642769192",
+        "name": "reg1_CCD.JPG",
+        "size": 419700,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628647508245",
+        "name": "reg1.tif",
+        "size": 1701875,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628636532886",
+        "name": "reg1.osc",
+        "size": 14630287,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628633771336",
+        "name": "reg1.oim",
+        "size": 122146304,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628645416606",
+        "name": "reg1.ohp",
+        "size": 12066015,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628647386729",
+        "name": "reg1.ang",
+        "size": 2928184,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628647385528",
+        "name": "README.txt",
+        "size": 818,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628646992088",
+        "name": "OIM_shadowing_hough.JPG",
+        "size": 238274,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628636336589",
+        "name": "OIM_shadowing_bands.JPG",
+        "size": 258023,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628647029229",
+        "name": "OIM_shadowing.JPG",
+        "size": 247417,
+        "page": 2
+      }
+    ],
+    "200423_Ni4N5_069": [
+      {
+        "type": "folder",
+        "id": "111268977386",
+        "name": "stack_test",
+        "size": 6785482967,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "657861902292",
+        "name": "align_misorientations.txt",
+        "size": 13,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "657855996095",
+        "name": "align.txt",
+        "size": 112,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "657808648408",
+        "name": "Scan3_IPF.tif",
+        "size": 41910624,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656979477730",
+        "name": "Scan3_1_Mod.ang",
+        "size": 30482858,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656974021308",
+        "name": "Scan3_1_Mod.h5",
+        "size": 11882667,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656951536614",
+        "name": "Scan3_1_Mod.osc",
+        "size": 13903644,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "657470037213",
+        "name": "IPF.png",
+        "size": 376373,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656968086706",
+        "name": "Scan3_2_Mod.ang",
+        "size": 30482858,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656967180525",
+        "name": "Scan3_2_Mod.h5",
+        "size": 11882667,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656969350900",
+        "name": "Scan3_2_Mod.osc",
+        "size": 13904155,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656952545655",
+        "name": "Thumbs.db",
+        "size": 68096,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656961557904",
+        "name": "side1.oim",
+        "size": 543253504,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656950562977",
+        "name": "Scan4_lowQualityRegion_ExtraSlns.txt",
+        "size": 2435577,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656962256112",
+        "name": "Scan4_lowQualityRegion.osc",
+        "size": 12488423,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656959132736",
+        "name": "Scan4_lowQualityRegion.ohp",
+        "size": 11164029,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656961273759",
+        "name": "Scan4_lowQualityRegion.ang",
+        "size": 2474602,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656955555693",
+        "name": "Scan4_ETD_OIM_overlay.JPG",
+        "size": 125815,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656950664706",
+        "name": "Scan3_ExtraSlns.txt",
+        "size": 20766342,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656951814951",
+        "name": "Scan3_2.osc",
+        "size": 98068479,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656962286731",
+        "name": "Scan3_1.osc",
+        "size": 98068479,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "656958945154",
+        "name": "Scan3.ohp",
+        "size": 95342611,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "656949125617",
+        "name": "Scan3.ang",
+        "size": 20915892,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "656949772467",
+        "name": "Scan2_ExtraSlns.txt",
+        "size": 847044,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "656952797908",
+        "name": "Scan2.osc",
+        "size": 5196255,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "656960491106",
+        "name": "Scan2.ohp",
+        "size": 4158499,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "656953807257",
+        "name": "Scan2.ang",
+        "size": 899387,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "656951454984",
+        "name": "Scan1_ExtraSlns.txt",
+        "size": 52917,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "656949237941",
+        "name": "Scan1.osc",
+        "size": 1305255,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "656960860446",
+        "name": "Scan1.ohp",
+        "size": 247653,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "656954033331",
+        "name": "Scan1.ang",
+        "size": 58011,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "656951913621",
+        "name": "rotation_tilt_corrections.xlsx",
+        "size": 32660,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "656951396281",
+        "name": "overview_PreRotationCorrection.tif",
+        "size": 53848701,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "656953746057",
+        "name": "OIM_SEM_scanArea.bmp",
+        "size": 27000054,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "656949169541",
+        "name": "OIM_SEM.bmp",
+        "size": 27000054,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "656950398384",
+        "name": "expArea_postRotCorr.tif",
+        "size": 20203630,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "656948976817",
+        "name": "expAreaTop_cleanDataBoundary.tif",
+        "size": 20203670,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "656954754658",
+        "name": "CCD_topview.tif",
+        "size": 20202392,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "656949417822",
+        "name": "CCD_sideview.tif",
+        "size": 6128222,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "656937039583",
+        "name": "200423_Ni4N5_069.txt",
+        "size": 974,
+        "page": 2
+      }
+    ],
+    "200423_Ni4N5_069_s2": [
+      {
+        "type": "file",
+        "id": "657808871847",
+        "name": "Scan1_as_is_export.ang",
+        "size": 40231781,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "657804085535",
+        "name": "Scan1_IPF.tif",
+        "size": 47157082,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "657522160121",
+        "name": "Scan1_Mod_Flipped.ang",
+        "size": 55777141,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "657492336463",
+        "name": "Scan1_Mod.ang",
+        "size": 40851781,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "657495738502",
+        "name": "Scan1_Mod.h5",
+        "size": 15257067,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "657483204176",
+        "name": "Scan1_Mod.osc",
+        "size": 18411644,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "657472420700",
+        "name": "IPF.bmp",
+        "size": 3358774,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656965842330",
+        "name": "Scan1_ExtraSlns.txt",
+        "size": 28084791,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656973079702",
+        "name": "Scan1.osc",
+        "size": 131855559,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656972459562",
+        "name": "Scan1.ohp",
+        "size": 119754693,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656965041039",
+        "name": "Scan1.ang",
+        "size": 28145303,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656969771973",
+        "name": "rotation_tilt_corrections.xlsx",
+        "size": 32673,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656972325107",
+        "name": "overview_PreRotationCorrection.tif",
+        "size": 53848718,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656969995881",
+        "name": "expArea_postRotCorr.tif",
+        "size": 5062697,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656969005385",
+        "name": "CCD_topview.tif",
+        "size": 20202395,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "656969292531",
+        "name": "CCD_sideview.tif",
+        "size": 6128235,
+        "page": 1
+      }
+    ],
+    "200205_Ni4N5_028_s1": [
+      {
+        "type": "file",
+        "id": "617376413178",
+        "name": "Thumbs.db",
+        "size": 18432,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "617383368874",
+        "name": "reg1_step8um_ExtraSlns.txt",
+        "size": 1688694,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "617383371129",
+        "name": "reg1_step8um.osc",
+        "size": 8768623,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "617383698197",
+        "name": "reg1_step8um.ohp",
+        "size": 7741281,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "617383376458",
+        "name": "reg1_step8um.ang",
+        "size": 1659918,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "617381767160",
+        "name": "reg1_step5um_ExtraSlns.txt",
+        "size": 4298739,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "617389796808",
+        "name": "reg1_step5um.osc",
+        "size": 20688151,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "617375548018",
+        "name": "reg1_step5um.ohp",
+        "size": 19700049,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "617383506644",
+        "name": "reg1_step5um.ang",
+        "size": 4218667,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "617383557185",
+        "name": "reg1_step50um_ExtraSlns.txt",
+        "size": 45756,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "617389314646",
+        "name": "reg1_step50um.osc",
+        "size": 1262639,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "617383450644",
+        "name": "reg1_step50um.ohp",
+        "size": 208450,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "617383643917",
+        "name": "reg1_step50um.ang",
+        "size": 48022,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "617374826977",
+        "name": "reg1_step3um_ExtraSlns.txt",
+        "size": 11941014,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "617383537255",
+        "name": "reg1_step3um.txt",
+        "size": 58,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "617379381600",
+        "name": "reg1_step3um.osc",
+        "size": 55493199,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "617379438609",
+        "name": "reg1_step3um.ohp",
+        "size": 54618945,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "617383391545",
+        "name": "reg1_step3um.ang",
+        "size": 11687533,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "617383404125",
+        "name": "reg1_OIM_ETD.bmp",
+        "size": 27000054,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "617383937217",
+        "name": "reg1.oim",
+        "size": 82488320,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "617383723306",
+        "name": "70tilt_centerFiducial_650x_20kV.tif",
+        "size": 6760578,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "617388554465",
+        "name": "0tilt_overview_17x.tif",
+        "size": 26962582,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "617373853267",
+        "name": "0tilt_centerFiducial_120x_5kV.tif",
+        "size": 6760549,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "617383587484",
+        "name": "0tilt_centerFiducial_120x_20kV.tif",
+        "size": 6760546,
+        "page": 2
+      }
+    ],
+    "200305_Ni4N5_033,053_sharpie_grooving": [
+      {
+        "type": "folder",
+        "id": "105824814427",
+        "name": "Ni4N5_033_sharpie",
+        "size": 544728838,
+        "page": 1
+      },
+      {
+        "type": "folder",
+        "id": "105825269959",
+        "name": "Ni4N5_053_grooves",
+        "size": 276661575,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628642532973",
+        "name": "Thumbs.db",
+        "size": 113664,
+        "page": 1
+      }
+    ],
+    "200305_Ni4N5_033,053_sharpie_grooving/Ni4N5_053_grooves": [
+      {
+        "type": "file",
+        "id": "628646942191",
+        "name": "tilt70_middle_TJ_003.tif",
+        "size": 1701879,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628645329232",
+        "name": "tilt70_middle_TJ_002.tif",
+        "size": 6760564,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628637204282",
+        "name": "tilt70_middle_TJ_001.tif",
+        "size": 6760562,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628636502845",
+        "name": "tilt70_middle_TJ.tif",
+        "size": 1701891,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628642335405",
+        "name": "tilt70_middle_grain_005.tif",
+        "size": 6760557,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628644327655",
+        "name": "tilt70_middle_grain_004.tif",
+        "size": 1701897,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628639249947",
+        "name": "tilt70_middle_grain_003.tif",
+        "size": 6760555,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628633297435",
+        "name": "tilt70_middle_grain_002.tif",
+        "size": 6760565,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628643478902",
+        "name": "tilt70_middle_grain_001.tif",
+        "size": 1701897,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628640238085",
+        "name": "tilt70_middle_grains.tif",
+        "size": 6760561,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628646504281",
+        "name": "tilt70_middle_grain.tif",
+        "size": 6760556,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628636985868",
+        "name": "tilt70_middle_GBs.tif",
+        "size": 6760555,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628639763662",
+        "name": "tilt70_edge_GBs_002.tif",
+        "size": 6760548,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628646480141",
+        "name": "tilt70_edge_GBs_001.tif",
+        "size": 6760554,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628638597633",
+        "name": "tilt70_edge_GBs.tif",
+        "size": 1701874,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628639737826",
+        "name": "reg1_ExtraSlns.txt",
+        "size": 6578355,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628622574774",
+        "name": "reg1.osc",
+        "size": 31681351,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628639635013",
+        "name": "reg1.ohp",
+        "size": 29828223,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628636121670",
+        "name": "reg1.ang",
+        "size": 6628084,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628644495518",
+        "name": "OIM_pattern.JPG",
+        "size": 226000,
+        "page": 1
+      },
+      {
+        "type": "file",
+        "id": "628637923925",
+        "name": "Ni4N5_053_grooves.oim",
+        "size": 117238784,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "628646281210",
+        "name": "IPF_original.bmp",
+        "size": 3153974,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "628646210108",
+        "name": "IPF_cleaned.bmp",
+        "size": 3153974,
+        "page": 2
+      },
+      {
+        "type": "file",
+        "id": "628637210612",
+        "name": "CCD_tilt70_EBSD_det.tif",
+        "size": 2057815,
+        "page": 2
+      }
+    ]
+  }
+}
