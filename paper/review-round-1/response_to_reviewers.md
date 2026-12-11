@@ -46,10 +46,16 @@ Ordered by how much they affect the response.
    on the tantalum stack. Without it, the revision consistently says
    "pyrometer-indicated" and gives an uncertainty budget, which Reviewer 2
    explicitly accepts as the alternative.
-3. **Polished-control EBSD comparison (Needs new data, or existing data).**
-   See R1.1 below. The lab's Box archive contains an as-annealed scan and a
-   post-electropolish scan of the same specimen (`Ni4N5_081`), which may
-   serve as the polished control.
+3. **Polished-control EBSD comparison (Needs new data).** See R1.1 below.
+   The only before/after pair in the Box archive (`Ni4N5_081`) cannot serve:
+   the as-annealed scan was indexed against a SiGe phase file and the
+   post-electropolish scan is a drifting 5 nm-step line strip at a
+   different working distance (`ebsd_quality/EBSD_SUMMARY.md`). Options:
+   electropolish half of an annealed specimen and map both halves in one
+   session, or check the uncatalogued Box folders (for example
+   `191116_Ni200_002_side1`, `191108_Ni_003b2a_side1`) for an older
+   polished scan. The repository's `CATALOG.csv` lists only the first page
+   of each Box folder, so these folders were not in it.
 4. **Grain-size statistics for Ni and YSZ (Needs new data).** Grain-size
    distributions (number of grains, mean ± SD, histograms) from comparable
    pre- and post-anneal micrographs, plus the measurement method. The YSZ
@@ -67,7 +73,7 @@ Ordered by how much they affect the response.
    about $16.5k; retrofit components itemized; total about $38k).
 7. **YSZ survey table in the SI (Decision).** The authors decided on
    2026-08-11 not to include the extreme-temperature YSZ survey table. This
-   revision inserts it (SI Table S2), because Reviewer 2 asks for the run
+   revision inserts it (SI Table S3), because Reviewer 2 asks for the run
    identifier and conditions of the 2500 °C anneal and Reviewer 1's
    annotation A19 asks for evidence behind the failure-mode statement. To
    undo, delete the marked block in `SI.tex`. Note a conflict to resolve:
@@ -96,7 +102,9 @@ Ordered by how much they affect the response.
    removed on 2026-08-12). A new tagged Zenodo version is needed.
 10. **Length.** The added material lengthens the main text by about one
     page (the compiled PDF goes from 8 to 9 pages including references).
-    Most of the new detail went into the SI; trim if needed.
+    Most of the new detail went into the SI; trim if needed. The abstract
+    is about 245 words (was about 235); check it against the journal's
+    limit.
 
 ---
 
@@ -109,13 +117,45 @@ Ordered by how much they affect the response.
 > polished controls …
 
 **Draft reply.** We thank the reviewer for highlighting this result and
-agree that it needs numbers. EBSD_RESPONSE_PLACEHOLDER
+agree that it needs numbers. We computed the statistics the reviewer lists directly from the raw
+orientation-map files (TSL `.ang`) of the unprepared specimens, with no
+data cleanup. In the map of Fig. 4(a), 89 % of points index with a
+confidence index (CI) of at least 0.1 (83 % with CI ≥ 0.2; mean CI 0.47;
+mean band fit 1.16°; 0.02 % of points without a solution). In a 2.9 by
+2.7 mm map of the Fig. 4(b) specimen, 84 % of points on the specimen do
+(mean CI 0.37). A 1 mm² map of the specimen of Fig. 3 reaches 93 % (mean
+CI 0.65). We also report the scans that indexed poorly: a region chosen
+for its rough surface (52 %), a specimen from a separate grooving trial
+(34 %), and a scan shadowed by a trial specimen holder (3 %). New SI
+Sec. SIII.A and Table S2 list all nine scans, with grid, step size, area,
+number of points, CI fractions, mean CI, no-solution fraction, and band
+fit. Image-quality values are not compared between sessions because they
+depend on detector settings that the files do not record. As an
+independent check, the open-source PyEBSDIndex package indexes all nine
+saved raw patterns as face-centered cubic nickel (3–8 of 9 bands matched;
+mean band fit 0.22–0.62°). On the polished control, our archive holds an
+as-annealed map and a post-electropolishing scan of one specimen, but they
+are not comparable: the as-annealed map was indexed against a
+silicon–germanium phase file, and the electropolished scan is a single
+drifting line strip at 5 nm steps taken at a different working distance.
+We therefore removed the claim that the patterns rival those of polished
+specimens and now state that the values show that unprepared surfaces
+index well, not that they match polished ones. [If a polished control is
+measured (action item 3), add the comparison here.]
 
-**Change.** EBSD_CHANGE_PLACEHOLDER The overstated phrase "rivaling that of
+**Change.** Sec. V: new quantitative paragraph (indexed fractions, mean CI, the
+poorly indexing scans, no polished control); abstract ("84 to 89 % of map
+points indexed with a confidence index of at least 0.1"); new SI
+Sec. SIII.A and Table S2 (nine scans), plus the PyEBSDIndex re-indexing;
+analysis files in `paper/review-round-1/ebsd_quality/`. The overstated phrase "rivaling that of
 high-quality polishing procedures and without scratch artifacts" was
 removed.
 
-**Status.** EBSD_STATUS_PLACEHOLDER
+**Status.** Partly done. Statistics are done. A polished control under identical
+conditions is action item 3; the authors should also confirm that the
+`069_s2/Scan1` map is the source of Fig. 4(b) (a `\todo` in Sec. V) and
+add a citation for the CI ≥ 0.1 criterion (suggested: D. P. Field,
+Ultramicroscopy 67, 1 (1997); not yet in `references.bib`).
 
 ### R1.2. Repeatability is not accuracy; quantify the emissivity uncertainty (also A4, A13, A16)
 
@@ -205,7 +245,7 @@ Conclusions; abstract ("affordable" → "accessible").
 | A16 | Calibration/uncertainty evidence at 2500 °C | Sec. V A now states that the 2500 °C value is the pyrometer reading of the top tantalum face and carries the largest emissivity-ratio uncertainty (±38 °C for ±1 %; reads high for metals with K = 1); SI Table S1. Fixed-point check at this temperature is action item 2. | Partly done |
 | A17 | Box vs. induction furnace is not a controlled comparison | Reframed as a demonstration (Sec. V A, Conclusions); removed from the abstract. | Done |
 | A18 | Cost claim needs numbers | See R1.4. | Decision |
-| A19 | "Every failure mode was a contact reaction" is too absolute | Now "The failures observed in the tested configurations were associated with contact reactions …, as summarized in the supplementary material", with the run record as SI Table S2. | Done (pending decision 7) |
+| A19 | "Every failure mode was a contact reaction" is too absolute | Now "The failures observed in the tested configurations were associated with contact reactions …, as summarized in the supplementary material", with the run record as SI Table S3. | Done (pending decision 7) |
 | A20 | Show power drift and pressure/gas stability over long soaks | Sec. IV and SI Fig. S7: command 1.054 ± 0.019 V (20 h) and 1.104 ± 0.050 V (40 h), drift +0.17 and −0.08 % per hour; flow 20.00–20.10 SCCM; chamber pressure was not logged (stated). Conclusions mention the < 0.2 %/h drift. | Done |
 | A21 | Archive contents (tagged software, wiring, interlocks, calibration data, raw EBSD, licenses, build guide) | See action item 9. | Needs author action |
 
@@ -273,7 +313,7 @@ tantalum and was punctured, which tripped the system's interlock. This run
 predates systematic retention of temperature traces in the ceramic work,
 so no time–temperature trace exists for it; we state this explicitly. We
 have added the laboratory record of all extreme-temperature YSZ runs as SI
-Table S2, which links each run (identified by date) to its sample assembly,
+Table S3, which links each run (identified by date) to its sample assembly,
 duration, grain growth, outcome, and retained trace files, including an
 8 h run at a pyrometer-indicated 2475 °C with retained traces. [Atmosphere
 and pressure for the 2500 °C run: the main text says the ceramic work used
@@ -283,7 +323,7 @@ now state the method and present the box-furnace comparison as a
 demonstration, not a rate comparison. [Add statistics and XRD/Raman:
 action items 4 and 5.]
 
-**Change.** Sec. V A; SI Fig. S9 caption; new SI Table S2 (decision 7).
+**Change.** Sec. V A; SI Fig. S9 caption; new SI Table S3 (decision 7).
 
 **Status.** Partly done (no trace exists; statistics and phase check need
 new work).
@@ -333,3 +373,4 @@ campaigns; see also action item 1).
 | MFC accuracy | 1 % of full scale | `100L_Sierra_MFC.pdf` |
 | 2500 °C / 45 min YSZ run | 11 Mar 2024; 20 mm Ta / YSZ / 20 mm Ta / BN / alumina rod / Teflon rod; 20 → 90 µm; quartz punctured, system stopped; no trace file | `Grain Growth Summary.pdf` p. 14 (repository root) |
 | PyEBSDIndex re-indexing | 9/9 patterns indexed as FCC Ni; mean band fit 0.22–0.62° | `paper/kikuchi_indexing/results.csv` |
+| EBSD indexing statistics | Fig. 4(a) map (`Ni4N5_034` `reg1`): CI ≥ 0.1 89.0 %, mean CI 0.47; `Ni4N5_069` `069_s2/Scan1` specimen region: 84.0 %, mean CI 0.37 (82.7–85.7 % for 15–85 µm averaging windows); `Ni4N5_028` 1 mm² map: 93.0 %, mean CI 0.65; low cases 52.4 / 34.4 / 3.0 % | `paper/review-round-1/ebsd_quality/ebsd_metrics.json` (raw `.ang` files from the lab's public Box share; SHA-256 recorded) |

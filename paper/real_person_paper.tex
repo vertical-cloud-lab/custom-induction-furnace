@@ -75,37 +75,37 @@ Provo, Utah 84602, USA}
 % those terms' first body mentions.
 \begin{abstract}
 High-temperature vacuum annealing near a metal's melting point drives
-controlled grain growth, but it normally requires an expensive turn-key
-vacuum induction furnace. We retrofit a bare commercial radiofrequency
+controlled grain growth, but it normally requires a turn-key vacuum
+induction furnace. We retrofit a bare commercial radiofrequency
 (RF) induction generator with computer power control through LabVIEW,
 dual-wavelength optical temperature feedback, and a high-vacuum
 quartz-tube chamber with inert-gas backfill. A machined graphite crucible
 doubles as a susceptor, an RF-absorbing element that heats the specimen
-it encloses. The only requirement is a monotonic analog power-control
-input, so the retrofit transfers between generators. Our reference build
+it encloses. Because it needs only a monotonic analog power-control
+input, the retrofit transfers between generators. Our reference build
 uses a 6\,kW solid-state generator. Surprisingly, nickel annealed in this
 system produced high-quality electron backscatter diffraction (EBSD)
-patterns with zero specimen preparation. Samples went directly from the
-furnace to the electron microscope without grinding, polishing, or
-etching. The EBSD maps indexed hundreds of equiaxed grains delineated by
-deep thermal grooves. A modified sample assembly extends the furnace to
+patterns straight from the furnace, without grinding, polishing, or
+etching. Without data cleanup, 84 to 89\,\% of map points indexed with a
+confidence index of at least 0.1, resolving hundreds of equiaxed grains
+delineated by deep thermal grooves. A modified sample assembly extends the furnace to
 ceramics that do not couple to the RF field. It coarsened
 yttria-stabilized zirconia (YSZ) grains from about 20 to 90\,\textmu m in
 45\,min at a pyrometer-indicated 2500\,\celsius. Eight 12\,h nickel
 anneals at 1200\,\celsius{} reproduced their pyrometer-indicated soak
 temperature with a run-to-run standard deviation of 1.3\,\celsius, and 20
 and 40\,h soaks at 1325\,\celsius{} remained stable. For a $\pm 1$\,\%
-uncertainty in the target's emissivity ratio, the estimated absolute
-uncertainty of the indicated temperature is about $\pm 16$\,\celsius{} at
-1200\,\celsius{} and $\pm 38$\,\celsius{} at 2500\,\celsius. Complete design files, a bill of materials, control
+uncertainty in the target's emissivity ratio, the indicated temperatures
+are uncertain by about $\pm 16$\,\celsius{} at 1200\,\celsius{} and
+$\pm 38$\,\celsius{} at 2500\,\celsius. Complete design files, a bill of materials, control
 software, and data are openly available. This gives laboratories an
 accessible route to near-melting-point annealing with direct
 anneal-to-EBSD characterization.
 % Round-1 review: the abstract now states pyrometer-indicated temperatures,
 % the run-to-run statistic, and the uncertainty estimate (A4, A13; Reviewer
 % 2 comment 1). The box-furnace comparison and the operating-curve R^2 moved
-% out of the abstract (A17, A11), and "affordable" became "accessible"
-% (A18). The +/-16 / +/-38 C figures assume a +/-1 % emissivity-ratio
+% out of the abstract (A17, A11), "affordable" became "accessible", and
+% "expensive" was dropped (A18). EBSD indexing fractions added (R1.1, A3). The +/-16 / +/-38 C figures assume a +/-1 % emissivity-ratio
 % uncertainty (see Sec. IV and the SI uncertainty budget).
 \end{abstract}
 
@@ -606,9 +606,24 @@ emissivity slope K actually used}
 The furnace exists to change microstructure, so the decisive test is what
 the anneals do to real specimens. A striking feature of that test is that it
 required no metallographic sample preparation at all. The EBSD specimens
-shown here were never ground, polished, or etched. Samples were able to be pulled from the furnace chamber and placed
-directly into the EBSD chamber with no processing (e.g., polishing), and each still returned high-quality
-diffraction patterns rivaling that of high-quality polishing procedures and without scratch artifacts.
+shown here were never ground, polished, or etched. Samples were pulled
+from the furnace chamber and placed directly into the EBSD chamber with no
+processing, and each still returned indexable diffraction patterns.
+We quantified this from the raw orientation-map files, with no data
+cleanup applied. In the map of Fig.~\ref{fig:ebsd}(a), 89\,\% of the
+points indexed with a confidence index (CI) of at least 0.1, a common
+acceptance threshold\todo{add a citation for the CI $\geq 0.1$ criterion,
+e.g., D.~P. Field, Ultramicroscopy 67, 1 (1997), after checking it}, and
+the mean CI was 0.47. In a 2.9 by 2.7\,mm map of the specimen in
+Fig.~\ref{fig:ebsd}(b), 84\,\% of the points on the specimen met the same
+criterion (mean CI 0.37)\todo{confirm that this scan, 069\_s2/Scan1, is
+the source of Fig.~4(b)}. A 1\,mm$^2$ map of the specimen in
+Fig.~\ref{fig:kikuchi} reached 93\,\% (mean CI 0.65). Scans of a rough
+region and of a face partly shadowed by the sample holder indexed 52\,\%
+and 3\,\% of points. The supplementary material lists these statistics
+for every map we analyzed. We did not map a polished control under
+identical conditions, so these values show that the unprepared surfaces
+index well, not that they match a polished surface.
 Figure~\ref{fig:kikuchi} shows such a high-quality raw EBSD pattern, also
 called a Kikuchi
 pattern, from an unprepared furnace-annealed nickel specimen,
@@ -873,7 +888,8 @@ hardware. Sec.~SII (thermal performance) describes the pyrometer, its optical
 path, and the temperature uncertainty budget, and it collects the
 power--temperature operating curve and the representative-soak,
 repeatability, and long-soak traces. Sec.~SIII (microstructure) presents
-the raw Kikuchi-pattern survey. Sec.~SIV covers the high-temperature
+the raw Kikuchi-pattern survey, the EBSD indexing statistics of every map
+we analyzed, and an open-source re-indexing of saved raw patterns. Sec.~SIV covers the high-temperature
 extension, with the tantalum-susceptor heat curves, the YSZ micrographs,
 and the record of the extreme-temperature YSZ runs. Sec.~SV holds the
 specimen--thermal-history linkage table, with links to raw run logs.

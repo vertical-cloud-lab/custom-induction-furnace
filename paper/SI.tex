@@ -85,6 +85,8 @@ Provo, Utah 84602, USA}
 \noindent This document collects the supplementary figures
 (Figs.~S1--S10), the temperature-measurement description and uncertainty
 budget (Sec.~\ref{sec:s-pyrometry} and Table~\ref{tab:s-uncertainty}),
+the EBSD indexing statistics of unprepared specimens
+(Sec.~\ref{sec:s-ebsd-stats} and Table~\ref{tab:s-ebsd}),
 the record of the extreme-temperature YSZ runs
 (Table~\ref{tab:ysz-survey}), the specimen--thermal-history linkage
 (Table~\ref{tab:linkage}), the itemized bill of materials
@@ -325,6 +327,79 @@ with the openly available data.}
 \label{fig:s-kikuchi}
 \alttext{Grayscale electron microscopy images from unprepared annealed nickel. A raw Kikuchi diffraction pattern shows sharp intersecting bands and zone axes, an electron micrograph shows grain boundaries outlined by thermal grooves, and three small saved detector patterns show similarly sharp bands.}
 \end{figure}
+
+\subsection{EBSD indexing statistics without specimen preparation}
+\label{sec:s-ebsd-stats}
+
+Table~\ref{tab:s-ebsd} lists indexing statistics computed directly from the
+raw orientation-map files (TSL \texttt{.ang} format) of unprepared,
+furnace-annealed nickel specimens. None of the files had been cleaned up.
+All maps were acquired at 20\,kV and indexed in the vendor software during
+acquisition. A point counts as indexed when its confidence index (CI) is at
+least 0.1. Because the stored CI values are multiples of 1/35, this
+criterion is in practice CI $\geq 0.114$. Points for which the software
+found no solution are stored with CI $= 0$ and are listed separately. The
+band fit is the mean angular misfit between detected and simulated bands,
+averaged over points that returned a solution. Image-quality values depend
+on detector settings that the files do not record, so they are not
+compared between sessions.
+
+The specimen of main-text Fig.~4(b) was masked, so its map includes
+background around the circular specimen. We defined the specimen region as
+the points whose image quality, averaged over a 35 by 35\um{} window,
+exceeds an automatic (Otsu) threshold. Averaging keeps the low-quality
+points on grain boundaries inside the region. The region covers 5.3\,mm$^2$,
+equivalent to a disc 2.6\,mm across. Its indexed fraction varies between
+82.7 and 85.7\,\% for averaging windows from 15 to 85\um{} wide.
+
+Not every scan indexed well. Lower values came from a region the operator
+selected for its rough surface (52\,\%), from a specimen used in a separate
+grooving trial (34\,\%), and from a second scan of the Fig.~4(a) specimen in
+which a trial specimen holder shadowed the detector (3\,\%). The archive
+also holds an as-annealed map and a post-electropolishing scan of one
+specimen, Ni4N5\_081 (last two rows), but the pair cannot serve as a
+polished control. The as-annealed map was indexed against a
+silicon--germanium phase file, the electropolished scan is a single line
+strip at 5\,nm steps that drifted during acquisition, and the two used
+different working distances. A polished control acquired under identical
+conditions has not been measured.
+
+As an independent check of the raw patterns, we re-indexed the nine saved
+per-point patterns of early-campaign specimens Ni\_003b1a and Ni\_003a1b
+(three are shown in Fig.~\ref{fig:s-kikuchi}c--e) with the open-source
+PyEBSDIndex package, after fitting the unrecorded pattern center for each
+acquisition session. All nine indexed as face-centered cubic nickel, with 3
+to 8 of 9 bands matched and mean band fits of 0.22 to 0.62\textdegree.
+
+\begin{table}[htbp]
+\centering
+\caption{Indexing statistics of EBSD scans of unprepared, furnace-annealed
+Ni (4N5) specimens, computed from the raw orientation-map files with no
+cleanup. Hex and square refer to the scan grid. Indexed fractions use
+CI $\geq 0.1$ and CI $\geq 0.2$. ``No solution'' is the fraction of points
+for which the software returned no orientation. Band fit excludes those
+points.}
+\label{tab:s-ebsd}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{L{1.7cm}L{3.0cm}*{8}{>{\centering\arraybackslash}p{1.2cm}}}
+\toprule
+Specimen & Scan & Grid, step (\textmu m) & Area (mm$^2$) & Points & CI $\geq 0.1$ (\%) & CI $\geq 0.2$ (\%) & Mean CI & No solution (\%) & Band fit (\textdegree) \\
+\midrule
+Ni4N5\_034 & Main-text Fig.~4(a) & hex, 3 & 0.25 & 32\,135 & 89.0 & 82.8 & 0.47 & 0.02 & 1.16 \\
+Ni4N5\_069 & Fig.~4(b) specimen, specimen region & square, 5 & 5.27 & 210\,912 & 84.0 & 72.3 & 0.37 & 0.03 & 1.40 \\
+Ni4N5\_069 & Same map, all points & square, 5 & 7.75 & 309\,925 & 59.7 & 51.2 & 0.26 & 0.62 & 1.60 \\
+Ni4N5\_028 & Specimen of main-text Fig.~3 & hex, 5 & 1.00 & 46\,316 & 93.0 & 90.0 & 0.65 & 0.03 & 1.03 \\
+Ni4N5\_069 & Rough-surface region & hex, 1 & 0.023 & 27\,060 & 52.4 & 51.0 & 0.40 & 0.75 & 1.45 \\
+Ni4N5\_053 & Grooving-trial specimen & hex, 2 & 0.25 & 72\,395 & 34.4 & 22.8 & 0.11 & 0.12 & 1.80 \\
+Ni4N5\_034 & Shadowed by trial holder & hex, 3 & 0.25 & 32\,135 & 3.0 & 1.3 & 0.02 & 0.84 & 1.96 \\
+Ni4N5\_081 & As annealed (SiGe phase file) & hex, 0.25 & 0.0004 & 7\,326 & 68.6 & 57.1 & 0.30 & 0 & 1.57 \\
+Ni4N5\_081 & After electropolishing (line strip) & square, 0.005 & --- & 4\,252 & 58.6 & 34.1 & 0.16 & 0.02 & 1.62 \\
+\bottomrule
+\end{tabular}
+\alttext{Table of EBSD indexing statistics for nine scans of unprepared annealed nickel. The maps behind the main-text figures index 84 to 93 percent of points with a confidence index of at least 0.1; scans of a rough region, a grooving-trial specimen, and a shadowed face index 52, 34, and 3 percent.}
+\end{table}
+
 
 \clearpage
 %==============================================================
