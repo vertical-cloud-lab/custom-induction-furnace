@@ -63,14 +63,46 @@ Ordered by how much they affect the response.
    (four test lines on the Fig. 7 micrograph, labeled 865.9, 413.4, 384.4,
    and 840.3 µm long; intercept counts were not recorded).
 5. **XRD or Raman phase check of the annealed YSZ (Needs new data).**
-6. **Cost table (Decision).** Reviewer 1 asks for actual numbers. The prices
-   were removed from the manuscript and SI on 2026-08-13 because RSI does
-   not allow prices in the text (relayed by R. Guymon in PR 12). This
-   revision therefore removes the unquantified cost claims ("costs far
-   less", "small fraction of turn-key cost", "relatively low-cost",
-   "affordable"). If the editor permits a supplementary cost table, the
-   priced BOM can be restored from commit `67c995d^` (generator package
-   about $16.5k; retrofit components itemized; total about $38k).
+6. **Cost table (Done; confirm with the editor).** Reviewer 1 asks for
+   actual numbers. The prices were removed from the manuscript and SI on
+   2026-08-13 because RSI does not allow prices in the text (relayed by
+   R. Guymon in PR 12). On 2026-12-12, R. Guymon asked (PR 21) for the
+   priced BOM to be restored and for the total to be compared with
+   commercial induction furnaces at low, medium, and high price points.
+   This is now SI Sec. SVI:
+   - **Table S5** is the BOM with per-part costs, restored from commit
+     `67c995d^`, with new subtotals. The complete build is $37,735
+     ($38,285–$38,735 with the optional MFC). The retrofit alone, for a
+     lab that owns a generator, is $21,248. The generator package
+     ($16,487, matching quote 210203AP of 3 Feb 2021) and the turbopumping
+     station make up 80 % of the total.
+   - **Table S6** compares the build with ten commercial vacuum induction
+     melting furnaces, each with a public source. Low tier: $7.0k–$8.9k
+     and $42.4k. Medium tier: $63.5k and $104.5k, from vendor list prices.
+     High tier: $371k–$978k, from US federal and UK university contract
+     awards, or $1.14M with installation. The provenance is in
+     `review-round-1/cost_comparison/`.
+   - **Main text.** It quotes no dollar figures. Sec. II summarizes the
+     comparison in ratios: 1.7–2.8 times the build cost at the medium tier,
+     and 10–26 times at the high tier.
+
+   **Finding the authors should know.** The build is not cheaper than every
+   commercial option. The least expensive listings cost 0.19–0.24 times as
+   much, and a configured 1 kg melting furnace costs 1.12 times as much.
+   As priced, both have only rough vacuum and thermocouple or unstated
+   temperature control. Because of this, the Introduction no longer says
+   that commercial furnaces are "expensive", and no "small fraction of
+   turn-key cost" claim is restored.
+
+   **Still to decide:**
+   - (a) Confirm with the editor that prices may appear in the
+     supplementary material. Reviewer 1's explicit request for a
+     supplementary table is the case for it.
+   - (b) Decide whether the main-text ratios are acceptable under the
+     policy, or should be cut to a bare pointer.
+   - (c) Optionally replace the medium-tier list prices with dated
+     budgetary quotes from one or two Western vendors. No public purchase
+     record for that tier was found.
 7. **YSZ survey table in the SI (Decision).** The authors decided on
    2026-08-11 not to include the extreme-temperature YSZ survey table. This
    revision inserts it (SI Table S3), because Reviewer 2 asks for the run
@@ -207,19 +239,45 @@ from the abstract).
 
 ### R1.4. "Fraction of turn-key cost" without numbers (also A1, A18)
 
-**Draft reply.** We agree that an unquantified cost claim is not useful.
-Because the journal does not allow prices in the text, we have removed the
-cost comparisons ("costs far less", "a small fraction of turn-key cost",
-"relatively low-cost"). In their place, Sec. II now gives a technical
-benchmark of the system's capabilities (specimen size, temperature range,
-ramp times, atmosphere) and the minimum requirements a generator must meet
-to host the retrofit. [If the editor allows prices in the supplementary
-material, we would add the itemized cost table instead; see action item 6.]
+**Draft reply.** We agree that an unquantified cost claim is not useful,
+and we have added the numbers as the reviewer suggests. Table S5 of the
+supplementary material now gives the bill of materials with the cost of
+every part. The complete build cost $37.7k. Of this, $16.5k is the
+generator package and $13.6k the turbopumping station. A laboratory that
+already owns a compatible generator needs only the retrofit, at $21.2k.
 
-**Change.** Fig. 1 caption; Sec. II capability and interface paragraphs;
-Conclusions; abstract ("affordable" → "accessible").
+The new Table S6 compares this total with ten commercial vacuum induction
+furnaces at three price points. Each entry carries its source and date,
+and the table lists each system's maximum temperature, vacuum, capacity,
+and temperature control where the source states them. Vendors rarely publish prices, so the entries use
+vendor list prices, a marketplace listing, and public contract awards.
+None of the systems is an exact equivalent of our instrument: all are
+melting furnaces for charges of tens of grams to hundreds of kilograms.
 
-**Status.** Decision (action item 6).
+The comparison shows the following. The least expensive systems cost less
+than our build or about as much, but as priced they include only rough
+vacuum pumps and thermocouple or unstated temperature control. Laboratory
+melting furnaces at the medium price point cost 1.7 to 2.8 times as much.
+Melting and casting systems bought by US federal laboratories and
+universities cost 10 to 26 times as much.
+
+Because some commercial systems cost less than our build, we no longer
+describe commercial furnaces as uniformly expensive. Sec. II now states
+the comparison in these terms, alongside the capability benchmark
+(specimen size, temperature range, ramp times, and atmosphere) and the
+minimum requirements a generator must meet to host the retrofit. The
+unquantified phrases ("costs far less", "a small fraction of turn-key
+cost", "relatively low-cost") remain removed.
+
+**Change.** SI Sec. SVI: Table S5, the priced BOM with subtotals, and the
+new Sec. SVI.B with Table S6, the commercial comparison and its sources.
+Main text: Sec. I (per-part costs in the SI; "expensive" dropped); Sec. II
+capability paragraph (comparison in cost ratios, no dollar figures);
+Supplementary Material section. Earlier in this revision: Fig. 1 caption,
+Conclusions, and the abstract ("affordable" → "accessible").
+
+**Status.** Done, pending the editor's view on prices in the SI (action
+item 6).
 
 ---
 
@@ -227,7 +285,7 @@ Conclusions; abstract ("affordable" → "accessible").
 
 | ID | Topic | Response / change | Status |
 |---|---|---|---|
-| A1 | Benchmark vs. commercial furnaces (cost, temperature, chamber size, ramp rate, atmosphere) | Sec. II now states specimen size (up to about 14 mm across in the graphite crucible), pyrometer-indicated temperature range (1400–1500 °C metals; 2500 °C ceramic assembly), logged 10–90 % rise times (9–56 min, set by the programmed ramp), and atmosphere (high vacuum or flowing argon). Commercial prices/specs are not quoted (see R1.4). | Partly done |
+| A1 | Benchmark vs. commercial furnaces (cost, temperature, chamber size, ramp rate, atmosphere) | Sec. II now states the system's own specifications: specimen size (up to about 14 mm across in the graphite crucible); pyrometer-indicated temperature range (1400–1500 °C for metals, 2500 °C with the ceramic assembly); logged 10–90 % rise times (9–56 min, set by the programmed ramp); and atmosphere (high vacuum or flowing argon). It also summarizes the cost comparison in ratios. SI Table S6 sets the build's cost and specifications beside ten commercial vacuum induction furnaces (price, maximum temperature, vacuum, capacity, and temperature control). Ramp rates are not given by the commercial sources. See R1.4. | Done |
 | A2 | Define minimum interface requirements and operating limits | New Sec. II paragraph: five requirements (monotonic 0–5 V or 4–20 mA setpoint; enough RF power, with the 6 kW data point of 2344 °C at 33 % command for the two-block Ta stack; a liquid-cooled head for the chamber-sized coil; isolation of the control input; independent RF-off protection) and what must be re-established when porting. | Done |
 | A3 | Quantify preparation-free EBSD | See R1.1. | see R1.1 |
 | A4 | Uncertainty budget and independent calibration | See R1.2. | Partly done |
@@ -244,7 +302,7 @@ Conclusions; abstract ("affordable" → "accessible").
 | A15 | Grain-size distributions, method, n, pre-anneal data | See R1.3 (YSZ) and action item 4 (Ni). | Needs new data |
 | A16 | Calibration/uncertainty evidence at 2500 °C | Sec. V A now states that the 2500 °C value is the pyrometer reading of the top tantalum face and carries the largest emissivity-ratio uncertainty (±38 °C for ±1 %; reads high for metals with K = 1); SI Table S1. Fixed-point check at this temperature is action item 2. | Partly done |
 | A17 | Box vs. induction furnace is not a controlled comparison | Reframed as a demonstration (Sec. V A, Conclusions); removed from the abstract. | Done |
-| A18 | Cost claim needs numbers | See R1.4. | Decision |
+| A18 | Cost claim needs numbers | The BOM total and the retrofit-only total are in SI Table S5. The commercial comparison and its basis are in SI Table S6, with a list of sources. The "small fraction of turn-key cost" claim stays removed, because the least expensive commercial systems cost less than the build. See R1.4. | Done (pending editor, item 6) |
 | A19 | "Every failure mode was a contact reaction" is too absolute | Now "The failures observed in the tested configurations were associated with contact reactions …, as summarized in the supplementary material", with the run record as SI Table S3. | Done (pending decision 7) |
 | A20 | Show power drift and pressure/gas stability over long soaks | Sec. IV and SI Fig. S7: command 1.054 ± 0.019 V (20 h) and 1.104 ± 0.050 V (40 h), drift +0.17 and −0.08 % per hour; flow 20.00–20.10 SCCM; chamber pressure was not logged (stated). Conclusions mention the < 0.2 %/h drift. | Done |
 | A21 | Archive contents (tagged software, wiring, interlocks, calibration data, raw EBSD, licenses, build guide) | See action item 9. | Needs author action |
@@ -374,3 +432,6 @@ campaigns; see also action item 1).
 | 2500 °C / 45 min YSZ run | 11 Mar 2024; 20 mm Ta / YSZ / 20 mm Ta / BN / alumina rod / Teflon rod; 20 → 90 µm; quartz punctured, system stopped; no trace file | `Grain Growth Summary.pdf` p. 14 (repository root) |
 | PyEBSDIndex re-indexing | 9/9 patterns indexed as FCC Ni; mean band fit 0.22–0.62° | `paper/kikuchi_indexing/results.csv` |
 | EBSD indexing statistics | Fig. 4(a) map (`Ni4N5_034` `reg1`): CI ≥ 0.1 89.0 %, mean CI 0.47; `Ni4N5_069` `069_s2/Scan1` specimen region: 84.0 %, mean CI 0.37 (82.7–85.7 % for 15–85 µm averaging windows); `Ni4N5_028` 1 mm² map: 93.0 %, mean CI 0.65; low cases 52.4 / 34.4 / 3.0 % | `paper/review-round-1/ebsd_quality/ebsd_metrics.json` (raw `.ang` files from the lab's public Box share; SHA-256 recorded) |
+| BOM totals (SI Table S5) | GEN $16,487.00; RETRO $20,702.39 without the MFC; CONS $546.00; complete build $37,735.39 ($38,285.39–$38,735.39 with the MFC); retrofit only $21,248.39; GEN + turbo station 79.7 % | `paper/SI.tex` rows from commit `67c995d^`; GEN from East Coast Induction quote 210203AP, 3 Feb 2021 (`docs/quotes/EastCoastInduction-CEIA.docx` on `main`); `review-round-1/cost_comparison/cost_summary.py` |
+| New-pyrometer price | USD 5,500 (ISR 6 Advanced, 800–2500 °C) | LumaSense quote 00161403, 28 Apr 2023 (`docs/quotes/` on `main`) |
+| Commercial comparison (SI Table S6) | Low: $7,000–$8,900 (CY-SP-25VIM), $42,360 (Across International VIM2000, 1 kg configured). Medium: $63,455 and $104,496 (VIM2000, 3 and 10 kg configured). High: $370,538 to $977,629, or $1,144,829 with installation (four Consarc awards, one Marcon, one Ajax Tocco) | Vendor and marketplace pages (Across International via the Wayback copy of 2026-06-01); USAspending API; UK Contracts Finder API; Federal Reserve H.10 GBP rates; details in `review-round-1/cost_comparison/README.md` |

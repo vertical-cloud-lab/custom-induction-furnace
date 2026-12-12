@@ -133,11 +133,24 @@ Growing grains without oxidizing the sample requires temperatures of 1400 to
 1500\,\celsius{} along with high vacuum or an inert
 atmosphere~\cite{zhornyak1982reductionanddecarburization,muramatsu2005gascontaminationdue}.
 Commercial vacuum induction furnaces that meet these requirements are
-expensive, closed, turn-key systems.
+closed, turn-key systems, most of them built to melt and cast
+kilogram-scale charges.
+% "expensive" dropped (PR #21, 2026-12-12): SI Table S6 lists commercial
+% melting furnaces from 0.2 to 26 times the cost of this build, so a blanket
+% "expensive" would contradict the SI; the cost comparison is summarized
+% with ratios in Sec. II instead. Restore the word if the authors prefer.
 % RSI policy (relayed by R. Guymon, PR #12, 2026-08-13): prices cannot be
 % quoted anywhere in the text, and novelty is judged solely on technical
 % grounds. The former "$50k to $200k or more" range and the "$38k" system
-% total were removed; only generic in-passing cost mentions remain. Resistive tube and
+% total were removed; only generic in-passing cost mentions remain.
+% Round 1 (R. Guymon, PR #21, 2026-12-12; Reviewer 1 R1.4, A1, A18): the
+% per-part costs and a comparison with commercial furnaces at three price
+% points are restored in SI Sec. SVI (Tables S5 and S6). The main text
+% points to them but quotes no dollar figures; confirm with the editor.
+% (Fixed here: "Resistive tube and" had been swallowed by the comment line
+% above since 67c995d, so the submitted PDF read "... turn-key systems. box
+% furnaces do not heat ...".)
+Resistive tube and
 box furnaces do not heat the charge directly. They heat primarily through radiation
 from the furnace elements, so heat transfer into the charge is limited, and
 they reach lower temperatures with slower ramps. Bare
@@ -166,8 +179,8 @@ The reproducible build documented here is anchored on a modern
 6\,kW solid-state generator whose controller accepts a standard analog
 power setpoint. The reference generator is a CEIA ``Power Cube'' PW3-90/50
 with its matching controller, heating head, and chiller. The generator
-package and the retrofit components are itemized in the bill of materials
-in the supplementary material.
+package and the retrofit components are itemized, with the cost of each
+part, in the bill of materials in the supplementary material.
 
 
 %==============================================================
@@ -212,7 +225,9 @@ chamber to high vacuum and then backfilling with flowing argon.}
 % Round-1 review (Reviewer 1; annotations A1/A18): the unquantified
 % "costs far less" was removed. RSI does not allow prices in the text
 % (R. Guymon, PR #12, 2026-08-13), so cost claims are not stated without
-% numbers; see paper/review-round-1/response_to_reviewers.md.
+% numbers; see paper/review-round-1/response_to_reviewers.md. The priced
+% BOM and the commercial comparison now sit in SI Sec. SVI (PR #21), and
+% Sec. II summarizes the comparison with cost ratios.
 \label{fig:overview}
 \end{figure*}
 
@@ -364,7 +379,16 @@ software. In the logged nickel anneals, the 10 to 90\,\% rise from the
 800\,\celsius{} detection floor to the soak temperature took 9 to 56\,min,
 depending on the programmed ramp. The atmosphere can be high vacuum or flowing argon. The
 modified ceramic sample assembly extends the pyrometer-indicated working
-range to 2500\,\celsius.
+range to 2500\,\celsius. The supplementary material compares these
+capabilities, and the cost of the build, with those of commercial vacuum
+induction furnaces at low, medium, and high price points. The least
+expensive commercial systems cost less than this build or about as much,
+but as priced they include only rough vacuum pumps and thermocouple or
+unstated temperature control. Melting furnaces at the medium price point
+cost 1.7 to 2.8 times as much as this build, and melting and casting
+systems at the high price point 10 to 26 times as much. All of them are
+built to melt charges of tens of grams to hundreds of kilograms, not to
+anneal small specimens.
 
 A generator can host the retrofit if it meets five conditions. It must
 accept an analog power setpoint, 0--5\,V or 4--20\,mA, with output power
@@ -382,7 +406,9 @@ brand.
 % Round-1 review (A1, A2): capability summary (specimen size from the
 % 14 mm alumina discs / 14.55 mm cavity, SI Fig. S1; 10-90 % rise times
 % 9.3-55.6 min over 19 processed logs, IFrun032-IFrun083) and explicit minimum interface
-% requirements. Commercial-furnace prices are not quoted (RSI policy).
+% requirements. Commercial-furnace prices and specifications are compared
+% in SI Table S6 (R. Guymon, PR #21, 2026-12-12); no dollar figures are
+% quoted in the main text (RSI policy).
 
 \subsection{Graphite crucible / susceptor}
 
@@ -837,7 +863,10 @@ design files are provided. Because the retrofit requires only a monotonic
 analog power-control input, the design transfers across generators and is
 directly reusable.
 % Round-1 review (A18): "at a small fraction of turn-key cost" removed;
-% prices cannot be quoted in RSI text (see the response document).
+% prices cannot be quoted in RSI text (see the response document). The
+% quantified comparison (SI Table S6, PR #21) is summarized in Sec. II; it
+% does not support "a small fraction" against the least expensive
+% commercial systems, so no cost claim is restored here.
 
 The full system and workflow deliver a high-purity annealing environment.
 The strongest evidence is that, surprisingly, the annealed nickel specimens needed no
@@ -893,7 +922,9 @@ we analyzed, and an open-source re-indexing of saved raw patterns. Sec.~SIV cove
 extension, with the tantalum-susceptor heat curves, the YSZ micrographs,
 and the record of the extreme-temperature YSZ runs. Sec.~SV holds the
 specimen--thermal-history linkage table, with links to raw run logs.
-Sec.~SVI is the itemized bill of materials, and Sec.~SVII is the
+Sec.~SVI is the itemized bill of materials with per-part costs, and it
+compares the total cost of the build with commercial vacuum induction
+furnaces at low, medium, and high price points. Sec.~SVII is the
 design-file inventory.
 
 \begin{acknowledgments}
