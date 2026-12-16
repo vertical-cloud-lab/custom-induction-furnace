@@ -111,9 +111,11 @@ Ordered by how much they affect the response.
    to a remark:
    - A6: whether the 1e-6 to 1e-8 Torr figure holds with the hot graphite
      assembly installed, and the pump-down time. The nickel run notes
-     already give 2e-5 to 3e-4 Torr after a few hours of pumping with the
-     crucible installed and about 1e-3 Torr during heating; the authors can
-     approve switching the text to these logged values;
+     already answer both: 2e-5 to 3e-4 Torr before heating, after a few to
+     several hours of pumping with the crucible installed (`IFrun036`,
+     `IFrun059`, `IFrun073`, `IFrun084`), and up to about 1e-3 Torr during
+     heating (`IFrun073`). The authors need only approve switching the text
+     to these logged values;
    - A7: argon grade, purifier or getter use, the gas selected on the MFC
      (its label gives an air calibration, 0–20 SCCM), chamber pressure and
      exhaust path during flow, confirmation that no O2/H2O sensor was used;
