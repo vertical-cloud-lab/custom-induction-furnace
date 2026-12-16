@@ -4,8 +4,10 @@ Run:  python3 cost_summary.py
 
 Prints the bill-of-materials subtotals and totals (Table S5), and the
 USD price and the ratio to the complete build for every commercial entry
-of the comparison (Table S6). All inputs are typed in below with their
-sources; see README.md in this folder for the exact source text.
+of the comparison (Table S6). Table S6 shows the USD prices only; the
+ratios are the ones quoted in the text of SI Sec. SVI.B and main-text
+Sec. II. All inputs are typed in below with their sources; see README.md
+in this folder for the exact source text.
 """
 
 # --- Table S5: bill of materials (USD) -------------------------------------
@@ -51,8 +53,12 @@ TURBO_STATION = RETRO["RETRO-5 Edwards nEXT T-Station 85H"]
 NEW_PYROMETER = 5500.00  # LumaSense quote 00161403 (28 Apr 2023)
 
 # --- Table S6: commercial systems --------------------------------------------
-# Federal Reserve H.10 noon buying rates (USD per GBP) on the award dates.
-FX = {"2015-11-09": 1.5124, "2017-03-20": 1.2365, "2018-01-16": 1.3774}
+# Federal Reserve H.10 noon buying rates (USD per GBP) on the award dates,
+# and on the publication date of the Sheffield MAIM tender (2017-11-14).
+FX = {"2015-11-09": 1.5124, "2017-03-20": 1.2365, "2018-01-16": 1.3774,
+      "2017-11-14": 1.3128}
+# Sheffield MAIM tender estimate ("valueLow", GBP), quoted in SI Sec. SVI.B.
+MAIM_TENDER_ESTIMATE_GBP = 178000.00
 
 # Across International VIM2000 option prices (archived page, 1 Jun 2026).
 AI = {
@@ -127,6 +133,10 @@ def main() -> None:
         else:
             print(f"  {tier:7s} {label:55s} {lo:,.0f}-{hi:,.0f}"
                   f"   ratio {lo / build:4.2f}-{hi / build:4.2f}")
+    print()
+    print("Sheffield MAIM tender estimate (SI Sec. SVI.B, source d): "
+          f"GBP {MAIM_TENDER_ESTIMATE_GBP:,.0f} x {FX['2017-11-14']} = "
+          f"USD {MAIM_TENDER_ESTIMATE_GBP * FX['2017-11-14']:,.0f}")
 
 
 if __name__ == "__main__":

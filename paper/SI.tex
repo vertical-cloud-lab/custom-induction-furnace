@@ -41,6 +41,7 @@
 \usepackage{longtable}
 \usepackage{textcomp}
 \usepackage{xcolor}
+\usepackage{colortbl} % gray rules between the entries of Table S6
 \usepackage[colorlinks=true,allcolors=blue]{hyperref}
 \usepackage[htt]{hyphenat} % allow long \texttt{} paths to break across lines
 \sloppy
@@ -68,6 +69,11 @@
 \newcommand{\repotree}[2]{\href{https://github.com/vertical-cloud-lab/custom-induction-furnace/tree/main/#1}{\texttt{#2}}}
 
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+% Table S6 layout (R. Guymon, PR #21, 2026-12-16: easier to read, more
+% separation between the systems): a thin gray rule and extra space
+% between entries, an italic header row for each price tier.
+\newcommand{\costsep}{\arrayrulecolor{black!30}\cmidrule[0.4pt]{1-7}%
+\arrayrulecolor{black}\addlinespace[2.5pt]}
 
 \begin{document}
 
@@ -758,8 +764,8 @@ screw pumps. In the sources, none of the priced systems includes a
 turbopump, and none specifies closed-loop temperature control from an
 optical pyrometer. No public purchase record of a medium-price laboratory
 vacuum induction furnace was found. One university tender for a vacuum
-induction melter was estimated at \pounds178{,}000 and awarded at
-\pounds292{,}870.
+induction melter (source d) was estimated at \$233{,}678, within the medium
+range, and awarded at \$403{,}399.
 
 The sources of Table~\ref{tab:s-cost} are as follows. Contracts Finder
 notices are at \url{https://www.contractsfinder.service.gov.uk/Notice/}
@@ -789,7 +795,9 @@ the chamber price plus the listed option prices; the 1\,kg pump is the
 University of Warwick, awarded 9 November 2015; 1.5124\,USD/GBP.
 \item Contracts Finder notices cb29f771-5cf0-4c2a-9d8e-ac09a9809571
 (award) and 6eb4d128-f1e9-43d3-bd6d-8db7f39f7702 (tender), University of
-Sheffield, awarded 16 January 2018; 1.3774\,USD/GBP.
+Sheffield, awarded 16 January 2018; 1.3774\,USD/GBP. The tender estimate,
+published 14 November 2017, is converted at that day's rate,
+1.3128\,USD/GBP.
 \item USAspending.gov award DE-FE0030505, US Department of Energy,
 National Energy Technology Laboratory, signed 6 July 2017.
 \item Contracts Finder notice 7a5678f6-322d-46a8-a997-664207bdf059,
@@ -803,90 +811,105 @@ signed 13 July 2020) and 80NSSC21P1937 (installation, signed 19 July
 \end{enumerate}
 }
 
+% Layout revised per R. Guymon (PR #21, 2026-12-16): no ratio column, prices
+% in US dollars only, maker in bold followed by the model or description, the
+% price source in its own column (full citations in the source list above),
+% and rules between the systems. The ratios quoted in the text above are
+% reproduced by cost_summary.py.
 \begin{landscape}
 \begin{table}[p]
 \centering
 \caption{Cost of this build compared with commercial vacuum and
-inert-atmosphere induction furnaces at three price points. Prices are in
-US dollars without shipping, tax, installation (unless stated), or
-inflation adjustment. ``Ratio'' is the price divided by the cost of the
-complete build (\$37{,}735). Specifications are those stated in each
-source; ``not stated'' means that the source does not give the value.
-Superscripts a--h refer to the list of sources in Sec.~\ref{sec:s-cost}.}
+inert-atmosphere induction furnaces at three price points. Commercial makers
+are in bold (for a contract award, the recipient). Prices are in
+US dollars, without shipping, tax, installation (unless stated), or
+inflation adjustment; UK awards (c, d, f) are converted from pounds
+sterling at the award-date Federal Reserve H.10 rate. Specifications are
+from the sources (a--h, Sec.~\ref{sec:s-cost}).}
 \label{tab:s-cost}
 \scriptsize
-\setlength{\tabcolsep}{3.5pt}
-\renewcommand{\arraystretch}{1.15}
-\begin{tabular}{L{1.0cm}L{6.0cm}L{2.5cm}L{1.0cm}L{2.2cm}L{3.5cm}L{2.5cm}L{2.9cm}}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{L{6.0cm}L{2.2cm}L{2.7cm}L{2.6cm}L{3.0cm}L{2.5cm}L{3.0cm}}
 \toprule
-Tier & System; price basis & Price (USD) & Ratio & Max.\ temperature &
-Vacuum or atmosphere & Charge or work zone & Temperature measurement and
-control \\
+System & Price (USD) & Price source & Max.\ temperature & Vacuum or
+atmosphere & Charge or work zone & Temperature sensing and control \\
 \midrule
-This work & Complete build (Table~\ref{tab:bom}): 6\,kW solid-state RF
-generator package, turbopumped quartz-tube chamber, two-color pyrometer,
-and LabVIEW control; laboratory purchase records and vendor quotes &
-\$37{,}735 (\$38{,}285--\$38{,}735 with the flow controller) & 1 &
-1400--1500\dC{} (metals); 2500\dC, pyrometer-indicated (tantalum
-susceptor) & $10^{-6}$ to $10^{-8}$\,Torr gauge reading (turbopump), or
-flowing argon & specimens up to about 14\,mm across; 35\,mm ID tube &
-two-color pyrometer; closed-loop PID in LabVIEW \\
- & Retrofit only (RETRO + CONS), for a laboratory that owns a compatible
-generator & \$21{,}248 & 0.56 & as above & as above & as above & as above \\
+\multicolumn{7}{l}{\textit{This work}}\\
+\textbf{Complete build}: 6\,kW solid-state RF generator package, turbopumped
+quartz-tube chamber, two-color pyrometer, and LabVIEW control & \$37{,}735
+(\$38{,}285--\$38{,}735 with flow controller) & Purchase records and vendor
+quotes (Table~\ref{tab:bom}) & 1400--1500\dC{} (metals); 2500\dC{}
+pyrometer-indicated (tantalum susceptor) & $10^{-6}$ to $10^{-8}$\,Torr
+gauge reading (turbopump), or flowing argon & specimens up to about 14\,mm
+across; 35\,mm ID tube & two-color pyrometer; closed-loop PID in LabVIEW \\
+\costsep
+\textbf{Retrofit only} (RETRO + CONS), for a laboratory that owns a
+compatible generator & \$21{,}248 & \multicolumn{5}{l}{same as the complete
+build} \\
 \midrule
-Low & CY Scientific Instrument CY-SP-25VIM: horizontal quartz-tube vacuum
-induction melting furnace with heater, chiller, rotary pump, and cart;
-marketplace listing, 2026$^{a}$ & \$7{,}000--\$8{,}900 & 0.19--0.24 &
-1700\dC & rotary pump, $10^{-2}$\,Torr; turbopump for $10^{-5}$\,Torr at
-extra cost (not priced) & graphite crucible, about 8\,mL charge; 76\,mm ID
-tube & B-type thermocouple; PID controller \\
- & Across International VIM2000: 1\,kg tabletop melting chamber with the
-lowest-priced 1\,kg options (IH25AB-2T heater, SV21C rough pump, WAC-1
-chiller, tubing package); vendor list prices, 2026$^{b}$ & \$42{,}360
-(chamber alone \$25{,}990) & 1.12 & above 2000\dC & rough pump as
-configured; chamber rated below 0.75\,mTorr, turbopump optional (not
-priced) & 1\,kg melt; 300\,mm chamber & not stated \\
+\multicolumn{7}{l}{\textit{Low price (below \$50{,}000)}}\\
+\textbf{Zhengzhou CY Scientific Instrument} CY-SP-25VIM quartz-tube melting
+furnace with heater, chiller, rotary pump, and cart & \$7{,}000--\$8{,}900 &
+Online marketplace listing, 2026\textsuperscript{a} & 1700\dC & rotary pump,
+$10^{-2}$\,Torr; turbopump for $10^{-5}$\,Torr at extra cost & graphite
+crucible, about 8\,mL charge; 76\,mm ID tube & B-type thermocouple; PID
+controller \\
+\costsep
+\textbf{Across International} VIM2000 vacuum induction melting furnace,
+1\,kg configuration: IH25AB-2T induction heater, SV21C rough pump, WAC-1
+chiller, and tubing package & \$42{,}360 (chamber alone \$25{,}990) & Vendor
+list prices, 2026; lowest-priced options\textsuperscript{b} & above 2000\dC
+& rough pump; chamber rated below 0.75\,mTorr; turbopump optional, not
+priced & 1\,kg melt; 300\,mm chamber & not stated \\
 \midrule
-Medium & Across International VIM2000, 3\,kg configuration (IHL35 heater,
-CRVPro30 pump, WAC-6 chiller, tubing package); vendor list prices,
-2026$^{b}$ & \$63{,}455 & 1.68 & above 2000\dC & as above & 3\,kg melt &
-not stated \\
- & Across International VIM2000, 10\,kg configuration (IHL70 heater,
-CrvPro65 pump, WAC 10P chiller, tubing package); vendor list prices,
-2026$^{b}$ & \$104{,}496 & 2.77 & above 2000\dC & as above & 10\,kg melt
-& not stated \\
+\multicolumn{7}{l}{\textit{Medium price (\$50{,}000 to \$250{,}000)}}\\
+\textbf{Across International} VIM2000, 3\,kg configuration: IHL35 heater,
+CRVPro30 pump, WAC-6 chiller, and tubing package & \$63{,}455 & Vendor list
+prices, 2026\textsuperscript{b} & above 2000\dC & as for the 1\,kg
+configuration & 3\,kg melt & not stated \\
+\costsep
+\textbf{Across International} VIM2000, 10\,kg configuration: IHL70 heater,
+CrvPro65 pump, WAC 10P chiller, and tubing package & \$104{,}496 & Vendor
+list prices, 2026\textsuperscript{b} & above 2000\dC & as for the 1\,kg
+configuration & 10\,kg melt & not stated \\
 \midrule
-High & Consarc Engineering: vacuum induction melting furnace for casting up
-to 10\,kg of steel; UK university contract award, 2015$^{c}$ &
-\$370{,}538 (\pounds245{,}000) & 9.8 & not stated & vacuum; level not
-stated & up to 10\,kg of steel & not stated \\
- & Consarc Engineering: multi-alloy vacuum induction melter; UK university
-contract award, 2018 (tender estimate \pounds178{,}000)$^{d}$ &
-\$403{,}399 (\pounds292{,}870) & 10.7 & not stated & vacuum; level not
-stated & not stated & not stated \\
- & Marcon International: vacuum induction melting and casting furnace; US
-federal laboratory contract award, 2017$^{e}$ & \$536{,}825 & 14.2 & not
-stated & not stated & not stated & not stated \\
- & Consarc Engineering: vacuum induction melting system; UK university
-contract award, 2017$^{f}$ & \$618{,}250 (\pounds500{,}000) & 16.4 & not
+\multicolumn{7}{l}{\textit{High price (above \$250{,}000)}}\\
+\textbf{Consarc Engineering} vacuum induction melting furnace for casting up
+to 10\,kg of steel & \$370{,}538 & UK university contract award,
+2015\textsuperscript{c} & not stated & vacuum; level not stated & up to
+10\,kg of steel & not stated \\
+\costsep
+\textbf{Consarc Engineering} multi-alloy vacuum induction melter &
+\$403{,}399 & UK university contract award, 2018\textsuperscript{d} & not
 stated & vacuum; level not stated & not stated & not stated \\
- & Consarc: turn-key vacuum induction melting and casting furnace with a
-power supply of at least 200\,kW; US federal laboratory contract award,
-2021$^{g}$ & \$936{,}400 & 24.8 & melts to 1650\dC & $10^{-3}$\,Torr
-ultimate (mechanical, roots, and diffusion pumps); vacuum or inert gas &
-ingots up to 227\,kg (500\,lb) & melt-bath measurement; thermocouple probe
-and two-color pyrometer offered as options \\
- & Ajax Tocco Magnethermic: two-furnace vacuum induction melting system
-with 100\,kW and 50\,kW supplies; US federal laboratory contract award,
-2020, and installation award, 2021$^{h}$ & \$977{,}629 (\$1{,}144{,}829
-with installation) & 25.9 (30.3) & not stated & $5\times10^{-4}$\,Torr in
-the empty chamber (dry screw pump); argon or nitrogen backfill & 20--50\,kg
-and about 5\,kg charges & immersion thermocouples; PLC programs power
-against time or temperature \\
+\costsep
+\textbf{Marcon International} vacuum induction melting and casting furnace &
+\$536{,}825 & US DOE laboratory contract award, 2017\textsuperscript{e} &
+not stated & not stated & not stated & not stated \\
+\costsep
+\textbf{Consarc Engineering} vacuum induction melting system & \$618{,}250 &
+UK university contract award, 2017\textsuperscript{f} & not stated & vacuum;
+level not stated & not stated & not stated \\
+\costsep
+\textbf{Consarc Corporation} turn-key vacuum induction melting and casting
+furnace with a power supply of at least 200\,kW & \$936{,}400 & US DOE
+laboratory contract award, 2021\textsuperscript{g} & melts to 1650\dC &
+$10^{-3}$\,Torr ultimate (mechanical, roots, and diffusion pumps); vacuum or
+inert gas & ingots up to 227\,kg (500\,lb) & melt-bath measurement;
+thermocouple probe and two-color pyrometer as options \\
+\costsep
+\textbf{Ajax Tocco Magnethermic} two-furnace vacuum induction melting system
+with 100\,kW and 50\,kW supplies & \$977{,}629 (\$1{,}144{,}829 with
+installation) & NASA contract awards, 2020; installation,
+2021\textsuperscript{h} & not stated & $5\times10^{-4}$\,Torr in the empty
+chamber (dry screw pump); argon or nitrogen backfill & 20--50\,kg and about
+5\,kg charges & immersion thermocouples; PLC programs power against time or
+temperature \\
 \bottomrule
 \end{tabular}
 
-\alttext{Table comparing the cost and capabilities of this build with ten commercial vacuum induction melting furnaces. The least expensive cost a fifth to slightly more than the build but ship with rough vacuum pumps; medium- and high-price systems cost about 2 to 30 times as much.}
+\alttext{Table comparing the price and capabilities of this build, about thirty-eight thousand US dollars, with ten commercial vacuum induction melting furnaces. The two cheapest cost seven to forty-two thousand dollars but, as priced, have only rough vacuum pumps; the others cost sixty-three thousand to nearly one million dollars.}
 \end{table}
 \end{landscape}
 

@@ -37,7 +37,17 @@ table does not list, such as the control computer and the LabVIEW license.
 ## Table S6: commercial systems
 
 Tiers: low is below $50k, medium is $50k to $250k, and high is above
-$250k. Ratio is price divided by the complete build ($37,735.39).
+$250k.
+
+Layout (revised 2026-12-16 at R. Guymon's request, PR 21): the table shows
+each price in US dollars only, with no ratio column and no sterling amounts.
+Each commercial entry starts with the maker in bold (for a contract award,
+the recipient), followed by the model or description in normal text. The
+price source has its own column, with the full citation in the SI source
+list (a–h). Each price tier has a header row, and a thin gray rule
+separates the systems. The cost ratios quoted in the SI text (Sec. SVI.B)
+and in main-text Sec. II are price divided by the complete build
+($37,735.39); `cost_summary.py` prints them.
 
 ### Low and medium: vendor and marketplace list prices
 
@@ -120,13 +130,16 @@ These refused plain automated requests, but the API did not.
 |---|---|---|---|---|---|---|---|
 | (c) | `d4dc9059-fcd0-4d1d-b879-ab9ad09c6c10` | University of Warwick | "Vacuum Inducton Melting Furnace (VIM) Capable of Casting up to 10kg of Steel CJ-07-15-WMG-VIM-SS - AWARD" | Consarc Engineering Ltd, £245,000 | 2015-11-09 | 1.5124 | $370,538 |
 | (d) | `cb29f771-5cf0-4c2a-9d8e-ac09a9809571` | University of Sheffield | "1824/JN - Multi Alloy Induction Melter (MAIM)" | Consarc Engineering Limited, £292,870 | 2018-01-16 | 1.3774 | $403,399 |
-| (d) | `6eb4d128-f1e9-43d3-bd6d-8db7f39f7702` | University of Sheffield | same tender, "valueLow": 178000 (estimate) | (tender) | 2017-11-14 | | |
+| (d) | `6eb4d128-f1e9-43d3-bd6d-8db7f39f7702` | University of Sheffield | same tender, "valueLow": 178000 (estimate) | (tender, published 2017-11-14T11:40:16Z) | 2017-11-14 | 1.3128 | $233,678 |
 | (f) | `7a5678f6-322d-46a8-a997-664207bdf059` | University of Sheffield | "1593/JO Vacuum Induction Melting System" | Consarc Engineering Ltd, £500,000 | 2017-03-20 | 1.2365 | $618,250 |
 
 The exchange rates are the Federal Reserve H.10 noon buying rates in New
 York (USD per GBP) on the award dates:
 <https://www.federalreserve.gov/releases/h10/hist/dat00_uk.htm>
-("9-NOV-15 1.5124", "20-MAR-17 1.2365", "16-JAN-18 1.3774").
+("9-NOV-15 1.5124", "20-MAR-17 1.2365", "16-JAN-18 1.3774"). The SI text
+quotes the Sheffield tender estimate in US dollars, converted at the rate
+on the tender's publication date ("14-NOV-17 1.3128"; rates and the
+tender date re-checked on 2026-12-16).
 
 ## Considered but not used
 
