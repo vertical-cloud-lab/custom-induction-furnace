@@ -99,7 +99,9 @@ the record of the extreme-temperature YSZ runs
 costs (Table~\ref{tab:bom}), a comparison of the build's total cost with
 commercial vacuum induction furnaces (Table~\ref{tab:s-cost}), and an
 inventory of the openly available design
-files (Sec.~\ref{sec:designfiles}) that support the main text. The complete
+files (Sec.~\ref{sec:designfiles}) that support the main text. All
+temperatures measured in the induction furnace are pyrometer-indicated
+values (Sec.~\ref{sec:s-pyrometry}). The complete
 raw data and design package is openly available at
 \url{https://github.com/vertical-cloud-lab/custom-induction-furnace}, with
 an archival snapshot deposited at Zenodo,
@@ -211,7 +213,8 @@ at 2500\dC. A nongray deposit on the windows, such as graphite sublimed
 during vacuum-only heating, would add a larger and unquantified shift. The
 temperature difference between the viewed surface and the specimen was not
 measured. No independent comparison against a thermocouple or a fixed
-point has yet been made.
+point was made, so every temperature measured in this furnace and reported
+in this document is a pyrometer-indicated value.
 
 \begin{table}[htbp]
 \centering
@@ -251,7 +254,8 @@ Viewed surface vs.\ specimen temperature difference & \multicolumn{3}{c}{not mea
 fixed Ni (4N5, i.e., 99.995\,\% purity) configuration, from four early
 anneals that carry no gas-flow record. The command is expressed in volts
 on the DAQ's 0--5\,V analog-output scale (top axis: the equivalent percent
-of full scale). Points are soak-mean values; horizontal bars are the
+of full scale). Points are pyrometer-indicated soak-mean values;
+horizontal bars are the
 in-soak standard deviation of the command. The dashed line is the linear
 fit $T = (931 \pm 24) + (632 \pm 42)\,V_{\mathrm{P}}$ (standard errors;
 $R^2 = 0.991$, $n = 4$). The residuals are $-9.2$, $+9.5$, $+2.2$, and
@@ -278,8 +282,10 @@ the 0.58\,V that the operating curve of Fig.~\ref{fig:s-calibration}
 gives for 1300\dC{} because this anneal belongs to the later campaign, which ran under the logged argon flow and
 needed 1.55 to 1.71\,V to hold 1200\dC{} (eight runs) and 1.0 to
 1.6\,V at 1300\dC. The early runs of Fig.~\ref{fig:s-calibration} carry
-no flow record, and the logs do not record the other configuration
-changes between the two campaigns.}
+no flow record. The operator's notes record other changes between the
+campaigns (an open crucible under vacuum for the 1300\dC{} point; later,
+a lidded crucible with a sapphire window, two specimens in most
+repeatability runs, and a lower crucible position), as described in Sec.~IV of the main text.}
 \label{fig:s-representative}
 \alttext{Two stacked line plots covering twelve hours. The pyrometer temperature rises to and holds the 1300 degree Celsius setpoint, and the power command settles to a nearly constant value for the remainder of the run.}
 \end{figure}
@@ -288,7 +294,8 @@ changes between the two campaigns.}
 \centering
 \includegraphics[width=0.6\linewidth]{fig_repeatability.png}
 \caption{Repeatability of the Ni (4N5) 1200\dC{} / 12\,h cohort
-($n = 8$ runs). Points are per-run soak-mean temperatures; the band is
+($n = 8$ runs). Points are per-run pyrometer-indicated soak-mean
+temperatures; the band is
 the mean\,$\pm$\,sample standard deviation of those eight soak means
 ($1201.2 \pm 1.3$\dC; range 1199.8 to 1204.2\dC; standard error of the
 mean 0.5\dC). Within individual soaks, the logged readings scattered with
@@ -301,7 +308,8 @@ a pooled standard deviation of 3.1\dC.}
 \centering
 \includegraphics[width=0.6\linewidth]{fig_longsoak.png}
 \caption{Long-duration thermal stability: Ni200 (commercially pure wrought
-nickel, UNS N02200) anneals at 1325\dC{} held for 20\,h
+nickel, UNS N02200) anneals at a pyrometer-indicated 1325\dC{} held for
+20\,h
 ($1326.5 \pm 1.5$\dC) and 40\,h ($1328.7 \pm 7.1$\dC). Over the soaks,
 the power command averaged $1.054 \pm 0.019$\,V and $1.104 \pm 0.050$\,V,
 with linear drifts of $+0.17$ and $-0.08$\,\% per hour, and the logged
@@ -455,7 +463,9 @@ drawn in the main text (Fig.~8).}
 % decision (R. Guymon, PR #12) not to include the table -- remove this
 % block to restore that decision. The ceramic part under the stack is
 % called a "stub" per R. Guymon (PR #3, 2026-07-10); the lab record of
-% 2024-03-11 says "Boron Nitride crucible".
+% 2024-03-11 says "Boron Nitride crucible". The lab record gives the Ta
+% blocks as 20 mm, while main-text Fig. 8 says 25.5 mm; the size is left
+% out of the table rather than asserting either (PR #21, 2026-12-16).
 Table~\ref{tab:ysz-survey} lists the extreme-temperature YSZ runs in
 chronological order, as recorded in the laboratory's run summaries. The
 date identifies each run, because these runs predate the run-ID scheme
@@ -470,7 +480,8 @@ materials, and the quartz tube that the main text describes.
 \centering
 \caption{Extreme-temperature YSZ runs in the induction furnace, in
 chronological order. Configurations list the sample assembly top to bottom
-as loaded in the chamber. Temperatures are nominal pyrometer readings for
+as loaded in the chamber. Temperatures are nominal pyrometer-indicated
+values for
 the run, and durations are time at temperature. Grain sizes are
 line-intercept estimates from optical micrographs of the recovered
 specimens. Trace files name the raw heating-profile logs retained in the
@@ -490,13 +501,13 @@ BN / YSZ / Ta &
 Specimen not usable for grain-size measurement. &
 \texttt{2000forWeek.fig}, \texttt{fullTime.xlsx} \\
 2024-01-31 & 2000\dC & 24\,h &
-Ta (20\,mm) / YSZ / Ta (20\,mm) / alumina rod / Teflon rod &
+Ta / YSZ / Ta / alumina rod / Teflon rod &
 10\um{} $\rightarrow$ 20\um &
 Growth too slow at 2000\dC{}; motivated moving subsequent runs to
 2500\dC{}. &
 --- \\
 2024-03-11 & 2500\dC & 45\,min &
-Ta (20\,mm) / YSZ / Ta (20\,mm) / BN stub / alumina rod / Teflon rod &
+Ta / YSZ / Ta / BN stub / alumina rod / Teflon rod &
 20\um{} $\rightarrow$ 90\um &
 First successful 2500\dC{} run (main text Fig.~7); clean specimen. The
 quartz tube softened, deformed onto the Ta, and was punctured, which
@@ -558,7 +569,8 @@ susceptor, specimen, and surrounding materials.}
 Table~\ref{tab:linkage} links each characterized specimen to the furnace
 run that produced it. Each run ID hyperlinks to the raw run log. ``Nominal
 soak'' is the target temperature for the run. ``Logged soak T'' is the mean
-pyrometer reading over the soak, taken from the recorded trace.
+pyrometer-indicated temperature over the soak, taken from the recorded
+trace.
 ``Atmos.''\ indicates whether the log records active argon flow during the
 anneal. ``Characterization'' counts the recorded SEM and optical
 micrographs and notes where EBSD/OIM orientation data exist. The

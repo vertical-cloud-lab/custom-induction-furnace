@@ -81,8 +81,8 @@ induction furnace. We retrofit a bare commercial radiofrequency
 dual-wavelength optical temperature feedback, and a high-vacuum
 quartz-tube chamber with inert-gas backfill. A machined graphite crucible
 doubles as a susceptor, an RF-absorbing element that heats the specimen
-it encloses. Because it needs only a monotonic analog power-control
-input, the retrofit transfers between generators. Our reference build
+it encloses. The main requirement is a monotonic analog power-control
+input, so the retrofit transfers between generators. Our reference build
 uses a 6\,kW solid-state generator. Surprisingly, nickel annealed in this
 system produced high-quality electron backscatter diffraction (EBSD)
 patterns straight from the furnace, without grinding, polishing, or
@@ -90,11 +90,11 @@ etching. Without data cleanup, 84 to 89\,\% of map points indexed with a
 confidence index of at least 0.1, resolving hundreds of equiaxed grains
 delineated by deep thermal grooves. A modified sample assembly extends the furnace to
 ceramics that do not couple to the RF field. It coarsened
-yttria-stabilized zirconia (YSZ) grains from about 20 to 90\,\textmu m in
-45\,min at a pyrometer-indicated 2500\,\celsius. Eight 12\,h nickel
+yttria-stabilized zirconia (YSZ) grains in 45\,min at a
+pyrometer-indicated 2500\,\celsius. Eight 12\,h nickel
 anneals at 1200\,\celsius{} reproduced their pyrometer-indicated soak
-temperature with a run-to-run standard deviation of 1.3\,\celsius, and 20
-and 40\,h soaks at 1325\,\celsius{} remained stable. For a $\pm 1$\,\%
+temperature with a run-to-run standard deviation of 1.3\,\celsius, and
+40\,h soaks at 1325\,\celsius{} remained stable. For a $\pm 1$\,\%
 uncertainty in the target's emissivity ratio, the indicated temperatures
 are uncertain by about $\pm 16$\,\celsius{} at 1200\,\celsius{} and
 $\pm 38$\,\celsius{} at 2500\,\celsius. Complete design files, a bill of materials, control
@@ -105,8 +105,12 @@ anneal-to-EBSD characterization.
 % the run-to-run statistic, and the uncertainty estimate (A4, A13; Reviewer
 % 2 comment 1). The box-furnace comparison and the operating-curve R^2 moved
 % out of the abstract (A17, A11), "affordable" became "accessible", and
-% "expensive" was dropped (A18). EBSD indexing fractions added (R1.1, A3). The +/-16 / +/-38 C figures assume a +/-1 % emissivity-ratio
-% uncertainty (see Sec. IV and the SI uncertainty budget).
+% "expensive" was dropped (A18). EBSD indexing fractions added (R1.1, A3).
+% "The only requirement" became "The main requirement" (A2: Sec. II now
+% lists the minimum generator requirements). The +/-16 / +/-38 C figures
+% assume a +/-1 % emissivity-ratio uncertainty (see Sec. IV and the SI
+% uncertainty budget). Per R. Guymon (PR #21, 2026-12-16), the revision
+% makes only changes that address the reviewers' remarks.
 \end{abstract}
 
 \keywords{induction furnace; grain growth; vacuum annealing; LabVIEW;
@@ -133,8 +137,7 @@ Growing grains without oxidizing the sample requires temperatures of 1400 to
 1500\,\celsius{} along with high vacuum or an inert
 atmosphere~\cite{zhornyak1982reductionanddecarburization,muramatsu2005gascontaminationdue}.
 Commercial vacuum induction furnaces that meet these requirements are
-closed, turn-key systems, most of them built to melt and cast
-kilogram-scale charges.
+closed, turn-key systems.
 % "expensive" dropped (PR #21, 2026-12-12): SI Table S6 lists commercial
 % melting furnaces from 0.2 to 26 times the cost of this build, so a blanket
 % "expensive" would contradict the SI; the cost comparison is summarized
@@ -147,9 +150,9 @@ kilogram-scale charges.
 % per-part costs and a comparison with commercial furnaces at three price
 % points are restored in SI Sec. SVI (Tables S5 and S6). The main text
 % points to them but quotes no dollar figures; confirm with the editor.
-% (Fixed here: "Resistive tube and" had been swallowed by the comment line
-% above since 67c995d, so the submitted PDF read "... turn-key systems. box
-% furnaces do not heat ...".)
+% (Restored here: in this repository copy, "Resistive tube and" had been
+% swallowed by the comment line above since 67c995d. The PDF the reviewers
+% saw contains the words, so this matches the reviewed text.)
 Resistive tube and
 box furnaces do not heat the charge directly. They heat primarily through radiation
 from the furnace elements, so heat transfer into the charge is limited, and
@@ -163,7 +166,7 @@ generator~\cite{rudnev2017handbookofinduction,lucia2014inductionheatingtechnolog
 is retrofitted into a full annealing system with computer power control,
 closed-loop optical temperature feedback, a high-vacuum quartz-tube chamber,
 and a crucible that doubles as a susceptor. The
-retrofit is deliberately generator-agnostic. Its only requirement is an analog
+retrofit is deliberately generator-agnostic. Its main requirement is an analog
 power-control input with a monotonic command-to-power response. The pyrometer feedback and
 proportional--integral--derivative (PID) calibration absorb
 any nonlinearity in that response. The generator internals are not
@@ -276,15 +279,20 @@ the purge vent valve. The chamber was purged first, and a constant argon flow of
 duration of the anneal using a mass flow controller. Many of the reported nickel grain-growth anneals
 ran under this continuous flow. In the logged anneals at this setting, the
 recorded flow stayed within 0.12\,SCCM of 20\,SCCM for the whole soak. The
-flow controller's rated accuracy is 1\,\% of its full-scale flow. Oxygen
+flow controller has a 0 to 20\,SCCM range, and its rated accuracy is
+1\,\% of full scale. Oxygen
 and moisture levels in the chamber were not measured.%
 \todo{argon grade and purity; any purifier or getter on the gas line (an
-early run log mentions a heated gas purifier); flow-controller full-scale
-range; chamber pressure and exhaust path during flow (turbopump stopped or
-running, venting through the relief valve?); confirm no O2/H2O sensor}
+early run log mentions a heated gas purifier); the gas selected on the
+flow controller (its label gives a factory calibration for air, which
+affects the accuracy for argon); chamber pressure and exhaust path during flow (turbopump
+stopped or running, venting through the relief valve?); confirm no O2/H2O
+sensor}
 % Round-1 review (A7): flow statistics from the processed run logs
 % (IFrun055-IFrun083, 20 SCCM setting); MFC accuracy from the Sierra
-% SmartTrak 100L manual in the repository root.
+% SmartTrak 100L manual in the repository root; 0-20 SCCM range and air
+% calibration (12 Feb 2004) from the MFC label photo, docs/MFC/specs.jpg
+% on main (model C100L).
 % "all ran" -> "Many of the reported ... ran" per R. Guymon's edited PDF
 % (PR #12, 2026-07-23/24) -- resolves the contradiction with Table S1's
 % no-flow calibration runs (AI-edit review finding No. 1).
@@ -372,8 +380,9 @@ simply sits inside the quartz tube, resting on a retaining ring of a KF40
 flange.
 
 In the documented configuration, the graphite crucible accepts specimens up
-to about 14\,mm across. Metal charges reach the nickel and iron
-grain-growth range of 1400 to 1500\,\celsius, with demonstrated soaks
+to about 14\,mm across. Metal charges reach pyrometer-indicated
+temperatures of 1400 to 1500\,\celsius, the nickel and iron grain-growth
+range, with demonstrated soaks
 (constant-temperature holds) from minutes to 40\,h. The ramp rate is set in
 software. In the logged nickel anneals, the 10 to 90\,\% rise from the
 800\,\celsius{} detection floor to the soak temperature took 9 to 56\,min,
@@ -511,8 +520,8 @@ once the turbopump has stopped.
 
 The furnace has completed more than one hundred logged anneals of Ni200
 (the standard commercially pure wrought nickel grade) and
-Ni (4N5, i.e., 99.995\,\% purity) nickel charges at 900 to
-1400\,\celsius, with soaks from minutes to 40\,h. The supplementary material
+Ni (4N5, i.e., 99.995\,\% purity) nickel charges at pyrometer-indicated
+temperatures of 900 to 1400\,\celsius, with soaks from minutes to 40\,h. The supplementary material
 provides links to raw run logs for specific samples.
 % "thermal" scopes the claim to Sec. IV: every Sec. IV cohort has a linked
 % run log in SI Table S1, but two Sec. V specimens do not (Ni_003b1a has no
@@ -539,16 +548,24 @@ configuration. The four early anneals carry no gas-flow record. All of the
 later anneals described below ran under the logged 20\,SCCM argon flow,
 and they needed much larger commands. Holding 1200\,\celsius{} took
 0.44\,V in the early configuration but 1.55 to 1.71\,V in eight later runs,
-and the later anneals at 1300\,\celsius{} needed 1.0 to 1.6\,V. The logs
-do not record the other changes between the two campaigns, such as the
-atmosphere during the early runs, crucible replacement, the number of
-specimens per run, or coil position. The shift therefore cannot be
+and the later anneals at 1300\,\celsius{} needed 1.0 to 1.6\,V. The
+operator's run notes record other changes between the two campaigns. The
+1300\,\celsius{} point of the operating curve was run under vacuum, at
+about $6\times10^{-5}$\,Torr, in a crucible without a lid. The later
+anneals used the lidded crucible with its sapphire window, and seven of
+the eight 1200\,\celsius{} repeatability runs held two specimens. During
+the second of those runs, the crucible was lowered relative to the coil,
+which alone raised the command needed to hold temperature by about a
+third. The shift therefore cannot be
 assigned to a single variable. Any change to the charge, crucible,
 atmosphere, or optics calls for re-establishing the operating curve.%
-\todo{authors: what else changed between the early runs (IFrun032-040) and
-the later flow runs (IFrun052 onward)? Were the early runs under static
-vacuum or static argon? Crucible, coil position, gas plumbing, controller
-settings?}
+\todo{authors: confirm, and state whether the other three early runs
+(IFrun032, 039, 040) were also under vacuum in the lidless crucible, and
+whether any generator settings changed between the campaigns}
+% Run notes on main: docs/data_log/IFrun021-040/IFrun038_...txt (open
+% crucible, no lid, 6.1E-5 while heating); IFrun054_...txt (two specimens,
+% crucible lid with sapphire window, backfills then purge flow; crucible
+% moved below the coils mid-run, "~0.8 instead of ~0.6").
 % Round-1 review (A11; Reviewer 2 comment 3): coefficient standard errors,
 % residuals, and the 95 % prediction interval computed from the four
 % soak-mean points; command ranges from the processed run logs (soak window
@@ -560,13 +577,13 @@ Ni (4N5) anneal at a nominal 1300\,\celsius{} and 12\,h condition serves as
 the representative closed-loop run. The full annealing curve, including the
 ramp to temperature, is specified by the user in the control software in
 advance. The recorded trace is given in Fig.~S5 of the supplementary
-material. The soak held $1302.1 \pm 3.0$\,\celsius{} (mean and standard
+material. The soak held a pyrometer-indicated $1302.1 \pm 3.0$\,\celsius{} (mean and standard
 deviation of the logged readings) over the 12\,h plateau, with a power
 command of $1.61 \pm 0.05$\,V.
 
 Eight Ni (4N5) anneals at a nominal 1200\,\celsius{} and 12\,h condition were
-run under the same gas-flow configuration. Their soak-mean temperatures
-averaged 1201.2\,\celsius{} with a run-to-run standard deviation of
+run under the same gas-flow configuration. Their pyrometer-indicated
+soak-mean temperatures averaged 1201.2\,\celsius{} with a run-to-run standard deviation of
 1.3\,\celsius{} ($n = 8$, range 1199.8 to 1204.2\,\celsius; Fig.~S6 of the
 supplementary material). Within each soak, the logged readings scattered
 with a pooled standard deviation of 3.1\,\celsius. Long-duration stability
@@ -610,12 +627,12 @@ between that surface and the specimen was not measured. For an
 emissivity-ratio uncertainty of $\pm 1$\,\%, the first two terms combine to
 about $\pm 16$\,\celsius{} at 1200\,\celsius{} and $\pm 38$\,\celsius{} at
 2500\,\celsius. No independent check against a thermocouple or a fixed
-point has yet been made, so all temperatures reported here are
-pyrometer-indicated values.%
-\todo{authors: independent validation (thermocouple comparison over an
-accessible range, or fixed points such as Ni or Pd melting in the graphite
-configuration and Nb or Mo melting for the tantalum stack), and the
-emissivity slope K actually used}
+point was made, so all temperatures reported here are
+pyrometer-indicated values.
+% No independent temperature check (R. Guymon, PR #21, 2026-12-16): the
+% furnace has been disassembled and its parts reused, so the revision takes
+% Reviewer 2's stated alternative -- "pyrometer-indicated" throughout plus
+% the uncertainty discussion. The K setting is a \todo in Sec. II.
 % Round-1 review (Reviewer 1; Reviewer 2 comment 1; A4, A13, A16):
 % uncertainty budget. Manufacturer uncertainty, repeatability, the
 % emissivity-slope discussion, and the 1 % error table (interpolated: 14 C
@@ -638,8 +655,7 @@ processing, and each still returned indexable diffraction patterns.
 We quantified this from the raw orientation-map files, with no data
 cleanup applied. In the map of Fig.~\ref{fig:ebsd}(a), 89\,\% of the
 points indexed with a confidence index (CI) of at least 0.1, a common
-acceptance threshold\todo{add a citation for the CI $\geq 0.1$ criterion,
-e.g., D.~P. Field, Ultramicroscopy 67, 1 (1997), after checking it}, and
+acceptance threshold~\cite{field1997recentadvancesin}, and
 the mean CI was 0.47. In a 2.9 by 2.7\,mm map of the specimen in
 Fig.~\ref{fig:ebsd}(b), 84\,\% of the points on the specimen met the same
 criterion (mean CI 0.37)\todo{confirm that this scan, 069\_s2/Scan1, is
@@ -687,7 +703,8 @@ from such patterns resolve hundreds of indexed grains per specimen
 orientation, so a single map records both the grain sizes and the texture of
 the annealed specimen. Thermal
 grooving is itself a record of the anneal. Figure~\ref{fig:grooving} shows
-edge-on views of a Ni (4N5) specimen annealed at 1200\,\celsius{} for 12\,h and
+edge-on views of a Ni (4N5) specimen annealed at a pyrometer-indicated
+1200\,\celsius{} for 12\,h and
 cleaned only ultrasonically. The grooves have deepened enough that they
 delineate the grain structure on their own, with no etching. Several grain
 boundaries traverse the full sheet thickness.
@@ -729,7 +746,7 @@ specimen--thermal-history linkage table in the supplementary material.}
 \centering
 \includegraphics[width=0.92\linewidth]{fig_grooving.png}
 \caption{Grain-boundary thermal grooving on a Ni (4N5) specimen after a
-1200\,\celsius{} / 12\,h anneal, imaged edge-on in the as-annealed condition
+pyrometer-indicated 1200\,\celsius{} / 12\,h anneal, imaged edge-on in the as-annealed condition
 after only an ultrasonic ethanol clean. The grooves have deepened enough
 that they delineate the grain structure on their own. (a)~Edge view at
 350$\times$ (200\,\textmu m scale bar). Several grain boundaries traverse
@@ -744,7 +761,7 @@ surface energy at the soak temperature.}
 
 Figure~\ref{fig:microstructure} shows the microstructure such an anneal
 produces for a Ni (4N5) specimen soaked 20\,h at 1300\,\celsius{} under the
-constant 20\,SCCM argon flow (preceded by an evacuation of the chamber to high vacuum and a backfilling purge), with a measured soak of approximately
+constant 20\,SCCM argon flow (preceded by an evacuation of the chamber to high vacuum and a backfilling purge), with a pyrometer-indicated soak of approximately
 1301\,\celsius.
 The grains are equiaxed, and thermal grooving allows for the full grain
 boundary network to be observed under an optical microscope.
@@ -759,7 +776,7 @@ boundary network to be observed under an optical microscope.
 % onto the crop at native pixel scale (no rescaling), so calibration holds
 % (paper/build_microstructure_figure.py).
 \caption{Optical grain map of a Ni (4N5) specimen after a
-1300\,\celsius{} / 20\,h anneal undergoing a constant 20\,SCCM argon flow (200\,\textmu m scale bar), preceded by an evacuation of the chamber to high vacuum and a backfilling purge directly from high vacuum with argon. The equiaxed grain network is delineated by
+pyrometer-indicated 1300\,\celsius{} / 20\,h anneal undergoing a constant 20\,SCCM argon flow (200\,\textmu m scale bar), preceded by an evacuation of the chamber to high vacuum and a backfilling purge directly from high vacuum with argon. The equiaxed grain network is delineated by
 thermal grooving alone.}
 \label{fig:microstructure}
 \end{figure}
@@ -804,8 +821,7 @@ Sec.~IV, which is largest at this temperature. This anneal also predates
 systematic retention of temperature traces in the ceramic work. The
 supplementary material gives its laboratory record, with the date, sample
 assembly, duration, and grain sizes, alongside the other extreme-temperature
-runs and their outcomes. The run ended when the softened quartz tube sagged
-onto the tantalum and was punctured, which tripped the system's interlock.
+runs and their outcomes.
 % Round-1 review (Reviewer 1; Reviewer 2 comment 2; A15-A17): pyrometer-
 % indicated wording, cautious box-furnace framing, measurement method, and
 % traceability of the 2500 C / 45 min run (laboratory record: "Grain Growth
@@ -828,7 +844,7 @@ providing efficient RF coupling.
 \includegraphics[width=0.66\linewidth]{fig_grain_growth.png}
 
 \caption{As-recorded optical micrograph of a YSZ specimen after the
-2500\,\celsius{} / 45\,min tantalum-susceptor anneal, which coarsened the
+pyrometer-indicated 2500\,\celsius{} / 45\,min tantalum-susceptor anneal, which coarsened the
 grains from approximately 20 to 90\,\textmu m. The red traces are the
 microscope software's multi-grain size measurements (100\,\textmu m scale
 bar).}
@@ -859,8 +875,8 @@ computer-controlled, vacuum and gas integrated, pyrometer-feedback annealing sys
 with a documented retrofit. The resulting system is modular, open, and
 customizable. The vacuum hardware assembles with hand-tightened clamps, the
 sample assembly is interchangeable, and the LabVIEW control software and
-design files are provided. Because the retrofit requires only a monotonic
-analog power-control input, the design transfers across generators and is
+design files are provided. Because the retrofit's main requirement is a
+monotonic analog power-control input, the design transfers across generators and is
 directly reusable.
 % Round-1 review (A18): "at a small fraction of turn-key cost" removed;
 % prices cannot be quoted in RSI text (see the response document). The
@@ -892,7 +908,9 @@ choices run by run.
 % (power-command drift) added. "On a modern solid-state generator" removed:
 % the nickel run logs are dated 2019-2020 (e.g., IFrun081 on 2020-05-02),
 % which predates the generator quotes in docs/east-coast-induction/ -- the
-% authors should confirm which generator ran the nickel campaign.
+% authors should confirm which generator ran the nickel campaign. This is
+% the one deletion in the revision that no reviewer asked for; it is kept
+% pending the authors' decision (PR #21, 2026-12-16).
 
 High-temperature grain growth was achieved for YSZ in under an hour at a
 pyrometer-indicated 2500\,\celsius{} in this system. Comparable coarsening
