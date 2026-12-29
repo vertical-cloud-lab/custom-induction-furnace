@@ -48,17 +48,38 @@ Ordered by how much they affect the response.
    halves in one session, or find an older polished scan in the
    uncatalogued Box folders (for example `191116_Ni200_002_side1`,
    `191108_Ni_003b2a_side1`). If neither is possible, the response says so.
-3. **Grain-size statistics for Ni and YSZ (Needs new data; R1.3, R2.2,
-   A5 item 3, A15).** Grain-size distributions (number of grains,
-   mean ± SD, histograms) from comparable pre- and post-anneal micrographs,
-   plus the measurement method. The YSZ values in the paper are
-   single-micrograph line-intercept estimates (four test lines on the Fig. 7
-   micrograph, labeled 865.9, 413.4, 384.4, and 840.3 µm long; intercept
-   counts were not recorded). The full-resolution YSZ originals are in the
-   lab's YSZ Box folder, which needs a BYU login.
-4. **XRD or Raman phase check of the annealed YSZ (optional; R2.2).**
-   Reviewer 2 says it "would strengthen" the demonstration. It needs the
-   2500 °C specimen, if it still exists.
+3. **Grain-size statistics (YSZ done; Ni needs new data; R1.3, R2.2,
+   A5 item 3, A15).** YSZ: measured on the two micrographs in the
+   laboratory record (`Grain Growth Summary.pdf` pp. 13 and 14), since the
+   annealed specimens no longer exist (C. Nyborg and R. Weber, email of
+   2026-12-17). See R1.3 for the numbers, SI Sec. SIV.A and Fig. S11 for
+   the method and histograms, and [`ysz_grain_size/`](ysz_grain_size/) for
+   the scripts, hand corrections, per-grain tables, and overlays. Still
+   open for YSZ:
+   - (a) **C. Nyborg:** did the 2500 °C run (2024-03-11) reuse the specimen
+     from the 2000 °C / 24 h run (2024-01-31), or start from an unannealed
+     substrate? Neither is stated as fact (`\todo` in Sec. V A).
+   - (b) **C. Nyborg:** the heating ramp rate to 2500 °C for that run
+     (`\todo` in Sec. V A). No heating profile was found.
+   - (c) Optional, **C. Nyborg:** does the micrograph of thermally etched
+     YSZ (about 10 µm) in R. Weber's poster (Fig. 2) show an as-received
+     MTI substrate that was only thermally etched? If so, it can be
+     measured the same way as a pre-anneal reference (A15, R2.2).
+   - (d) Optional: the one unannealed specimen left is under 90 nm of
+     platinum; measuring it needs variable-pressure EBSD, or thermal
+     etching and optical microscopy. Not assumed.
+   - (e) Optional: a micrograph of a surviving box-furnace specimen would
+     put the 1600 °C / 228 h value on the same size definition.
+
+   Ni: statistics from the nickel micrographs (A5 item 3) still need new
+   analysis; S. Baird's answers on the 2019–2020 nickel runs will come
+   separately.
+4. **XRD or Raman phase check of the annealed YSZ (not possible; R2.2).**
+   Reviewer 2 says it "would strengthen" the demonstration. The annealed
+   induction-furnace specimens, including the 2500 °C one, no longer exist
+   (C. Nyborg, 2026-12-17), so no phase check can be made. Sec. V A says
+   so plainly. No statement about which phases to expect at 2500 °C or
+   after fast cooling was added, because it would need a checked citation.
 5. **Cost table (Done; confirm with the editor; R1.4, A1, A18).** Reviewer 1
    asks for actual numbers. The prices were removed from the manuscript and
    SI on 2026-08-13 because RSI does not allow prices in the text (relayed by
@@ -140,6 +161,17 @@ Ordered by how much they affect the response.
    page (the compiled PDF goes from 8 to 9 pages including references).
    Most of the new detail went into the SI; trim if needed. Check the
    abstract against the journal's word limit.
+10. **Alt text (journal requirement; draft done, please review).** AIP
+   asks for alt text for every figure in a separate Word or text file,
+   numbered in sequence, and for alt text under each caption in the SI.
+   [`alt_text.docx`](alt_text.docx) lists main-text Figures 1–8 and, in a
+   separate section, SI Figures S1–S11 and Tables S1–S6. The SI entries are
+   the `\alttext{}` lines under the SI captions; the main-text entries are
+   new (the main text had none). Regenerate with
+   `python alt_text/make_alt_text_docx.py` after any caption change. While
+   drafting it, SI alt texts that misdescribed their figures were corrected
+   (Figs. S5, S6, S10 and Tables S2, S3), and "pyrometer-indicated" was
+   added where they give furnace temperatures.
 
 ---
 
@@ -227,21 +259,42 @@ Fig. 5–7 captions, the Conclusions, and the SI text, captions, and tables).
 
 ### R1.3. YSZ grain growth needs statistics (also A5 item 3, A15, A17)
 
-**Draft reply.** We agree that the 20 → 90 µm values are estimates. They
-come from line-intercept measurements on single optical micrographs (the
-measurement lines are visible in Fig. 7), and we now say so. We also now
-present the box-furnace comparison as a demonstration of what the higher
-temperature makes accessible, not as a controlled comparison of growth
-rates, since the two anneals differ by 900 °C and in starting grain size.
-[Add: grain-size distributions with n, mean ± SD, and histograms for
-comparable pre- and post-anneal micrographs; an n-value fit is not possible
-from one time point per temperature, which we would state.]
+**Draft reply.** We agree that the 20 → 90 µm values were estimates, and
+we have replaced them with measured statistics. The annealed specimens no
+longer exist, so we analyzed the two optical micrographs in the laboratory
+record: the specimen of Fig. 7, annealed for 45 min at a
+pyrometer-indicated 2500 °C, and a specimen annealed for 24 h at a
+pyrometer-indicated 2000 °C. In each image we traced the grain boundaries
+(marker-controlled watershed segmentation, checked against the micrograph
+and corrected by hand) and computed the equivalent-circle diameter (ECD)
+of every grain lying wholly inside the field. After 45 min at 2500 °C,
+160 grains have a mean ECD of 52.6 ± 28.5 µm (mean ± standard deviation;
+95 % confidence interval of the mean 48.3–57.2 µm; median 45.0 µm). After
+24 h at 2000 °C, 36 grains have 21.5 ± 10.1 µm (95 %
+confidence interval 18.3–24.8 µm; median 22.5 µm). The new SI
+Fig. S11 shows the traced boundaries and the histograms, and the new SI
+Sec. SIV.A gives the method, a line-intercept cross-check, and the
+uncertainty. The laboratory's 20 and 90 µm are closest to intercept
+lengths along the operator's own few measurement lines (21 and 78 µm);
+over the whole field, 90 µm is close to 1.56 times the mean lineal
+intercept (85 µm) and 20 µm to the mean ECD. We use the mean ECD over the
+whole field throughout. A
+fit of the grain-growth exponent is not possible, with one micrograph and
+one time point per temperature, and we say so. The box-furnace comparison
+is presented as a demonstration of what the higher temperature makes
+accessible, not as a controlled comparison of growth rates, and its grain
+sizes are identified as laboratory estimates that were not remeasured (no micrograph of that specimen is archived).
 
-**Change.** Sec. V A (measurement method, cautious framing, pyrometer-
-indicated 2500 °C); Conclusions; abstract (box-furnace comparison removed
-from the abstract).
+**Change.** Sec. V A (measured statistics, method, limits, specimens no
+longer available, cautious framing); Fig. 7 caption; Conclusions ("In the
+laboratory's records, comparable coarsening took more than 228 h …");
+abstract unchanged (box-furnace comparison already removed); new SI
+Sec. SIV.A and Fig. S11; SI Table S3 (measured values next to the
+recorded ones). Analysis in [`ysz_grain_size/`](ysz_grain_size/).
 
-**Status.** Partly done; statistics are action item 3.
+**Status.** Done for YSZ from the existing micrographs. Open: whether the
+2500 °C run reused the 2000 °C specimen (C. Nyborg; action item 3).
+Nickel statistics: action item 3.
 
 ### R1.4. "Fraction of turn-key cost" without numbers (also A1, A18)
 
@@ -305,9 +358,9 @@ item 5).
 | A12 | Define ±1.3 °C; give n in caption | It is the sample standard deviation of the eight per-run soak means (n = 8, range 1199.8–1204.2 °C, SE of the mean 0.5 °C); the pooled within-run SD is 3.1 °C. Stated in Sec. IV and the SI Fig. S6 caption. | Done |
 | A13 | Quantify "absolute temperature still depends on emissivity" | See R1.2 (sensitivity analysis: SI Table S1). | Done |
 | A14 | Label mechanisms as hypotheses | "We surmise" → "We hypothesize"; "would" in place of "plausibly keeps"; new sentence saying they remain hypotheses and naming XPS/AES and a vacuum-only vs. argon-flow comparison as the tests. | Done |
-| A15 | Grain-size distributions, method, n, pre-anneal data | See R1.3 (YSZ) and action item 3 (Ni and YSZ). | Needs new data |
+| A15 | Grain-size distributions, method, n, pre-anneal data | YSZ: see R1.3 (distributions, method, n, mean and median, spread for both micrographs; SI Sec. SIV.A, Fig. S11). No pre-anneal micrograph is in the record (action item 3). Ni: action item 3. | Done for YSZ (no pre-anneal data); Ni needs new data |
 | A16 | Calibration/uncertainty evidence at 2500 °C | Sec. V A now states that the 2500 °C value is the pyrometer reading of the top tantalum face and carries the largest emissivity-ratio uncertainty (±38 °C for ±1 %; reads high for metals with K = 1); SI Table S1. No fixed-point check (not feasible; action item 1). Authors: confirm that the reading did not sit at the pyrometer's 2500 °C upper range limit, which the revised text now states (A8). | Done (confirm range limit) |
-| A17 | Box vs. induction furnace is not a controlled comparison | Reframed as a demonstration (Sec. V A, Conclusions); removed from the abstract. | Done |
+| A17 | Box vs. induction furnace is not a controlled comparison | Reframed as a demonstration (Sec. V A, Conclusions); removed from the abstract. The box-furnace sizes are now identified as laboratory estimates that were not remeasured. | Done |
 | A18 | Cost claim needs numbers | The BOM total and the retrofit-only total are in SI Table S5. The commercial comparison and its basis are in SI Table S6, with a list of sources. The "small fraction of turn-key cost" claim stays removed, because the least expensive commercial systems cost less than the build. See R1.4. | Done (pending editor, item 5) |
 | A19 | "Every failure mode was a contact reaction" is too absolute | Now "The failures observed in the tested configurations were associated with contact reactions …, as summarized in the supplementary material", with the run record as SI Table S3. | Done (pending decision 6) |
 | A20 | Show power drift and pressure/gas stability over long soaks | Sec. IV and SI Fig. S7: command 1.054 ± 0.019 V (20 h) and 1.104 ± 0.050 V (40 h), drift +0.17 and −0.08 % per hour; flow 20.00–20.10 SCCM; chamber pressure was not logged (stated). Conclusions mention the < 0.2 %/h drift. | Done |
@@ -376,27 +429,41 @@ susceptor stack (a two-block ramp to 2344 °C and a timed hold near
 2000 °C); we now say so in its caption. The 45 min anneal at a
 pyrometer-indicated 2500 °C was run on 11 March 2024 with the sample
 assembly Ta / YSZ / Ta / boron nitride stub / alumina rod / Teflon rod.
-[Specimen linkage: authors to confirm whether this specimen came from the
-31 Jan 2024 run (2000 °C, 24 h), which ended at 20 µm, the starting size
-of this run.] It ended when the softened quartz tube sagged onto the
-tantalum and was punctured, which tripped the system's interlock. This run
-predates systematic retention of temperature traces in the ceramic work,
-so no time–temperature trace exists for it; we state this explicitly. We
+All YSZ specimens were 8 mol% substrates from a single supplier (MTI
+Corporation). [Specimen linkage: C. Nyborg to confirm whether this
+specimen came from the 31 Jan 2024 run (2000 °C, 24 h), whose record gives
+20 µm, the recorded starting size of this run, or from an unannealed
+substrate.] The anneal ended when the softened quartz tube sagged onto the
+tantalum and was punctured; the chamber-pressure interlock then shut off
+the furnace, so the specimen cooled quickly. This run predates systematic
+retention of temperature traces in the ceramic work, so no time–temperature
+trace exists for it; we state this explicitly. [Ramp rate to 2500 °C:
+C. Nyborg to reconstruct.] We
 have added the laboratory record of all extreme-temperature YSZ runs as SI
 Table S3, which links each run (identified by date) to its sample assembly,
 duration, grain growth, outcome, and retained trace files, including an
 8 h run at a pyrometer-indicated 2475 °C with retained traces. [Atmosphere
 and pressure for the 2500 °C run: the main text says the ceramic work used
 argon flow with the turbopump running; confirm and give the pressure.]
-The grain sizes are line-intercept estimates from optical micrographs; we
-now state the method and present the box-furnace comparison as a
-demonstration, not a rate comparison. [Add statistics and XRD/Raman:
-action items 3 and 4.]
+We have measured the grain size on the two micrographs in the laboratory
+record (see our reply to Reviewer 1, R1.3): 160 grains after the 2500 °C
+anneal have a mean equivalent-circle diameter of 52.6 ± 28.5 µm (median
+45.0 µm), and 36 grains after 24 h at 2000 °C have 21.5 ±
+10.1 µm. The new SI Sec. SIV.A and Fig. S11 give the method, the
+distributions, and the uncertainty. The record contains no micrograph of
+an unannealed specimen, so the pre-anneal size remains the laboratory's
+estimate. The annealed specimens no longer exist, so we cannot add further
+fields of view or the XRD or Raman phase check that the reviewer suggests;
+Sec. V A states this. The comparison with 228 h at 1600 °C is presented as
+a demonstration, not a rate comparison, and its grain sizes are identified
+as laboratory estimates that were not remeasured (no micrograph of that specimen is archived).
 
-**Change.** Sec. V A; SI Fig. S9 caption; new SI Table S3 (decision 6).
+**Change.** Sec. V A; Fig. 7 caption; SI Fig. S9 caption; new SI Table S3
+(decision 6) with the measured values; new SI Sec. SIV.A and Fig. S11.
 
-**Status.** Partly done (no trace exists; statistics and phase check need
-new work).
+**Status.** Partly done. No trace exists, and the phase check is not
+possible because the specimens no longer exist. Open: specimen linkage and
+ramp rate (C. Nyborg; action item 3), atmosphere and pressure.
 
 ### R2.3. 0.45–0.75 V (Fig. S4) vs. about 1.6 V at 1300 °C (Fig. S5)
 
@@ -453,7 +520,11 @@ early runs without notes.
 | MFC range and calibration gas | 0–20 SCCM, air, calibrated 12 Feb 2004 (Sierra C100L) | label photo `docs/MFC/specs.jpg` on `main` |
 | Early vs. later configuration | `IFrun038`: open crucible, no lid, 6.1E-5 while heating. `IFrun054`: two specimens, lid with sapphire window, backfills then purge flow, crucible moved below the coils mid-run ("~0.8 instead of ~0.6") | run notes `docs/data_log/IFrun021-040/IFrun038_*.txt`, `IFrun041-060/IFrun054_*.txt` on `main` |
 | CI ≥ 0.1 criterion | D. P. Field, Ultramicroscopy 67, 1–9 (1997), doi:10.1016/S0304-3991(96)00104-0 | Crossref record |
-| 2500 °C / 45 min YSZ run | 11 Mar 2024; Ta / YSZ / Ta / BN / alumina rod / Teflon rod; 20 → 90 µm; quartz punctured, system stopped; no trace file | `Grain Growth Summary.pdf` p. 14 (repository root) |
+| 2500 °C / 45 min YSZ run | 11 Mar 2024; Ta / YSZ / Ta / BN / alumina rod / Teflon rod; 20 → 90 µm (recorded); quartz punctured, system stopped; no trace file | `Grain Growth Summary.pdf` p. 14 (repository root) |
+| YSZ specimens | 8 mol% YSZ from one supplier (MTI Corporation); the induction-furnace specimens, including the 2500 °C one, no longer exist; some box-furnace specimens probably do; one unannealed specimen left, under 90 nm Pt; the 2500 °C run ended when the quartz failed and the pressure interlock shut the furnace off (fast cooling); no heating profile found | C. Nyborg and R. Weber, email of 2026-12-17, relayed by S. Baird (PR 21, 2026-12-29) |
+| YSZ image calibration | p. 13 (2000 °C / 24 h): 508.5 px = 50 µm, 0.09833 µm/px; p. 14 (2500 °C / 45 min, = main-text Fig. 7): 193.5 px = 100 µm, 0.5168 µm/px; the operator's line labels agree to −0.07 % and +0.22 % | `ysz_grain_size/results/calibration.json` |
+| YSZ grain statistics | 2500 °C: n = 160 of 224 traced, mean ECD 52.6 ± 28.5 µm, 95 % CI 48.3–57.2, median 45.0, mean lineal intercept 54.8 µm (× 1.56 = 85.5); 2000 °C: n = 36 of 75 traced, mean ECD 21.5 ± 10.1 µm, 95 % CI 18.3–24.8, median 22.5, mean lineal intercept 18.1 µm (× 1.56 = 28.3); intercepts along the operator's lines 21 (2000 °C) and 78 µm (2500 °C) | `ysz_grain_size/results/summary.json`, `*_grains.csv`, `sensitivity.json` |
+| 1.56 × mean intercept | M. I. Mendelson, J. Am. Ceram. Soc. 52, 443–446 (1969), doi:10.1111/j.1151-2916.1969.tb11975.x | Crossref record |
 | PyEBSDIndex re-indexing | 9/9 patterns indexed as FCC Ni; mean band fit 0.22–0.62° | `paper/kikuchi_indexing/results.csv` |
 | EBSD indexing statistics | Fig. 4(a) map (`Ni4N5_034` `reg1`): CI ≥ 0.1 89.0 %, mean CI 0.47; `Ni4N5_069` `069_s2/Scan1` specimen region: 84.0 %, mean CI 0.37 (82.7–85.7 % for 15–85 µm averaging windows); `Ni4N5_028` 1 mm² map: 93.0 %, mean CI 0.65; low cases 52.4 / 34.4 / 3.0 % | `paper/review-round-1/ebsd_quality/ebsd_metrics.json` (raw `.ang` files from the lab's public Box share; SHA-256 recorded) |
 | BOM totals (SI Table S5) | GEN $16,487.00; RETRO $20,702.39 without the MFC; CONS $546.00; complete build $37,735.39 ($38,285.39–$38,735.39 with the MFC); retrofit only $21,248.39; GEN + turbo station 79.7 % | `paper/SI.tex` rows from commit `67c995d^`; GEN from East Coast Induction quote 210203AP, 3 Feb 2021 (`docs/quotes/EastCoastInduction-CEIA.docx` on `main`); `review-round-1/cost_comparison/cost_summary.py` |
@@ -494,3 +565,8 @@ deletion in the first item. They are listed so the authors can decide.
    electron microscope" (the reviewed PDF says "SEM"). The tracked-changes
    PDF uses `a0ac9ef` as its base. If the exact submitted source exists, the
    diff should be rebuilt against it.
+6. **40 h soak temperature.** SI Table S4 gives 1326.3 °C for `IFrun080`,
+   while Sec. IV, the SI text, and the Fig. S7 legend give 1328.7 ± 7.1 °C.
+   Unchanged.
+7. **SI title.** The SI title says "vacuum-integrated"; the manuscript
+   title says "vacuum and gas integrated". Unchanged.

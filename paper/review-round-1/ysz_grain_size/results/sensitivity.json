@@ -1,0 +1,156 @@
+{
+  "p14": [
+    {
+      "variant": "final (hand-corrected, merge 0.19)",
+      "n_regions": 224,
+      "n_included": 160,
+      "ecd_mean_um": 52.57,
+      "ecd_sd_um": 28.53,
+      "ecd_median_um": 44.96,
+      "mean_lineal_intercept_um": 54.78
+    },
+    {
+      "variant": "automatic only, merge 0.19",
+      "n_regions": 219,
+      "n_included": 155,
+      "ecd_mean_um": 51.56,
+      "ecd_sd_um": 27.34,
+      "ecd_median_um": 43.98,
+      "mean_lineal_intercept_um": 56.49
+    },
+    {
+      "variant": "automatic only, merge 0.16",
+      "n_regions": 237,
+      "n_included": 168,
+      "ecd_mean_um": 51.39,
+      "ecd_sd_um": 27.11,
+      "ecd_median_um": 44.41,
+      "mean_lineal_intercept_um": 54.49
+    },
+    {
+      "variant": "automatic only, merge 0.22",
+      "n_regions": 200,
+      "n_included": 140,
+      "ecd_mean_um": 50.69,
+      "ecd_sd_um": 26.64,
+      "ecd_median_um": 43.76,
+      "mean_lineal_intercept_um": 61.08
+    },
+    {
+      "variant": "hand-corrected, merge 0.16",
+      "n_regions": 241,
+      "n_included": 172,
+      "ecd_mean_um": 50.89,
+      "ecd_sd_um": 27.26,
+      "ecd_median_um": 43.88,
+      "mean_lineal_intercept_um": 53.22
+    },
+    {
+      "variant": "hand-corrected, merge 0.22",
+      "n_regions": 204,
+      "n_included": 144,
+      "ecd_mean_um": 51.75,
+      "ecd_sd_um": 28.49,
+      "ecd_median_um": 44.41,
+      "mean_lineal_intercept_um": 58.43
+    },
+    {
+      "variant": "small-region merge below 50 um2 (100 used)",
+      "n_regions": 237,
+      "n_included": 170,
+      "ecd_mean_um": 50.01,
+      "ecd_sd_um": 29.49,
+      "ecd_median_um": 43.58,
+      "mean_lineal_intercept_um": 54.45
+    },
+    {
+      "variant": "small-region merge below 200 um2",
+      "n_regions": 216,
+      "n_included": 155,
+      "ecd_mean_um": 53.75,
+      "ecd_sd_um": 28.19,
+      "ecd_median_um": 45.91,
+      "mean_lineal_intercept_um": 55.72
+    }
+  ],
+  "p14_range_ecd_mean_um": [
+    50.01,
+    53.75
+  ],
+  "p14_range_ecd_median_um": [
+    43.58,
+    45.91
+  ],
+  "p14_range_mean_lineal_intercept_um": [
+    53.22,
+    61.08
+  ],
+  "p13": [
+    {
+      "variant": "final (hand seeds + corrections)",
+      "n_regions": 75,
+      "n_included": 36,
+      "ecd_mean_um": 21.5,
+      "ecd_sd_um": 10.14,
+      "ecd_median_um": 22.47,
+      "mean_lineal_intercept_um": 18.12
+    },
+    {
+      "variant": "hand seeds only, no corrections",
+      "n_regions": 73,
+      "n_included": 38,
+      "ecd_mean_um": 20.95,
+      "ecd_sd_um": 10.99,
+      "ecd_median_um": 19.72,
+      "mean_lineal_intercept_um": 16.74
+    },
+    {
+      "variant": "boundary map smoothed 1 px (2 px used)",
+      "n_regions": 76,
+      "n_included": 38,
+      "ecd_mean_um": 20.98,
+      "ecd_sd_um": 10.04,
+      "ecd_median_um": 20.65,
+      "mean_lineal_intercept_um": 16.63
+    },
+    {
+      "variant": "boundary map smoothed 3 px",
+      "n_regions": 71,
+      "n_included": 34,
+      "ecd_mean_um": 22.23,
+      "ecd_sd_um": 10.67,
+      "ecd_median_um": 22.66,
+      "mean_lineal_intercept_um": 19.4
+    },
+    {
+      "variant": "small-region merge below 10 um2 (20 used)",
+      "n_regions": 76,
+      "n_included": 37,
+      "ecd_mean_um": 21.02,
+      "ecd_sd_um": 10.4,
+      "ecd_median_um": 22.27,
+      "mean_lineal_intercept_um": 17.8
+    },
+    {
+      "variant": "small-region merge below 40 um2",
+      "n_regions": 72,
+      "n_included": 34,
+      "ecd_mean_um": 22.4,
+      "ecd_sd_um": 9.74,
+      "ecd_median_um": 22.82,
+      "mean_lineal_intercept_um": 18.38
+    }
+  ],
+  "p13_range_ecd_mean_um": [
+    20.95,
+    22.4
+  ],
+  "p13_range_ecd_median_um": [
+    19.72,
+    22.82
+  ],
+  "p13_range_mean_lineal_intercept_um": [
+    16.63,
+    19.4
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "_doc": "Hand corrections to the automatic p14 segmentation (full-resolution px, x right, y down). Each entry was checked against a contrast-stretched view of the raw image. 'cut' traces a visible boundary the watershed missed; 'merge' joins two regions that are one grain; 'exclude' lists points inside regions whose internal boundaries are too faint or incomplete to trace (these regions are kept in the label image but left out of the grain statistics).",
+  "cut": [
+    [
+      [
+        1548,
+        144
+      ],
+      [
+        1600,
+        141
+      ],
+      [
+        1650,
+        141
+      ],
+      [
+        1700,
+        139
+      ],
+      [
+        1745,
+        128
+      ]
+    ],
+    [
+      [
+        928,
+        1105
+      ],
+      [
+        925,
+        1140
+      ],
+      [
+        928,
+        1180
+      ],
+      [
+        933,
+        1215
+      ],
+      [
+        938,
+        1250
+      ]
+    ],
+    [
+      [
+        332,
+        252
+      ],
+      [
+        322,
+        290
+      ],
+      [
+        312,
+        325
+      ],
+      [
+        302,
+        365
+      ]
+    ],
+    [
+      [
+        904,
+        282
+      ],
+      [
+        940,
+        266
+      ],
+      [
+        972,
+        250
+      ],
+      [
+        998,
+        238
+      ]
+    ],
+    [
+      [
+        1440,
+        392
+      ],
+      [
+        1465,
+        388
+      ],
+      [
+        1488,
+        384
+      ]
+    ]
+  ],
+  "cut_notes": [
+    "faint top boundary of the large grain at x 1430-1700, y 140-390",
+    "faint boundary from the junction at (938, 1245) up to the boundary at y ~ 1110",
+    "boundary from the junction at (330, 255) down to (302, 362)",
+    "faint boundary from the junction at (905, 280) to (996, 240)",
+    "boundary from the junction at (1440, 390) to the small-grain cluster at (1488, 384), separating the large grain above from the strip below"
+  ],
+  "merge": [],
+  "exclude": [
+    [
+      1560,
+      1260
+    ]
+  ],
+  "exclude_notes": [
+    "x 1300-1780, y 1110-1400: low-contrast area with partial, unclosed boundaries; segmented as one region that contains several grains"
+  ]
+}

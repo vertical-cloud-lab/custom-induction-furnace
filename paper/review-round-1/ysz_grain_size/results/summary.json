@@ -1,0 +1,152 @@
+{
+  "p13": {
+    "condition": "2000 \u00b0C, 24 h (31 Jan 2024)",
+    "um_per_px": 0.098328,
+    "field_of_view_um": [
+      201.4,
+      151.0
+    ],
+    "ecd": {
+      "n_regions": 75,
+      "n_included": 36,
+      "n_edge": 33,
+      "n_label_box": 2,
+      "n_excluded_by_hand": 4,
+      "ecd_mean_um": 21.49765512901422,
+      "ecd_sd_um": 10.144909787602588,
+      "ecd_sem_um": 1.6908182979337647,
+      "ecd_mean_ci95_um": [
+        18.257512417382916,
+        24.837594189673037
+      ],
+      "ecd_median_um": 22.467892329029524,
+      "ecd_median_ci95_um": [
+        17.70811414666058,
+        24.955157337113448
+      ],
+      "ecd_q25_um": 14.27485483301924,
+      "ecd_q75_um": 26.721389668193204,
+      "ecd_min_um": 5.8499837935589785,
+      "ecd_max_um": 48.01793422348595,
+      "ecd_cv": 0.47190773722621276,
+      "ecd_lognormal_geomean_um": 18.885805389474687,
+      "ecd_lognormal_sigma": 0.5501308229075578,
+      "ecd_area_weighted_mean_um": 29.82865073964313,
+      "ecd_edge_corrected_mean_um": 23.032090818072206,
+      "calibration_rel_uncertainty": 0.0028,
+      "analysed_area_mm2": 0.01589609923152192
+    },
+    "intercept": {
+      "grid_spacing_um": 14.7492,
+      "n_test_lines": 24,
+      "total_length_um": 3933.021672,
+      "total_crossings": 217,
+      "mean_lineal_intercept_um": 18.12452383410138,
+      "mean_lineal_intercept_ci95_um": [
+        15.89029962691369,
+        20.370568985178686
+      ],
+      "mendelson_1p56_x_intercept_um": 28.274257181198156,
+      "operator_lines_sum_L_over_sum_P_um": 21.071047368421052,
+      "operator_lines_sum_L_over_sum_P_um_markers_visible": 21.071047368421052,
+      "operator_lines": [
+        {
+          "line": "operator [1]",
+          "P": 4,
+          "L_um": 94.1861,
+          "L_over_P_um": 23.546525
+        },
+        {
+          "line": "operator [2]",
+          "P": 7,
+          "L_um": 150.2141,
+          "L_over_P_um": 21.459157142857144
+        },
+        {
+          "line": "operator [3]",
+          "P": 8,
+          "L_um": 155.9497,
+          "L_over_P_um": 19.4937125
+        }
+      ]
+    }
+  },
+  "p14": {
+    "condition": "2500 \u00b0C, 45 min (11 Mar 2024)",
+    "um_per_px": 0.516796,
+    "field_of_view_um": [
+      992.2,
+      744.2
+    ],
+    "ecd": {
+      "n_regions": 224,
+      "n_included": 160,
+      "n_edge": 57,
+      "n_label_box": 7,
+      "n_excluded_by_hand": 1,
+      "ecd_mean_um": 52.574538491035035,
+      "ecd_sd_um": 28.530414913615903,
+      "ecd_sem_um": 2.255527342916558,
+      "ecd_mean_ci95_um": [
+        48.308862856582124,
+        57.166541513526106
+      ],
+      "ecd_median_um": 44.95676950981742,
+      "ecd_median_ci95_um": [
+        41.48922030074353,
+        48.50734957649855
+      ],
+      "ecd_q25_um": 33.982711579656794,
+      "ecd_q75_um": 62.23362914034247,
+      "ecd_min_um": 11.382474622630905,
+      "ecd_max_um": 175.5373175564868,
+      "ecd_cv": 0.5426660077763856,
+      "ecd_lognormal_geomean_um": 46.40409832331777,
+      "ecd_lognormal_sigma": 0.49829390621449404,
+      "ecd_area_weighted_mean_um": 87.5583447462042,
+      "ecd_edge_corrected_mean_um": 55.35810031093868,
+      "calibration_rel_uncertainty": 0.0073,
+      "analysed_area_mm2": 0.44899381692854295
+    },
+    "intercept": {
+      "grid_spacing_um": 51.6796,
+      "n_test_lines": 33,
+      "total_length_um": 26019.128212,
+      "total_crossings": 475,
+      "mean_lineal_intercept_um": 54.77711202526316,
+      "mean_lineal_intercept_ci95_um": [
+        52.180097144131324,
+        58.84165014880875
+      ],
+      "mendelson_1p56_x_intercept_um": 85.45229475941053,
+      "operator_lines_sum_L_over_sum_P_um": 78.25653125,
+      "operator_lines_sum_L_over_sum_P_um_markers_visible": 73.09365517241379,
+      "operator_lines": [
+        {
+          "line": "operator [1]",
+          "P": 3,
+          "L_um": 384.493,
+          "L_over_P_um": 128.16433333333333
+        },
+        {
+          "line": "operator [2]",
+          "P": 7,
+          "L_um": 413.429,
+          "L_over_P_um": 59.06128571428571
+        },
+        {
+          "line": "operator [3]",
+          "P": 9,
+          "L_um": 840.343,
+          "L_over_P_um": 93.37144444444444
+        },
+        {
+          "line": "operator [4]",
+          "P": 13,
+          "L_um": 865.944,
+          "L_over_P_um": 66.61107692307692
+        }
+      ]
+    }
+  }
+}

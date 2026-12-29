@@ -89,12 +89,13 @@ Provo, Utah 84602, USA}
 
 \medskip
 \noindent This document collects the supplementary figures
-(Figs.~S1--S10), the temperature-measurement description and uncertainty
+(Figs.~S1--S11), the temperature-measurement description and uncertainty
 budget (Sec.~\ref{sec:s-pyrometry} and Table~\ref{tab:s-uncertainty}),
 the EBSD indexing statistics of unprepared specimens
 (Sec.~\ref{sec:s-ebsd-stats} and Table~\ref{tab:s-ebsd}),
 the record of the extreme-temperature YSZ runs
-(Table~\ref{tab:ysz-survey}), the specimen--thermal-history linkage
+(Table~\ref{tab:ysz-survey}) and the grain-size statistics of its two
+micrographs (Sec.~\ref{sec:s-ysz-grains}), the specimen--thermal-history linkage
 (Table~\ref{tab:linkage}), the itemized bill of materials with per-part
 costs (Table~\ref{tab:bom}), a comparison of the build's total cost with
 commercial vacuum induction furnaces (Table~\ref{tab:s-cost}), and an
@@ -242,7 +243,7 @@ Nongray window deposits & \multicolumn{3}{c}{not quantified} \\
 Viewed surface vs.\ specimen temperature difference & \multicolumn{3}{c}{not measured} \\
 \bottomrule
 \end{tabular}
-\alttext{Table of temperature-uncertainty terms at 1200, 1325, and 2500 degrees Celsius. The emissivity-ratio mismatch dominates and grows with temperature, giving combined uncertainties of about 16 degrees at 1200 and 38 degrees at 2500 degrees Celsius.}
+\alttext{Uncertainty budget for the pyrometer-indicated temperature at 1200, 1325, and 2500 degrees Celsius. The emissivity-ratio mismatch dominates and grows with temperature, giving combined uncertainties of about 16 degrees at 1200 and 38 degrees at 2500 degrees Celsius.}
 \end{table}
 
 \subsection{Power command, stability, and repeatability}
@@ -265,7 +266,7 @@ $\pm 57$\dC{} across the fitted range. The 1300 and 1400\dC{} points come
 from 1\,h and 10\,min soaks. The fit is valid only for 0.44 to 0.74\,V in
 this configuration.}
 \label{fig:s-calibration}
-\alttext{Scatter plot of soak-mean temperature against power command, with four points between 1200 and 1400 degrees Celsius lying close to a dashed straight fit line, showing an approximately linear power-temperature relation.}
+\alttext{Scatter plot of pyrometer-indicated soak-mean temperature against power command, with four points between 1200 and 1400 degrees Celsius lying close to a dashed straight fit line, showing an approximately linear power-temperature relation.}
 \end{figure}
 
 
@@ -287,7 +288,7 @@ campaigns (an open crucible under vacuum for the 1300\dC{} point; later,
 a lidded crucible with a sapphire window, two specimens in most
 repeatability runs, and a lower crucible position), as described in Sec.~IV of the main text.}
 \label{fig:s-representative}
-\alttext{Two stacked line plots covering twelve hours. The pyrometer temperature rises to and holds the 1300 degree Celsius setpoint, and the power command settles to a nearly constant value for the remainder of the run.}
+\alttext{Two stacked line plots of a run lasting about thirteen hours. The pyrometer-indicated temperature rises to and holds the 1300 degree Celsius setpoint for twelve hours, while the power command stays nearly constant during the soak and drops to zero at the end.}
 \end{figure}
 
 \begin{figure}[htbp]
@@ -301,7 +302,7 @@ the mean\,$\pm$\,sample standard deviation of those eight soak means
 mean 0.5\dC). Within individual soaks, the logged readings scattered with
 a pooled standard deviation of 3.1\dC.}
 \label{fig:s-repeatability}
-\alttext{Plot of eight per-run soak-mean temperatures, all clustered inside a narrow shaded band around 1200 degrees Celsius, showing run-to-run repeatability within about one degree.}
+\alttext{Plot of the pyrometer-indicated soak-mean temperatures of eight 12-hour runs at a 1200 degree Celsius setpoint. They span about 4.4 degrees; six fall inside the shaded one-standard-deviation band, one sits at its lower edge, and one lies above it.}
 \end{figure}
 
 \begin{figure}[htbp]
@@ -316,7 +317,7 @@ with linear drifts of $+0.17$ and $-0.08$\,\% per hour, and the logged
 argon flow stayed between 20.00 and 20.10\,SCCM. Chamber pressure was not
 logged.}
 \label{fig:s-longsoak}
-\alttext{Line plot of two anneal temperature traces at 1325 degrees Celsius, one held for twenty hours and one for forty hours, both remaining flat for the full soak.}
+\alttext{Line plot of two pyrometer-indicated temperature traces at 1325 degrees Celsius, one held for twenty hours and one for forty hours, both remaining flat for the full soak.}
 \end{figure}
 
 \clearpage
@@ -413,7 +414,7 @@ Ni4N5\_081 & As annealed (SiGe phase file) & hex, 0.25 & 0.0004 & 7\,326 & 68.6 
 Ni4N5\_081 & After electropolishing (line strip) & square, 0.005 & --- & 4\,252 & 58.6 & 34.1 & 0.16 & 0.02 & 1.62 \\
 \bottomrule
 \end{tabular}
-\alttext{Table of EBSD indexing statistics for nine scans of unprepared annealed nickel. The maps behind the main-text figures index 84 to 93 percent of points with a confidence index of at least 0.1; scans of a rough region, a grooving-trial specimen, and a shadowed face index 52, 34, and 3 percent.}
+\alttext{Indexing statistics of orientation maps of furnace-annealed nickel, computed without cleanup. Maps of the unprepared specimens in the main-text figures index 84 to 93 percent of points at a confidence index of at least 0.1; a rough region, a grooving-trial specimen, and a detector-shadowed scan index 52, 34, and 3 percent.}
 \end{table}
 
 
@@ -439,7 +440,7 @@ They are separate runs from the 45\,min YSZ anneal at a pyrometer-indicated
 Table~\ref{tab:ysz-survey}. All temperatures are pyrometer readings of the
 top tantalum face (Sec.~\ref{sec:s-pyrometry}).}
 \label{fig:s-heatcurve}
-\alttext{Two plots of tantalum-susceptor heating performance. Temperature rises with power command for one and two stacked blocks, reaching 2344 degrees Celsius, and a timed run holds a steady 2000 degrees Celsius for about an hour before ramping down.}
+\alttext{Two plots of tantalum-susceptor heating performance. The pyrometer-indicated temperature rises with power command for one and two stacked blocks, reaching 2344 degrees Celsius, and a timed run holds a steady 2000 degrees Celsius for about an hour before ramping down.}
 \end{figure}
 
 \begin{figure}[htbp]
@@ -450,7 +451,7 @@ top tantalum face (Sec.~\ref{sec:s-pyrometry}).}
 structure. The tantalum-susceptor sample assembly used for these anneals is
 drawn in the main text (Fig.~8).}
 \label{fig:s-ysz}
-\alttext{Two optical micrographs of yttria-stabilized zirconia showing equiaxed grain structures with clearly delineated grain boundaries after high-temperature annealing.}
+\alttext{Two optical micrographs of yttria-stabilized zirconia. After the 1700 degree Celsius, 10-hour anneal, grain boundaries are faint among scattered bright specks and a scratch; the induction-annealed specimen shows a dense network of dark boundaries outlining equiaxed grains, with scattered dark spots.}
 \end{figure}
 
 % Round-1 review (Reviewer 2 comment 2; annotation A19): the
@@ -470,8 +471,11 @@ Table~\ref{tab:ysz-survey} lists the extreme-temperature YSZ runs in
 chronological order, as recorded in the laboratory's run summaries. The
 date identifies each run, because these runs predate the run-ID scheme
 used for the nickel anneals. The 45\,min anneal at a pyrometer-indicated
-2500\dC{} is the only run that produced a clean specimen with a measured
-grain size. No temperature trace was retained for it. The longer runs show
+2500\dC{} is the only 2500\dC{} run that produced a clean specimen with a
+measured grain size. No temperature trace was retained for it. The record
+includes one micrograph each of this specimen and of the specimen annealed
+for 24\,h at a pyrometer-indicated 2000\dC; Sec.~\ref{sec:s-ysz-grains}
+gives their grain-size statistics. The longer runs show
 the contact reactions among the susceptor, the specimen, the support
 materials, and the quartz tube that the main text describes.
 
@@ -482,9 +486,12 @@ materials, and the quartz tube that the main text describes.
 chronological order. Configurations list the sample assembly top to bottom
 as loaded in the chamber. Temperatures are nominal pyrometer-indicated
 values for
-the run, and durations are time at temperature. Grain sizes are
-line-intercept estimates from optical micrographs of the recovered
-specimens. Trace files name the raw heating-profile logs retained in the
+the run, and durations are time at temperature. Grain sizes are the
+laboratory's recorded estimates from optical micrographs of the recovered
+specimens; the record does not state how they were measured. For the two
+runs whose micrographs are in the record, the mean equivalent-circle
+diameter measured after the anneal (Sec.~\ref{sec:s-ysz-grains}) is
+added. Trace files name the raw heating-profile logs retained in the
 laboratory archive. A dash means the record is blank.}
 \label{tab:ysz-survey}
 \footnotesize
@@ -502,16 +509,17 @@ Specimen not usable for grain-size measurement. &
 \texttt{2000forWeek.fig}, \texttt{fullTime.xlsx} \\
 2024-01-31 & 2000\dC & 24\,h &
 Ta / YSZ / Ta / alumina rod / Teflon rod &
-10\um{} $\rightarrow$ 20\um &
+10\um{} $\rightarrow$ 20\um; measured 21.5\um{} after &
 Growth too slow at 2000\dC{}; motivated moving subsequent runs to
 2500\dC{}. &
 --- \\
 2024-03-11 & 2500\dC & 45\,min &
 Ta / YSZ / Ta / BN stub / alumina rod / Teflon rod &
-20\um{} $\rightarrow$ 90\um &
+20\um{} $\rightarrow$ 90\um; measured 52.6\um{} after &
 First successful 2500\dC{} run (main text Fig.~7); clean specimen. The
-quartz tube softened, deformed onto the Ta, and was punctured, which
-stopped the run. Lesson adopted: fixture the quartz with no-slack pyrometer
+quartz tube softened, deformed onto the Ta, and was punctured; the
+chamber-pressure interlock then shut off the furnace, so the specimen
+cooled quickly. Lesson adopted: fixture the quartz with no-slack pyrometer
 cables. &
 --- \\
 2024-04-29 & 2475\dC & 8\,h &
@@ -549,16 +557,133 @@ Quartz--Ta reaction products formed (``geode'' growths). &
 --- \\
 \bottomrule
 \end{tabular}
-\alttext{Table of eight extreme-temperature YSZ runs listing date, nominal
-temperature from 1750 to over 2500 degrees Celsius, duration from 45
-minutes to 168 hours, the stacked sample-assembly configuration, measured
-grain growth where a specimen survived, the outcome or failure mode, and
-the retained raw trace files. Only the 45-minute run at 2500 degrees
-Celsius produced a clean specimen with measured growth from 20 to 90
-micrometers; longer runs failed by contact reactions between the
-susceptor, specimen, and surrounding materials.}
+\alttext{Record of eight extreme-temperature YSZ runs, at pyrometer-indicated
+temperatures from 1750 to over 2500 degrees Celsius and lasting 45 minutes
+to 168 hours. Two runs, 24 hours at 2000 and 45 minutes at 2500 degrees
+Celsius, gave specimens with measured grain sizes; most longer runs show
+reactions or deposits among the susceptor, specimen, supports, and quartz
+tube.}
 \end{table}
 \end{landscape}
+
+\subsection{YSZ grain-size statistics}
+\label{sec:s-ysz-grains}
+% Round-1 review (R1.3, R2.2, A5 item 3, A15; PR #21, 2026-12-29): measured
+% from the two micrographs in the laboratory record ("Grain Growth
+% Summary.pdf", pp. 13 and 14, repository root). Scripts, hand corrections,
+% per-grain tables, and overlays: paper/review-round-1/ysz_grain_size/.
+% Single supplier and specimen availability: C. Nyborg and R. Weber, email
+% of 2026-12-17. To do (C. Nyborg): did the 2024-03-11 run reuse the
+% specimen of the 2024-01-31 run? Do not state either until confirmed.
+
+All YSZ specimens were 8\,mol\% YSZ substrates from a single supplier (MTI
+Corporation). The laboratory record holds one optical micrograph of the
+specimen annealed for 24\,h at a pyrometer-indicated 2000\dC{}
+(2024-01-31 in Table~\ref{tab:ysz-survey}) and one of the specimen
+annealed for 45\,min at a pyrometer-indicated 2500\dC{} (2024-03-11;
+main-text Fig.~7). We measured the grain size in both
+(Fig.~\ref{fig:s-ysz-grains}). The annealed specimens are no longer
+available, so these two fields of view are the only data: no further
+fields, cross-sections, or phase check by XRD or Raman spectroscopy can be
+added. The record holds no micrograph of an unannealed substrate or of the
+box-furnace specimen (1600\dC, more than 228\,h), so neither was measured.
+
+\emph{Calibration.} Each image was calibrated from its scale bar, as the
+distance between the centers of its two end ticks: 508.5\,px for 50\um{}
+in the 2000\dC{} image (0.0983\um{} per pixel; field of view 201 by
+151\um) and 193.5\,px for 100\um{} in the 2500\dC{} image (0.517\um{} per
+pixel; 992 by 744\um). The lengths that the microscope software printed on
+the operator's measurement lines agree with these scales to within 0.1 and
+0.3\,\%.
+
+\emph{Segmentation.} The operator's red lines and the white label boxes
+were masked and filled in from the surrounding pixels. The grain
+boundaries, bright lines in the 2500\dC{} image and dark thermal grooves
+in the 2000\dC{} image, were enhanced with a multiscale ridge filter, and
+each image was divided into grains by a marker-controlled watershed. In
+the 2500\dC{} image the markers were found automatically, and adjacent
+regions separated only by a weak boundary were merged. Five boundaries
+that the watershed missed were then cut by hand, and one low-contrast area
+near the scale bar, about 0.25 by 0.15\,mm, whose boundaries are
+incomplete, was excluded. In the 2000\dC{} image the relief inside the
+grains defeated automatic markers, so one marker was placed by hand in
+each grain; six faint boundaries were then cut by hand, four false splits
+were merged, and an area in the
+lower middle, about 0.065 by 0.04\,mm, where the relief hides the grooves,
+was excluded. Regions smaller than 100\,\textmu m$^2$ (2500\dC) or
+20\,\textmu m$^2$ (2000\dC), mostly pores, specks, and slivers, were
+merged into a neighbor. The traced boundaries were checked against the micrographs
+(Fig.~\ref{fig:s-ysz-grains}a,b).
+
+\emph{Grain size.} The size of a grain is its equivalent-circle diameter,
+ECD $= (4A/\pi)^{1/2}$, where $A$ is its traced area. Grains that touch the
+image edge, a label box, or an excluded area were left out, because their
+full area is not visible or not traceable. In the 2500\dC{} image, 160 of the 224 traced
+grains are complete. Their mean ECD is 52.6\um{} (95\,\% confidence
+interval 48.3--57.2\um, from 10\,000 bootstrap resamples), the standard
+deviation is 28.5\um, and the median is 45.0\um{} (interquartile range
+34.0--62.2\um). In the 2000\dC{} image, 36 of the 75 traced grains
+are complete, with a mean ECD of 21.5\um{} (95\,\% confidence interval
+18.3--24.8\um), a standard deviation of 10.1\um, and a median of
+22.5\um{} (interquartile range 14.3--26.7\um). Both distributions are
+right-skewed (Fig.~\ref{fig:s-ysz-grains}c,d).
+
+\emph{Uncertainty.} The confidence intervals describe sampling within each
+field. Repeating the analysis with the segmentation settings varied (hand
+corrections on or off, the merge threshold, the smoothing of the boundary
+map, and the minimum region size) changes the mean ECD by at most
+5\,\% (2500\dC) and 4\,\% (2000\dC); the scale calibration
+contributes less than 1\,\%. Leaving out the grains cut by the image edge
+biases the mean low, because large grains are more likely to be cut.
+Weighting each complete grain by the inverse of the fraction of the field
+in which a grain with its bounding box would lie wholly inside raises the
+means to 55.4 and 23.0\um. The main limitation is the single field per
+specimen: it cannot show variation across the specimen, and at 2000\dC{}
+it holds only 36 complete grains. With one time point per temperature,
+the data do not support a fit of the grain-growth exponent.
+
+\emph{Line-intercept cross-check and the recorded values.} We also counted
+the grain-boundary crossings along a grid of horizontal and vertical test
+lines (the Heyn lineal intercept method of ASTM E112), 52\um{} apart in
+the 2500\dC{} image and 15\um{} apart in the 2000\dC{} image, skipping
+the label boxes and the excluded areas. The mean lineal intercept is
+54.8\um{} (95\,\% confidence interval 52.2--58.8\um) at 2500\dC{} and
+18.1\um{} (15.9--20.4\um) at 2000\dC. The laboratory record gives
+90\um{} and 20\um{} for these two specimens without stating how they were
+measured. The intercept length along the operator's own measurement lines
+comes closest to both (78 and 21\um, from 32 and 19 crossings),
+consistent with the recorded values being intercept estimates from those
+few lines. Over the whole field, no single definition reproduces both.
+Multiplying the mean lineal intercept by 1.56, which converts it to a mean
+three-dimensional grain size [M.~I. Mendelson, J.\ Am.\ Ceram.\ Soc.\
+\textbf{52}, 443 (1969)], gives 85.5\um{} at 2500\dC, close to the recorded
+90\um, but 28.3\um{} at 2000\dC; the area-weighted mean ECD behaves the
+same way (87.6 and 29.8\um). The number-weighted mean ECD is close to
+the recorded 20\um{} at 2000\dC{} but not to 90\um. We therefore report the
+number-weighted mean ECD over the whole field throughout and treat the
+recorded values, including those of the box-furnace anneal, as the
+laboratory's estimates.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{fig_ysz_grain_stats.png}
+\caption{Grain-size measurement of the two YSZ micrographs in the
+laboratory record. (a)~After 24\,h at a pyrometer-indicated 2000\dC{}
+(2024-01-31) and (b)~after 45\,min at a pyrometer-indicated 2500\dC{}
+(2024-03-11; main-text Fig.~7), with the traced grain boundaries in
+yellow. Hatched gray grains touch the image edge, a label box, or an
+excluded area and are not counted. (c,~d)~Histograms of the
+equivalent-circle diameter of the counted grains, on a logarithmic size
+axis; the solid line marks the mean and the dashed line the median. The
+fields of view differ by a factor of five (201 by 151\um{} and 992 by
+744\um).}
+\label{fig:s-ysz-grains}
+\alttext{Two YSZ micrographs with traced grain boundaries above
+histograms of grain diameter. After 24 hours at a pyrometer-indicated
+2000 degrees Celsius, 36 counted grains average 21.5 micrometers; after
+45 minutes at a pyrometer-indicated 2500 degrees Celsius, 160 grains
+average 52.6 micrometers, with a wider spread.}
+\end{figure}
 
 \clearpage
 
@@ -617,7 +742,7 @@ Ni200\_001 & Ni200 & \runlog{IFrun001-020/Ni200_001_IFrun004.lvm}{IFrun004}/\run
 Ni4N5\_001b & Ni (4N5) & IFrun006 (log not in parsed set) & --- & --- & --- & no-flow & 2 opt. & Characterization only \\
 \bottomrule
 \end{tabular}
-\alttext{Each characterized specimen is matched to its furnace run, and the logged soak temperatures agree with the nominal targets to within a few degrees Celsius across runs from 1200 to 1400 degrees Celsius and soak times from ten minutes to forty hours.}
+\alttext{Each characterized specimen is matched to its furnace run, and the logged pyrometer-indicated soak temperatures agree with the nominal targets to within a few degrees Celsius across runs from 1200 to 1400 degrees Celsius and soak times from ten minutes to forty hours.}
 \end{table}
 \end{landscape}
 

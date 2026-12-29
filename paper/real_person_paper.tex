@@ -800,32 +800,56 @@ Grain growth in refractory ceramics is thermally activated. The rate
 constant of the grain-growth law follows an Arrhenius temperature
 dependence, so grain coarsening is highly sensitive to annealing
 temperature~\cite{tekeli2005colloidalprocessingsintering,matsui2010phasetransformationandgrain}.
-For the 8\,mol\% YSZ
-specimens investigated here, the induction furnace coarsened grains from
-approximately 20\,\textmu m to 90\,\textmu m in 45\,min at a
-pyrometer-indicated 2500\,\celsius{}
-(Fig.~\ref{fig:graingrowth}). For context, a conventional box furnace took
-more than 228\,h at 1600\,\celsius{} to grow grains from approximately
-10\,\textmu m to 80\,\textmu m. The two anneals differ by 900\,\celsius{}
-and in starting grain size, so the comparison illustrates what the higher
-temperature makes accessible. It is not a controlled comparison of growth
-rates. The grain sizes are line-intercept estimates from optical
-micrographs, made with the measurement lines visible in
-Fig.~\ref{fig:graingrowth}.%
-\todo{authors: grain-size distributions (number of grains, mean and
-standard deviation, histogram) for comparable pre- and post-anneal
-micrographs; XRD or Raman phase check of the annealed YSZ}
+The 8\,mol\% YSZ
+specimens investigated here were all substrates from a single supplier
+(MTI Corporation). After 45\,min at a pyrometer-indicated 2500\,\celsius{}
+(Fig.~\ref{fig:graingrowth}), the grains had a mean equivalent-circle
+diameter of 52.6\,\textmu m (standard deviation 28.5\,\textmu m, median
+45.0\,\textmu m, $n = 160$ grains). A specimen annealed for 24\,h at a
+pyrometer-indicated 2000\,\celsius{} had a mean of 21.5\,\textmu m
+(standard deviation 10.1\,\textmu m, median 22.5\,\textmu m,
+$n = 36$).%
+\todo{C. Nyborg: did the 2500\,\celsius{} run reuse the specimen from the
+2000\,\celsius{}/24\,h run, or start from an unannealed substrate? Its
+laboratory record gives a starting size of 20\,\textmu m.}
+Each value comes from the grain areas traced on the single micrograph in
+the laboratory record, excluding grains cut by the image edge. The
+supplementary material gives the method, the size distributions, and a
+line-intercept cross-check. One field of view and one time point per
+temperature do not support a fit of the grain-growth exponent, and the
+annealed specimens are no longer available for further fields of view or
+for a phase check by XRD or Raman spectroscopy. For context, the
+laboratory's records report that a conventional box furnace took more
+than 228\,h at 1600\,\celsius{} to grow grains from approximately
+10\,\textmu m to 80\,\textmu m. No micrograph of that specimen is
+archived, so these values were not remeasured, and the records do not
+state how they were measured. Their values for the two specimens measured
+here, 20 and 90\,\textmu m, are closest to intercept lengths along the
+operator's few measurement lines (21 and 78\,\textmu m), so the
+box-furnace values may not be directly comparable with the mean
+equivalent-circle diameters above. The two anneals differ by 900\,\celsius{}, so the comparison
+illustrates what the higher temperature makes accessible. It is not a
+controlled comparison of growth rates.
 The pyrometer viewed the top face of the upper tantalum block, so the
 2500\,\celsius{} value carries the emissivity-ratio uncertainty discussed in
 Sec.~IV, which is largest at this temperature. This anneal also predates
-systematic retention of temperature traces in the ceramic work. The
-supplementary material gives its laboratory record, with the date, sample
+systematic retention of temperature traces in the ceramic work.%
+\todo{C. Nyborg: heating ramp rate to 2500\,\celsius{} for this run}
+The supplementary material gives its laboratory record, with the date, sample
 assembly, duration, and grain sizes, alongside the other extreme-temperature
 runs and their outcomes.
 % Round-1 review (Reviewer 1; Reviewer 2 comment 2; A15-A17): pyrometer-
 % indicated wording, cautious box-furnace framing, measurement method, and
 % traceability of the 2500 C / 45 min run (laboratory record: "Grain Growth
 % Summary.pdf", p. 14, 11 Mar 2024; no trace file was retained).
+% Grain-size statistics (R1.3, R2.2, A15; PR #21, 2026-12-29): measured from
+% the micrographs on pp. 13-14 of that record with the scripts in
+% review-round-1/ysz_grain_size/ (traced grain areas, edge grains excluded).
+% Single supplier and lost specimens: C. Nyborg and R. Weber, by email,
+% 2026-12-17. How the 2500 C run ended (quartz puncture, pressure interlock,
+% fast cooling) stays in SI Table S3 only, as decided on 2026-12-16.
+% Whether the 2500 C run reused the 2000 C / 24 h specimen is not known;
+% do not state either as fact until C. Nyborg confirms.
 
 Reaching this temperature range required only
 minor modifications to the sample assembly
@@ -844,10 +868,12 @@ providing efficient RF coupling.
 \includegraphics[width=0.66\linewidth]{fig_grain_growth.png}
 
 \caption{As-recorded optical micrograph of a YSZ specimen after the
-pyrometer-indicated 2500\,\celsius{} / 45\,min tantalum-susceptor anneal, which coarsened the
-grains from approximately 20 to 90\,\textmu m. The red traces are the
-microscope software's multi-grain size measurements (100\,\textmu m scale
-bar).}
+pyrometer-indicated 2500\,\celsius{} / 45\,min tantalum-susceptor anneal
+(100\,\textmu m scale bar). The red traces are the operator's multi-grain
+size measurement lines, drawn in the microscope software. The grains traced
+in this field have a mean equivalent-circle diameter of 52.6\,\textmu m
+($n = 160$); Fig.~S11 of the supplementary material shows the traced
+boundaries and the size distribution.}
 \label{fig:graingrowth}
 \end{figure}
 
@@ -913,10 +939,10 @@ choices run by run.
 % pending the authors' decision (PR #21, 2026-12-16).
 
 High-temperature grain growth was achieved for YSZ in under an hour at a
-pyrometer-indicated 2500\,\celsius{} in this system. Comparable coarsening
-took 228\,h at 1600\,\celsius{} in a standard box furnace, a difference
-driven mainly by the higher temperature that the induction furnace makes
-accessible. In the annealed nickel, many grains and their boundaries span
+pyrometer-indicated 2500\,\celsius{} in this system. In the laboratory's
+records, comparable coarsening took more than 228\,h at 1600\,\celsius{} in
+a standard box furnace, a difference driven mainly by the higher
+temperature that the induction furnace makes accessible. In the annealed nickel, many grains and their boundaries span
 the full sheet thickness, and the deep thermal grooves that mark those
 boundaries point to columnar grain-growth studies as a natural next
 application~\cite{zhang2007dynamicsandmechanism}.
@@ -938,7 +964,8 @@ repeatability, and long-soak traces. Sec.~SIII (microstructure) presents
 the raw Kikuchi-pattern survey, the EBSD indexing statistics of every map
 we analyzed, and an open-source re-indexing of saved raw patterns. Sec.~SIV covers the high-temperature
 extension, with the tantalum-susceptor heat curves, the YSZ micrographs,
-and the record of the extreme-temperature YSZ runs. Sec.~SV holds the
+the record of the extreme-temperature YSZ runs, and the grain-size
+statistics of the two YSZ micrographs in that record. Sec.~SV holds the
 specimen--thermal-history linkage table, with links to raw run logs.
 Sec.~SVI is the itemized bill of materials with per-part costs, and it
 compares the total cost of the build with commercial vacuum induction
