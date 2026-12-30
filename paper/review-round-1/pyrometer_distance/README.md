@@ -8,9 +8,11 @@ nickel-era setup.
 **Result.** The lens sat about **33 cm** above the viewed surface, with a range
 of 30–39 cm. A distance of 40 cm is at the upper edge of that range. At 33 cm,
 the focused measuring spot is **1.0 mm** across (0.9–1.2 mm). With the focus
-set away from the target, as the later run notes record, the measured area is
-12 mm at maximum focus and 10 mm at minimum focus (7.7–15.6 mm across the
-distance range). The lid bore is 3.5 mm and the lid top is 13.7 mm across.
+set away from the target, as the run notes record only for two 20 h anneals
+(`IFrun081` and `IFrun084`), the measured area is 12 mm at maximum focus and
+10 mm at minimum focus (7.7–15.6 mm across the distance range). The notes of
+the other long anneals don't mention focus. The lid bore is 3.5 mm and the
+standard lid top is 13.7 mm across.
 
 ![annotated overview](distance_annotated.png)
 
