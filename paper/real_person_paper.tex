@@ -255,16 +255,27 @@ fused-quartz tube that forms the chamber. The tube connects through a KF40
 flange (a standard clamp-sealed vacuum flange) and a flexible bellows to a
 compact turbopumping station. Pressure is read by a wide-range gauge, a
 combined Pirani and inverted-magnetron gauge rated from 100 to
-10$^{-9}$\,mbar. The gauge sits between the bellows and the turbopump
-inlet, below the hot zone, so it reads the pump side of the chamber rather
-than the gas around the specimen. The operating vacuum of 10$^{-6}$ to
+10$^{-9}$\,mbar. In the nickel anneals, the gauge sat on the cross above
+the quartz tube. In the later layout of Fig.~\ref{fig:overview}, it sits
+below the hot zone, on the pump side of the chamber. In neither position
+does it read the gas around the specimen. The operating vacuum of 10$^{-6}$ to
 10$^{-8}$\,Torr quoted here is the pressure this gauge indicates.%
 \todo{state whether 1e-6 to 1e-8 Torr is the cold base pressure or holds
 with the hot graphite assembly installed, and the typical pump-down time;
-also confirm the gauge location for each campaign: the 20 May 2020
-photographs of the nickel setup show it on the cross above the quartz tube}
+later layout: confirm where the gauge sits relative to the bellows and
+the turbopump inlet (Fig.~1 shows it on a side arm at the base of the
+vacuum column)}
 % Round-1 review (A6): gauge type, range, and location added (Edwards
-% wide-range gauge manual in the repository root).
+% wide-range gauge manual in the repository root). Nickel-era location
+% (PR #21, 2026-12-30): S. Baird recalls the gauge above the tube, on a
+% cross and off to the left, as in the 20 May 2020 photographs
+% (paper/review-round-1/pyrometer_distance/distance_annotated.png). The
+% earlier draft's "between the bellows and the turbopump inlet" (added in
+% this revision, from Sec. III's "a flexible bellows continues through the
+% wide-range vacuum gauge") is not shown by Fig. 1(a) (sensor on the KF40
+% cross at the column base) or Fig. 1(b) and SI Fig. S3(a) (gauge on a side
+% arm of the base fitting, turbopump on another), so only "below the hot
+% zone" is kept for the later layout.
 An automated, electrically triggered
 purge vent valve fed from an inert-gas regulator allows controlled venting and
 backfilling.
@@ -329,8 +340,9 @@ straight down the chamber axis through the quartz disc that seals the top
 of the chamber (Sec.~III), and it is aimed through its through-the-lens
 viewfinder. In the nickel anneals, the lens sat about 0.3 to 0.4\,m above
 the viewed surface (estimated from photographs), where the focused spot is
-about 1\,mm across; the supplementary material describes the later anneals
-in which the focus was set away from the target. With
+about 1\,mm across. The run notes describe the pyrometer as out of focus
+in two of the 20\,h anneals, which the supplementary material describes;
+they do not record the focus for the other long anneals. With
 the graphite crucible, it looks through the sapphire lid window and down
 the lid bore onto the alumina disc that covers the specimen
 (Fig.~\ref{fig:crucible}). With the ceramic sample assembly, it views the
@@ -346,7 +358,10 @@ and all temperatures reported here are pyrometer-indicated values.
 % 2026-12-29); distance estimated from the 20 May 2020 photographs and
 % spot sizes from the manual's MB25 table and non-focused-distance formula
 % (paper/review-round-1/pyrometer_distance/). K and t90 were not recorded
-% (SI Sec. SII.A).
+% (SI Sec. SII.A). Focus (PR #21, 2026-12-30): only the IFrun081 (1325 C,
+% 20 h, "out of focus") and IFrun084 (1300 C, 20 h, "defocused") notes say
+% so; IFrun073 and IFrun076 were focus trials (minimum, then maximum); the
+% IFrun079, IFrun080, IFrun082 and IFrun083 notes do not mention focus.
 % Round-1 review (Reviewer 2 comment 1; A8): pyrometer model, channels,
 % distance ratio, and response-time range from the ISR 6 Advanced manual in
 % the repository root (MB25 range); viewed surfaces from the crucible
@@ -442,11 +457,12 @@ anneal small specimens.
 A generator can host the retrofit if it meets five conditions. It must
 accept an analog power setpoint (0--5\,V or 4--20\,mA on the 6\,kW unit,
 0--5\,mA on the earlier generator), with output power that rises
-monotonically with the command.%
+monotonically with the command. It must deliver enough RF power
+for the intended charge.
 % Author correction (S. Baird, PR #21, 2026-12-29): the nickel anneals ran on
 % the earlier generator, whose command was 0-5 mA, so the requirement names
-% both inputs. It must deliver enough RF power
-for the intended charge. With the 6\,kW generator used here, the two-block
+% both inputs.
+With the 6\,kW generator used here, the two-block
 tantalum stack reached a pyrometer-indicated 2344\,\celsius{} at 33\,\% of
 full-scale command (Fig.~S9 of the supplementary material). Its heating head
 must accept a liquid-cooled coil sized to the chamber. Its control input
@@ -600,8 +616,10 @@ anneals used the lidded crucible with its sapphire window, and seven of
 the eight 1200\,\celsius{} repeatability runs held two specimens. During
 the second of those runs, the crucible was lowered relative to the coil,
 which alone raised the command needed to hold temperature by about a
-third. The later anneals at 1300\,\celsius{} also ran with the pyrometer
-focused away from the target (Sec.~II). The notes do not record the
+third. The notes describe the pyrometer as out of focus in two later 20\,h
+anneals, at 1325 and 1300\,\celsius, but do not record its focus in the
+other later anneals, including those that set the 1200 and
+1300\,\celsius{} commands above. The notes do not record the
 atmosphere of the other three early anneals or whether their crucible
 had its lid, and the generator's own settings were not changed between the campaigns. The shift
 therefore cannot be
@@ -609,8 +627,13 @@ assigned to a single variable. Any change to the charge, crucible,
 atmosphere, or optics calls for re-establishing the operating curve.
 % R2.3 (S. Baird, PR #21, 2026-12-29): IFrun032/039/040 atmosphere and lid
 % not remembered and not in the notes; generator settings unchanged (no
-% note records a change). Defocus: IFrun073 focus at minimum, IFrun076 at
-% maximum, IFrun081 "out of focus", IFrun084 "defocused".
+% note records a change). Focus (PR #21, 2026-12-30): IFrun073 and IFrun076
+% were trials (minimum, then maximum focus); only IFrun081 (1325 C, 20 h,
+% "out of focus") and IFrun084 (1300 C, 20 h, "defocused") record an
+% unfocused pyrometer. The notes of the runs that set the 1200 C commands
+% (IFrun052-IFrun060) and the 1300 C commands (IFrun079, IFrun082,
+% IFrun083), and of IFrun080, do not mention focus, so defocus is not a
+% known cause of their larger commands.
 % Run notes on main: docs/data_log/IFrun021-040/IFrun038_...txt (open
 % crucible, no lid, 6.1E-5 while heating); IFrun054_...txt (two specimens,
 % crucible lid with sapphire window, backfills then purge flow; crucible
@@ -638,7 +661,7 @@ supplementary material). Within each soak, the logged readings scattered
 with a pooled standard deviation of 3.1\,\celsius. Long-duration stability
 was demonstrated with two Ni200 anneals at
 1325\,\celsius. The 20\,h soak held $1326.5 \pm 1.5$\,\celsius, and the
-40\,h soak held $1328.7 \pm 7.1$\,\celsius. Over both soaks, the power
+40\,h soak held $1330.7 \pm 8.3$\,\celsius. Over both soaks, the power
 command drifted by less than 0.2\,\% per hour, and the logged argon flow
 stayed within 0.1\,SCCM of 20\,SCCM. Chamber pressure was not logged
 during these anneals. Both traces are shown in Fig.~S7 of the
@@ -647,8 +670,14 @@ supplementary material.
 % S7 long soak) are hard-coded here; keep in sync with SI.tex figure order.
 % Round-1 review (A12, A20): the +/-1.3 C is the sample standard deviation
 % of the eight per-run soak means; pooled within-run SD, power-command
-% drift (linear fit over the soak: +0.17 %/h for 20 h, -0.08 %/h for 40 h),
+% drift (linear fit over the soak: +0.17 %/h for 20 h, -0.07 %/h for 40 h),
 % and flow range computed from the processed run logs.
+% 40 h soak (PR #21, 2026-12-30): one definition, every reading from the
+% first to the last reading at or above 1310 C (no temperature band),
+% recomputed from the raw IFrun080 log: 1330.67 +/- 8.31 C, n = 14 410,
+% command 1.107 +/- 0.049 mA, drift -0.07 %/h
+% (paper/review-round-1/soak_statistics/). The 20 h soak is unchanged under
+% this definition.
 
 These results establish the stability and repeatability of the
 pyrometer-based control loop. They do not establish the absolute specimen

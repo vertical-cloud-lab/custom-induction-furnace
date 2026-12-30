@@ -175,7 +175,10 @@ at the bottom of the vacuum column, below the chamber.}
 % 20 May 2020); spot sizes from the ISR 6 manual (MB25 table and the
 % Sec. 3.3.3 non-focused formula, D = 12 mm at maximum and 16 mm at minimum
 % focus); focus notes IFrun073 (minimum), IFrun076 (maximum), IFrun081 and
-% IFrun084 (out of focus / defocused). K and t90 are device parameters set
+% IFrun084 (out of focus / defocused); the notes of IFrun079, IFrun080,
+% IFrun082 and IFrun083 do not mention focus (claim limited to IFrun081 and
+% IFrun084, PR #21, 2026-12-30). IFrun084 used the largest crucible, so the
+% 13.7 mm lid comparison was dropped. K and t90 are device parameters set
 % over the RS485 interface (InfraWin or UPP commands); factory K = 1.000,
 % t90 = min.
 \label{sec:s-pyrometry}
@@ -195,13 +198,14 @@ the viewed surface (central estimate 0.33\,m), scaled from the quartz
 tube, the vacuum gauge body, and a KF40 tube; the measurement is in the data
 repository. At that distance the focused spot is 0.9 to 1.2\,mm across. The
 run notes record the focusing distance set to its minimum (210\,mm) in one
-trial run and to its maximum (5000\,mm) in the next, and they describe the
-pyrometer as out of focus in the 20\,h anneals that followed. By the
-manufacturer's formula for non-focused distances, the measured area at the
-target is then about 12\,mm across at maximum focus and 8 to 16\,mm at
-minimum focus, wider than the 3.5\,mm lid bore and close to the 13.7\,mm
-lid diameter, so in those runs the reading averages over the lid top
-around the bore. The emissivity slope $K$ and the response time are stored
+trial run and to its maximum (5000\,mm) in a later one. They describe the
+pyrometer as out of focus in two later 20\,h anneals, at 1325 and
+1300\dC, and they do not record the focus for the other long anneals.
+By the manufacturer's formula for non-focused distances, the measured area
+at the target in those two anneals was about 12\,mm across if the focus
+was at its maximum and 8 to 16\,mm if it was at its minimum. Either way it
+was wider than the 3.5\,mm lid bore, so their readings averaged over the
+top of the crucible around the bore. The emissivity slope $K$ and the response time are stored
 in the pyrometer and changed only through its software interface; the
 values in use during the nickel anneals were not recorded. The factory
 settings are $K = 1$ and the shortest response time. A known $K$ setting
@@ -315,8 +319,7 @@ needed 1.55 to 1.71\,mA to hold 1200\dC{} (eight runs) and 1.0 to
 no flow record. The operator's notes record other changes between the
 campaigns (an open crucible under vacuum for the 1300\dC{} point; later,
 a lidded crucible with a sapphire window, two specimens in most
-repeatability runs, a lower crucible position, and, for the 1300\dC{}
-anneals, the pyrometer focused away from the target), as described in
+repeatability runs, and a lower crucible position), as described in
 Sec.~IV of the main text.}
 \label{fig:s-representative}
 \alttext{Two stacked line plots of a run lasting about thirteen hours. The pyrometer-indicated temperature rises to and holds the 1300 degree Celsius setpoint for twelve hours, while the power command, in milliamperes, stays nearly constant at about 1.6 milliamperes during the soak and drops to zero at the end.}
@@ -342,11 +345,17 @@ a pooled standard deviation of 3.1\dC.}
 \caption{Long-duration thermal stability: Ni200 (commercially pure wrought
 nickel, UNS N02200) anneals at a pyrometer-indicated 1325\dC{} held for
 20\,h
-($1326.5 \pm 1.5$\dC) and 40\,h ($1328.7 \pm 7.1$\dC). Over the soaks,
-the power command averaged $1.054 \pm 0.019$\,mA and $1.104 \pm 0.050$\,mA,
-with linear drifts of $+0.17$ and $-0.08$\,\% per hour, and the logged
-argon flow stayed between 20.00 and 20.10\,SCCM. Chamber pressure was not
-logged.}
+($1326.5 \pm 1.5$\dC) and 40\,h ($1330.7 \pm 8.3$\dC). Over the soaks,
+the power command averaged $1.054 \pm 0.019$\,mA and $1.107 \pm 0.049$\,mA,
+with linear drifts of $+0.17$ and $-0.07$\,\% per hour, and the logged
+argon flow stayed between 20.00 and 20.10\,SCCM. Each soak statistic uses
+every logged reading from the first to the last reading at or above
+1310\dC. Chamber pressure was not logged.}
+% 40 h soak (PR #21, 2026-12-30): one definition (no temperature band),
+% recomputed from the raw IFrun080 log, n = 14 410 readings over 40.0 h; the
+% 20 h values are identical under it (n = 71 886). The submitted 40 h value
+% (1328.7 +/- 7.1 C) kept only readings within +/-15 C of the setpoint.
+% Script and per-run comparison: paper/review-round-1/soak_statistics/.
 \label{fig:s-longsoak}
 \alttext{Line plot of two pyrometer-indicated temperature traces at 1325 degrees Celsius, one held for twenty hours and one for forty hours, both remaining flat for the full soak.}
 \end{figure}
@@ -769,7 +778,7 @@ Ni4N5\_051,052 & Ni (4N5) & \runlog{IFrun041-060/IFrun058_Ni4N5_051,052_1200C_12
 Ni4N5\_053,054 & Ni (4N5) & \runlog{IFrun041-060/IFrun059_Ni4N5_053,054_1200C_12h.xlsx}{IFrun059} & 1200\dC & 1200.3\dC & 12\,h & flow & 4 SEM, 3 opt.\ (Ni4N5\_053) & Repeatability run 7; grooving (main text Fig.~5) \\
 Ni4N5\_056,057 & Ni (4N5) & \runlog{IFrun041-060/IFrun060_Ni4N5_056,057_1200C_12h.xlsx}{IFrun060} & 1200\dC & 1200.9\dC & 12\,h & flow & --- & Repeatability run 8 \\
 Ni200\_015 & Ni200 & \runlog{IFrun081-100/IFrun081_Ni200_015_1325C_20h.xlsx}{IFrun081} & 1325\dC & 1326.5\dC & 20\,h & flow & 3 opt. & Long soak, 20\,h (Fig.~\ref{fig:s-longsoak}) \\
-Ni200\_017 & Ni200 & \runlog{IFrun061-080/IFrun080_Ni200_017_1325C_40h.xlsx}{IFrun080} & 1325\dC & 1326.3\dC & 40\,h & flow & 2 opt. & Long soak, 40\,h (Fig.~\ref{fig:s-longsoak}) \\
+Ni200\_017 & Ni200 & \runlog{IFrun061-080/IFrun080_Ni200_017_1325C_40h.xlsx}{IFrun080} & 1325\dC & 1330.7\dC & 40\,h & flow & 2 opt. & Long soak, 40\,h (Fig.~\ref{fig:s-longsoak}) \\
 Ni4N5\_079,080 & Ni (4N5) & \runlog{IFrun061-080/IFrun072_Ni4N5_079,080_1400C_12h.xlsx}{IFrun072} & 1400\dC & --- & 12\,h & flow & --- & Process-window specimen \\
 Ni4N5\_034 & Ni (4N5) & \runlog{IFrun041-060/IFrun049_Ni4N5_034_1200C_12h.xlsx}{IFrun049} & 1200\dC & 1200.0\dC & 12\,h & no-flow & 4 SEM, EBSD & EBSD IPF map (main text Fig.~4a) \\
 Ni4N5\_069 & Ni (4N5) & --- (log not in parsed set) & --- & --- & --- & --- & 16 SEM, EBSD & EBSD IPF map (main text Fig.~4b; masked specimen) \\
@@ -780,7 +789,7 @@ Ni200\_001 & Ni200 & \runlog{IFrun001-020/Ni200_001_IFrun004.lvm}{IFrun004}/\run
 Ni4N5\_001b & Ni (4N5) & IFrun006 (log not in parsed set) & --- & --- & --- & no-flow & 2 opt. & Characterization only \\
 \bottomrule
 \end{tabular}
-\alttext{Each characterized specimen is matched to its furnace run, and the logged pyrometer-indicated soak temperatures agree with the nominal targets to within a few degrees Celsius across runs from 1200 to 1400 degrees Celsius and soak times from ten minutes to forty hours.}
+\alttext{Each characterized specimen is matched to its furnace run, and the logged pyrometer-indicated soak temperatures agree with the nominal targets to within 6 degrees Celsius across runs from 1200 to 1400 degrees Celsius and soak times from ten minutes to forty hours.}
 \end{table}
 \end{landscape}
 

@@ -151,12 +151,20 @@ Ordered by how much they affect the response.
      `IFrun059`, `IFrun073`, `IFrun084`), and up to about 1e-3 Torr during
      heating (`IFrun073`). The authors need only approve switching the text
      to these logged values;
-   - A6, also: the 20 May 2020 photographs of the nickel setup show the
-     gauge on the cross above the quartz tube, not below the hot zone as
-     the text says (that is the later layout; see
-     [`pyrometer_distance/distance_annotated.png`](pyrometer_distance/distance_annotated.png)).
-     Added to the A6 `\todo`; the authors should confirm where the gauge sat
-     in each campaign;
+   - A6, also: gauge location. **Nickel anneals: done.** S. Baird recalls
+     the gauge above the tube, on a cross and off to the left (PR 21,
+     2026-12-30), as in the 20 May 2020 photographs
+     ([`pyrometer_distance/distance_annotated.png`](pyrometer_distance/distance_annotated.png)).
+     Sec. II now says that in the nickel anneals the gauge sat on the cross
+     above the quartz tube. **Later layout: still a `\todo`** (**C. Nyborg
+     or R. Guymon**). Main-text Fig. 1 and SI Fig. S3(a) show the gauge
+     below the hot zone, on a side arm of the fitting at the base of the
+     vacuum column, with the turbopump on another arm. They don't show it
+     "between the bellows and the turbopump inlet", as an earlier draft of
+     this revision said. Sec. II now keeps only "below the hot zone, on the
+     pump side", and
+     the `\todo` asks where it sits relative to the bellows and the
+     turbopump inlet;
    - A7: **done** from S. Baird's answers (2026-12-29); see the A7 row;
    - A8 and R2.1: **done**. Aiming is through the lens. The working
      distance is estimated from photographs, and K and t90 were not
@@ -475,9 +483,9 @@ item 5).
 | A3 | Quantify preparation-free EBSD | See R1.1. | see R1.1 |
 | A4 | Uncertainty budget and independent calibration | See R1.2. Uncertainty budget added; no independent calibration (furnace disassembled; action item 1). | Done (no independent check) |
 | A5 | Overall assessment (five principal revisions) | Items 1–4 above; item 5 (safety, calibration, gas purity, interlocks) under A6–A10. | — |
-| A6 | Pressure: where measured, gauge type and range, base pressure, pump-down, hot assembly | Sec. II: combined Pirani/inverted-magnetron wide-range gauge, rated 100 to 1e-9 mbar, located between the bellows and the turbopump inlet (pump side, below the hot zone); the 1e-6 to 1e-8 Torr figure is that gauge's reading. Cold vs. hot base pressure and pump-down time are `\todo`; the run notes answer both (action item 7). The 20 May 2020 photographs show the gauge on the cross above the quartz tube in the nickel setup, so the "below the hot zone" location may describe only the later layout (added to the `\todo`). | Partly done (approve logged values; confirm gauge location) |
+| A6 | Pressure: where measured, gauge type and range, base pressure, pump-down, hot assembly | Sec. II: combined Pirani/inverted-magnetron wide-range gauge, rated 100 to 1e-9 mbar. Location: in the nickel anneals, on the cross above the quartz tube (S. Baird, 2026-12-30, and the 20 May 2020 photographs); in the later layout of Fig. 1, below the hot zone, on the pump side; in neither position does it read the gas around the specimen. This revision's earlier "between the bellows and the turbopump inlet" was removed, because Fig. 1 and SI Fig. S3(a) don't show it; the exact later position is a `\todo`. The 1e-6 to 1e-8 Torr figure is that gauge's reading. Cold vs. hot base pressure and pump-down time are `\todo`; the run notes answer both (action item 7). | Partly done (approve logged values; confirm the later-layout gauge position) |
 | A7 | Chamber pressure during flow, gas purity, purifier, MFC accuracy, exhaust, O2/H2O | Sec. II: logged flow stayed within 0.12 SCCM of 20 SCCM over the soaks; MFC range 0–20 SCCM (label photo, `docs/MFC/specs.jpg` on `main`) and rated accuracy 1 % of full scale (Sierra SmartTrak 100L manual). New, from S. Baird (2026-12-29) and the run notes: the flows are as indicated; the label gives an air calibration and the gas selected on the controller was not recorded, so if it was left on air the true argon flow was 1.4 times the indicated value (the manual's argon K-factor 1.398, App. F); argon of high purity (about 99.99 %); during the flow anneals both pumps were off and the argon left through them to the room's exhaust canopy, so the chamber sat near atmospheric pressure (`IFrun073`: "atmospheric pressure runs"; `IFrun060`: exhaust tubing on the roughing pump), which was not logged; O2/H2O not measured. The purifier is left out, as S. Baird asked; the supplier is not given. | Done |
-| A8 | Pyrometer model, bands, spot size, response time, transmission assumptions, alignment, traceability | Sec. II and SI Sec. SII.A: LumaSense IMPAC ISR 6 Advanced, 800–2500 °C, channels 0.9/1.05 µm, distance ratio about 350:1 (spot < 3.5 mm bore below about 1.2 m working distance; 0.9/1.5/2.3 mm at 300/500/800 mm), t90 2 ms–10 s, factory graybody calibration (bought used; not re-verified), windows' transmission ratio quantified. New: aimed through its through-the-lens viewfinder (S. Baird). Lens 0.30–0.39 m above the viewed surface in the nickel anneals (central 0.33 m), from the 20 May 2020 photographs scaled by three parts of known size (S. Baird recalled about 0.4 m, at the top of the range); focused spot 0.9–1.2 mm. The notes record the focus set to minimum (`IFrun073`) and then maximum (`IFrun076`) and "out of focus" afterward (`IFrun081`, `IFrun084`); by the manual's non-focused formula the measured area was then 8–16 mm, close to the 13.7 mm lid top. K and t90 are device parameters set only through the instrument's software interface, and their values were not recorded (factory: K = 1, shortest t90). A known K ≠ 1 could be corrected afterward from the logged temperatures; t90 only smooths the reading. Method: [`pyrometer_distance/`](pyrometer_distance/). | Done |
+| A8 | Pyrometer model, bands, spot size, response time, transmission assumptions, alignment, traceability | Sec. II and SI Sec. SII.A: LumaSense IMPAC ISR 6 Advanced, 800–2500 °C, channels 0.9/1.05 µm, distance ratio about 350:1 (spot < 3.5 mm bore below about 1.2 m working distance; 0.9/1.5/2.3 mm at 300/500/800 mm), t90 2 ms–10 s, factory graybody calibration (bought used; not re-verified), windows' transmission ratio quantified. New: aimed through its through-the-lens viewfinder (S. Baird). Lens 0.30–0.39 m above the viewed surface in the nickel anneals (central 0.33 m), from the 20 May 2020 photographs scaled by three parts of known size (S. Baird recalled about 0.4 m, at the top of the range); focused spot 0.9–1.2 mm. The notes record two focus trials, at minimum (`IFrun073`) and then maximum (`IFrun076`) focus, and describe the pyrometer as out of focus in only two 20 h anneals (`IFrun081`, 1325 °C, "out of focus"; `IFrun084`, 1300 °C, "defocused"). By the manual's non-focused formula, the measured area in those two was 8–16 mm, wider than the 3.5 mm lid bore. The notes of the other long anneals (`IFrun079`, `IFrun080`, `IFrun082`, `IFrun083`) don't mention focus, and the text now says so (corrected 2026-12-30; the earlier draft applied the defocus to all the later 1300 °C anneals). K and t90 are device parameters set only through the instrument's software interface, and their values were not recorded (factory: K = 1, shortest t90). A known K ≠ 1 could be corrected afterward from the logged temperatures; t90 only smooths the reading. Method: [`pyrometer_distance/`](pyrometer_distance/). | Done |
 | A9 | Open/closed-loop handover, valid-signal criteria, overshoot, interlocks, failure response | Sec. II: overshoot 7–27 °C in the later logged anneals; interlocks end a run on a too-fast temperature rise/drop (also catching a lost pyrometer signal) and on chamber over-pressure (e.g., quartz breach), as documented in the lab's YSZ run summaries and SI Fig. S9; the text now says these come from the later ceramic work. New: in every logged nickel anneal (30 runs, `IFrun032`–`IFrun084`), the handover came at the first reading of 850 °C or above (850.0–857.1 °C, 50 °C above the pyrometer floor). In the nickel anneals, the run notes record automatic shut-offs by the earlier generator's own protection, one traced to its cooling-water flow (`IFrun082`; also `IFrun057`, `IFrun084`, causes not recorded). The VI has a PID output limit, which caps the command but does not end a run: 0.1–2.5 mA on the only saved front panel (18 Feb 2020), not logged per run (`IFrun080` exceeded it). This matches S. Baird's recollection of a maximum-current setting, but it is not a shut-off. Still a `\todo`: the 6 kW-era interlock locations, thresholds, and coolant-fault path. | Partly done (6 kW interlocks) |
 | A10 | 3D-printed housing: material, rating, distance, outgassing, not part of seal | Sec. III: the housing is outside the vacuum envelope (the quartz disc and O-ring form the seal), carries no vacuum load, cannot outgas into the chamber, and sits at the top end of the tube. Material, rating, distance are `\todo`. | Partly done |
 | A11 | Four calibration points and R² are insufficient | Renamed "operating curve" (it is not a temperature calibration). Sec. IV and SI Fig. S4 now give coefficient standard errors (931 ± 24 °C, 632 ± 42 °C/mA), residuals (−9.2, +9.5, +2.2, −2.6 °C), residual SD 9.7 °C, 95 % prediction interval ±46–57 °C, the valid domain (0.44–0.74 mA, that configuration), and note that two points are short soaks. The closed loop does not depend on it. | Done |
@@ -489,7 +497,7 @@ item 5).
 | A17 | Box vs. induction furnace is not a controlled comparison | Reframed as a demonstration (Sec. V A, Conclusions); removed from the abstract. The box-furnace sizes are now identified as laboratory estimates that were not remeasured. | Done |
 | A18 | Cost claim needs numbers | The BOM total and the retrofit-only total are in SI Table S5. The commercial comparison and its basis are in SI Table S6, with a list of sources. The "small fraction of turn-key cost" claim stays removed, because the least expensive commercial systems cost less than the build. See R1.4. | Done (pending editor, item 5) |
 | A19 | "Every failure mode was a contact reaction" is too absolute | Now "The failures observed in the tested configurations were associated with contact reactions …, as summarized in the supplementary material", with the run record as SI Table S3. | Done (pending decision 6) |
-| A20 | Show power drift and pressure/gas stability over long soaks | Sec. IV and SI Fig. S7: command 1.054 ± 0.019 mA (20 h) and 1.104 ± 0.050 mA (40 h; unit corrected from V), drift +0.17 and −0.08 % per hour; flow 20.00–20.10 SCCM; chamber pressure was not logged (stated). Conclusions mention the < 0.2 %/h drift. | Done |
+| A20 | Show power drift and pressure/gas stability over long soaks | Sec. IV and SI Fig. S7: command 1.054 ± 0.019 mA (20 h) and 1.107 ± 0.049 mA (40 h; unit corrected from V), drift +0.17 and −0.07 % per hour, over every reading of each soak (one definition since 2026-12-30; see the end of this file, item 6); flow 20.00–20.10 SCCM; chamber pressure was not logged (stated). Conclusions mention the < 0.2 %/h drift. | Done |
 | A21 | Archive contents (tagged software, wiring, interlocks, calibration data, raw EBSD, licenses, build guide) | See action item 8. | Needs author action |
 
 ---
@@ -515,11 +523,12 @@ is aimed through its through-the-lens viewfinder and sights down the
 chamber axis through the quartz disc that seals the chamber. For the
 nickel anneals, photographs of the setup put the lens 0.30–0.39 m above
 the viewed surface, where the focused spot is 0.9–1.2 mm across. The run
-notes also record that the focus was set away from the target before the
-later anneals. The manufacturer's formula for non-focused distances then
-gives a measured area of about 12 mm, wider than the lid bore, so in those
-runs the reading averages over the lid top around the bore; we state this
-in SI Sec. SII.A. The emissivity slope and response time are stored in the
+notes describe the pyrometer as out of focus in two of the 20 h anneals,
+at 1325 and 1300 °C. For those two, the manufacturer's formula for
+non-focused distances gives a measured area of 8 to 16 mm, wider than the
+lid bore, so their readings averaged over the top of the crucible around
+the bore. The notes do not record the focus for the other long anneals. We
+state this in Sec. II and SI Sec. SII.A. The emissivity slope and response time are stored in the
 instrument, and their values during the nickel anneals were not recorded;
 we say so. In the Ni/graphite
 configuration it looks through the 0.5 mm sapphire lid window and down the
@@ -626,13 +635,15 @@ later anneals used the lidded crucible with its sapphire window, and seven
 of the eight 1200 °C repeatability runs held two specimens. During the
 second of those runs (`IFrun054`), the crucible was lowered relative to the
 coil, which alone raised the command needed to hold temperature by about a
-third. Before the later 1300 °C anneals, the pyrometer's focus was also set
-away from the target, so those runs read a wider area of the lid. The
+third. The notes describe the pyrometer as out of focus in two later 20 h
+anneals, but they do not record its focus in the other later anneals,
+including those that set the 1200 and 1300 °C commands, so defocus is not a
+known cause of the larger commands. The
 generator's own settings were not changed between the campaigns. The flow
 itself carries away little heat at 20 SCCM, so the shift most likely
 reflects the change from an evacuated to an argon-filled chamber, which
 adds gas conduction and convection to the quartz wall, together with these
-loading, position, and optical changes. The PID gains were changed during
+crucible, loading, and position changes. The PID gains were changed during
 `IFrun054`, but they do not set the steady-state command. We now describe
 Fig. S4 as an operating curve valid only for that configuration, explain
 the difference in Sec. IV and in the Fig. S5 caption, and state that the
@@ -641,7 +652,7 @@ does not depend on it.
 
 **Change.** Sec. IV (unit corrected to mA; the paragraph cites the run
 notes and now covers the early runs without notes, the unchanged generator
-settings, and the focus change); SI Figs. S4, S5, and S7 (regenerated in mA
+settings, and the two anneals recorded as out of focus); SI Figs. S4, S5, and S7 (regenerated in mA
 by `paper/build_power_figures.py`; captions and alt text).
 
 **Status.** Done. S. Baird (2026-12-29): the atmosphere and lid of
@@ -650,7 +661,12 @@ not record them, so the text says only what `IFrun038`'s notes show. He
 recalls no change of generator settings, and no note records one. The
 focus history is from the notes (`IFrun073` minimum, `IFrun076` maximum,
 `IFrun081` "out of focus", `IFrun084` "defocused"); no note mentions focus
-for `IFrun079` or `IFrun080`, and none records refocusing.
+for `IFrun079`, `IFrun080`, `IFrun082`, or `IFrun083`, and none records
+refocusing. The earlier draft listed defocus among the changes for all the
+later 1300 °C anneals. On S. Baird's correction (2026-12-30) it is limited
+to `IFrun081` and `IFrun084`, and it is no longer offered as a cause of the
+1300 °C commands, which come from `IFrun079`, `IFrun082`, and `IFrun083`
+(Sec. II, Sec. IV, SI Sec. SII.A, and the Fig. S5 caption).
 
 ---
 
@@ -661,7 +677,7 @@ for `IFrun079` or `IFrun080`, and none records refocusing.
 | Operating-curve fit | T = (931 ± 24) + (632 ± 42) I_P, I_P in mA (SE), R² = 0.991, residual SD 9.7 °C, residuals −9.2/+9.5/+2.2/−2.6 °C, 95 % PI ±46–57 °C | Soak means of `IFrun039`, `IFrun040`, `IFrun038`, `IFrun032` (processed CSVs on `main`, soak window ±15 °C after first reach, as in `paper/build_validation_figures.py` on `main`) |
 | Repeatability | 1201.2 ± 1.3 °C (sample SD of 8 soak means), range 1199.8–1204.2 °C, SE 0.5 °C, pooled within-run SD 3.1 °C | `IFrun052`, `IFrun054`–`IFrun060` |
 | Commands under flow | 1.55–1.71 mA at 1200 °C; 1.01 (`IFrun082`), 1.13 (`IFrun083`), 1.61 (`IFrun079`) mA at 1300 °C; 2.04 mA at 1400 °C (`IFrun072`) | same |
-| Long soaks | 20 h: 1326.5 ± 1.5 °C, 1.054 ± 0.019 mA, +0.17 %/h; 40 h: 1328.7 ± 7.1 °C, 1.104 ± 0.050 mA, −0.08 %/h; flow 20.00–20.10 SCCM | `IFrun081`, `IFrun080` |
+| Long soaks | every reading from the first to the last at or above 1310 °C (no band). 20 h: 1326.5 ± 1.5 °C (n = 71 886), 1.054 ± 0.019 mA, +0.17 %/h; 40 h: 1330.7 ± 8.3 °C (n = 14 410), 1.107 ± 0.049 mA, −0.07 %/h; flow 20.00–20.10 SCCM | raw logs `IFrun081`, `IFrun080`; [`soak_statistics/`](soak_statistics/) |
 | Command unit (nickel anneals) | mA, 0–5 mA full scale | raw-log column "Power Control (mA)" (`docs/data_log/` on `main`); SOP of 1 Sep 2020; `frontPanel_200219.PNG`; notes of `IFrun073`, `IFrun074`, `IFrun076` |
 | Generator (nickel anneals) | earlier 10 kW vacuum-tube RF generator, nameplate T-10-3-KC-F1, 25.4 kVA, 460 V, 3-phase; logs Nov 2019 to May 2020; 6 kW package quoted 3 Feb 2021 | nameplate photograph of 20 May 2020 (`docs/lepel furnace pictures/` on `main`); quote 210203AP; S. Baird (PR 21, 2026-12-29) |
 | Open- to closed-loop handover | first reading ≥ 850 °C in all 30 logged runs whose reading left the 800 °C floor (850.0–857.1 °C; 7–139 s after the reading first left the floor) | processed logs `IFrun032`–`IFrun084` on `main` |
@@ -720,29 +736,40 @@ listed so the authors can decide.
    electron microscope" (the reviewed PDF says "SEM"). The tracked-changes
    PDF uses `a0ac9ef` as its base. If the exact submitted source exists, the
    diff should be rebuilt against it.
-6. **40 h soak temperature.** SI Table S4 gives 1326.3 °C for `IFrun080`,
-   while Sec. IV, the SI text, and the Fig. S7 legend give 1328.7 ± 7.1 °C.
-   Unchanged. The values come from three definitions of the soak:
-   - 1326.3 °C (Table S4) is the mean of readings within ±10 °C of the
-     setpoint (n = 9439, SD 5.5 °C), from the June 2026 analysis notebook
-     committed in `4a3e254`;
-   - 1328.7 ± 7.1 °C (Sec. IV, Fig. S7) uses a ±15 °C band (n = 12 437),
-     as in `paper/build_validation_figures.py` on `main`;
-   - 1330.7 °C (`run_summary.csv`) is the median of readings at or above
-     0.9 times the peak, from `build_run_traces.py`.
-
-   With no band (or any band of ±25 °C or wider) the mean is
-   1330.66 ± 8.32 °C (n = 14 412). In this run the reading dithered between
-   about 1302 and 1350 °C (the run notes say about 1310 to 1340 °C), and the
-   ±15 °C band drops about 14 % of the readings, most of them above
-   1340 °C. Logging also changed to 100 s
-   intervals at about 27.8 h. The authors should pick one definition and
-   apply it to both places.
+6. **40 h soak temperature. Resolved 2026-12-30** (S. Baird, PR 21). One
+   definition, every soak reading with no temperature band, now gives
+   1330.7 ± 8.3 °C in Sec. IV, the Fig. S7 caption and legend, and Table S4.
+   [`soak_statistics/`](soak_statistics/README.md) recomputes it from the
+   raw `IFrun080` log: every reading from the first to the last reading at
+   or above 1310 °C, n = 14 410 over 40.0 h. The 14 412 quoted earlier came
+   from a ±30 °C band, which also kept the first two cool-down readings
+   (1307 and 1297 °C); the mean and SD are the same to the quoted precision.
+   - Same readings: command 1.107 ± 0.049 mA and drift −0.07 % per hour
+     (were 1.104 ± 0.050 mA and −0.08 % per hour), in the Fig. S7 caption.
+     The "less than 0.2 % per hour" in Sec. IV and the Conclusions still
+     holds. The Table S4 alt text now says "within 6 degrees Celsius".
+   - The superseded values came from bands: 1326.3 °C (Table S4, ±10 °C)
+     and 1328.7 ± 7.1 °C (±15 °C). The reading dithered between 1302 and
+     1350 °C, and the bands dropped 37 % and 15 % of the soak's readings,
+     almost all on the hot side.
+   - Correction: the remark that logging changed to 100 s intervals at
+     about 27.8 h was wrong. The raw log has 10 s intervals throughout the
+     soak. The processed CSV stores values to four significant figures, so
+     its elapsed time steps in 100 s above 100 000 s.
+   - Under the same definition, the 20 h soak and the representative run
+     are unchanged. Other values would change (not changed in the text):
+     the repeatability cohort's pooled within-run SD rises from 3.1 to
+     4.3 °C (mean 1201.2 → 1201.1 °C; run-to-run SD and range unchanged);
+     the operating curve becomes T = 927 + 640 I (R² = 0.992); and Table S4
+     entries move by −1.7 to +3.8 °C (`IFrun038` −1.7, `IFrun032` +3.8,
+     `IFrun054` −1.0, `IFrun016` +0.5, `IFrun039` −0.4, others ±0.2 or
+     less). The per-run table is in the README.
 7. **SI title.** The SI title says "vacuum-integrated"; the manuscript
    title says "vacuum and gas integrated". Unchanged.
-8. **Gauge location.** See A6: the nickel-era photographs show the
-   wide-range gauge above the quartz tube, while Sec. II places it below the
-   hot zone. Only the draft `\todo` was changed.
+8. **Gauge location. Resolved for the nickel anneals 2026-12-30** (see
+   A6). Sec. II now says the gauge sat on the cross above the quartz tube in
+   the nickel anneals. For the later layout it keeps only "below the hot
+   zone, on the pump side"; the exact position is a `\todo`.
 9. **Cool-down atmosphere.** Sec. III says "Afterwards the sample cools
    under vacuum", but in the nickel anneals under flow, both pumps were off
    (A7), and the logs show the 20 SCCM argon flow continuing after the power

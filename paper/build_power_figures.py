@@ -17,9 +17,18 @@ corrected this (PR #21, 2026-12-29): the nickel command was mA.
 
 Reads the per-run CSV traces in ``docs/data_log/processed/csv/``
 (produced by ``build_run_traces.py`` on the data-import branch) and
-rewrites ``paper/figures/fig_calibration.png`` (SI Fig. S4) and
-``paper/figures/fig_representative.png`` (SI Fig. S5). Soak-window
-logic and cohort are identical to ``build_validation_figures.py``.
+rewrites ``paper/figures/fig_calibration.png`` (SI Fig. S4),
+``paper/figures/fig_representative.png`` (SI Fig. S5), and
+``paper/figures/fig_longsoak.png`` (SI Fig. S7). For S4 and S5, the
+soak-window logic and cohort are identical to ``build_validation_figures.py``.
+
+S7 (PR #21, 2026-12-30): the long-soak legends use one definition, every
+reading from the first to the last reading at or above setpoint - 15 C,
+with no temperature band inside the soak (S. Baird). The 20 h soak gives the
+same values under either definition; the 40 h soak changes from
+1328.7 +/- 7.1 C (readings within +/-15 C) to 1330.7 +/- 8.3 C.
+``paper/review-round-1/soak_statistics/`` recomputes every soak from the raw
+logs. The two long-soak CSVs are copied unchanged from ``main``.
 
 Usage::
 
@@ -47,6 +56,10 @@ CALIBRATION = [
     "IFrun032_Ni4N5_022_1400C_10min",
 ]
 REPRESENTATIVE = "IFrun079_Ni4N5_084_1300C_12h"
+LONG_SOAK = [
+    "IFrun081_Ni200_015_1325C_20h",
+    "IFrun080_Ni200_017_1325C_40h",
+]
 BAND = 15.0  # +/- deg C deadband used to define the soak window
 FULL_SCALE_MA = 5.0  # vacuum-tube generator command full scale (mA)
 
@@ -76,6 +89,15 @@ def soak_indices(temp, setpoint):
     if reached is None:
         return []
     return [i for i in range(reached, len(temp)) if abs(temp[i] - setpoint) <= BAND]
+
+
+def soak_indices_all(temp, setpoint):
+    """Every reading from the first to the last reading at or above
+    setpoint - BAND; readings inside the soak are not filtered by a band."""
+    above = [i for i, v in enumerate(temp) if v >= setpoint - BAND]
+    if not above:
+        return []
+    return list(range(above[0], above[-1] + 1))
 
 
 def mean(xs):
@@ -175,6 +197,32 @@ def fig_representative():
           f"({mean(sp_soak) / FULL_SCALE_MA * 100:.0f}% of full scale)")
 
 
+def fig_longsoak():
+    colors = {"IFrun081_Ni200_015_1325C_20h": "#9467bd",
+              "IFrun080_Ni200_017_1325C_40h": "#8c564b"}
+    fig, ax = plt.subplots(figsize=(5.6, 3.4))
+    for stem in LONG_SOAK:
+        t, p, temp = load_trace(stem)
+        idx = soak_indices_all(temp, setpoint_from_stem(stem))
+        st = [temp[i] for i in idx]
+        sp_soak = [p[i] for i in idx]
+        ax.plot([x / 3600.0 for x in t], temp, lw=0.7, color=colors[stem],
+                label=f"{stem.split('_')[-1]} run: "
+                      f"{mean(st):.1f}±{std(st):.1f} °C")
+        print(f"{stem}: soak {mean(st):.2f} +/- {std(st):.2f} C (n = {len(st)}), "
+              f"power {mean(sp_soak):.3f} +/- {std(sp_soak):.3f} mA")
+    ax.axhline(1325, ls="--", color="#555", lw=0.7)
+    ax.set_xlabel("Elapsed time (h)")
+    ax.set_ylabel("Temperature (°C)")
+    ax.set_title("Long-duration stability (Ni200, 1325 °C)")
+    ax.legend(fontsize=8, loc="lower center")
+    ax.grid(alpha=0.3)
+    fig.tight_layout()
+    fig.savefig(FIG_DIR / "fig_longsoak.png", dpi=200)
+    plt.close(fig)
+
+
 if __name__ == "__main__":
     fig_calibration()
     fig_representative()
+    fig_longsoak()
