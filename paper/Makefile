@@ -32,7 +32,7 @@ all: real si
 # branch) and the two schematic scripts make_ysz_stack_schematic.py /
 # add_chamber_stand_schematic.py (need LibreOffice; run them directly).
 figures:
-	python3 build_power_figures_volts.py
+	python3 build_power_figures.py
 	python3 build_crucible_combined_figure.py
 	python3 build_crucible_dimensions_figure.py
 	python3 build_ebsd_figure.py

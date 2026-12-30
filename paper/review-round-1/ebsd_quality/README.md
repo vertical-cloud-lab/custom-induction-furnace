@@ -19,7 +19,11 @@ them.
   [`scripts/make_summary_tables.py`](scripts/make_summary_tables.py) builds
   the summary tables.
 - [`data/fetch_manifest.json`](data/fetch_manifest.json): what was fetched.
+- [`fig4b_source/`](fig4b_source/): which scan is main-text Fig. 4(b)
+  (`200423_Ni4N5_069/Scan3`, side 1, not `069_s2/Scan1`), and the
+  outline-based specimen region now used for both sides of Ni4N5_069.
 
 The raw `.ang` files themselves (about 89 MB in total) are not committed. The
 rounded values used in the manuscript and in SI Table S2 come from
-`ebsd_metrics.json`.
+`ebsd_metrics.json`, except the three Ni4N5_069 rows for Fig. 4(b) and
+side 2, which come from `fig4b_source/fig4b_source.json`.

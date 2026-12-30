@@ -1,0 +1,131 @@
+{
+ "figure_file": "docs/SEM/200423_Ni4N5_069/IPF.png",
+ "figure_sha256": "939db9064d00a5bf85ee2ee2576f8797f0e571a4ccb1cb786bdce0fb97517100",
+ "box_200423_Ni4N5_069_IPF_png_sha256": "939db9064d00a5bf85ee2ee2576f8797f0e571a4ccb1cb786bdce0fb97517100",
+ "figure_px": [
+  598,
+  720
+ ],
+ "scans": {
+  "200423_Ni4N5_069/Scan3.ang": {
+   "sha256": "f67a0d595343342369e69d6d39188cad6e808fd18bdcfaf806e3346711371530",
+   "grid_points": [
+    437,
+    525
+   ],
+   "step_um": 5.0,
+   "extent_mm": [
+    2.185,
+    2.625
+   ],
+   "aspect_w_over_h": 0.8323809523809523,
+   "figure_aspect_w_over_h": 0.8305555555555556,
+   "specimen_mask_iou_with_figure": 0.9647645999822921,
+   "best_shift_px": [
+    0,
+    0
+   ],
+   "all_points": {
+    "n_points": 229425,
+    "frac_ci_ge_0.1": 0.5547956848643347,
+    "frac_ci_ge_0.2": 0.5144774980930588,
+    "ci_mean": 0.33786932984635504,
+    "frac_no_solution": 0.006607823907595074,
+    "fit_mean_deg_excl_no_solution": 1.490780443071577,
+    "area_mm2": 5.735625
+   },
+   "outline_region": {
+    "5x5": {
+     "n_points": 158211,
+     "frac_ci_ge_0.1": 0.7963921598371795,
+     "frac_ci_ge_0.2": 0.7406375030813281,
+     "ci_mean": 0.48170543767500357,
+     "frac_no_solution": 0.001567526910265405,
+     "fit_mean_deg_excl_no_solution": 1.2192947525686395,
+     "area_mm2": 3.955275,
+     "equivalent_circle_diameter_mm": 2.244106178482286
+    },
+    "7x7": {
+     "n_points": 159676,
+     "frac_ci_ge_0.1": 0.7895550990756282,
+     "frac_ci_ge_0.2": 0.7341366266690047,
+     "ci_mean": 0.4776569490718705,
+     "frac_no_solution": 0.0016596107116911747,
+     "fit_mean_deg_excl_no_solution": 1.226967793941447,
+     "area_mm2": 3.9919,
+     "equivalent_circle_diameter_mm": 2.254472208439992
+    },
+    "11x11": {
+     "n_points": 164127,
+     "frac_ci_ge_0.1": 0.769580873348078,
+     "frac_ci_ge_0.2": 0.7152205304428887,
+     "ci_mean": 0.4654927403778781,
+     "frac_no_solution": 0.0019923595752070044,
+     "fit_mean_deg_excl_no_solution": 1.2496667094017095,
+     "area_mm2": 4.103175,
+     "equivalent_circle_diameter_mm": 2.2856781639086248
+    }
+   }
+  },
+  "200423_Ni4N5_069_s2/Scan1.ang": {
+   "sha256": "f6e12d4c42e87198623404ce791095e7d70c782f0ef2086ba2311460c1d5a663",
+   "grid_points": [
+    575,
+    539
+   ],
+   "step_um": 5.0,
+   "extent_mm": [
+    2.875,
+    2.695
+   ],
+   "aspect_w_over_h": 1.0667903525046383,
+   "figure_aspect_w_over_h": 0.8305555555555556,
+   "specimen_mask_iou_with_figure": 0.7015014159039787,
+   "best_shift_px": [
+    0,
+    12
+   ],
+   "all_points": {
+    "n_points": 309925,
+    "frac_ci_ge_0.1": 0.5966604823747681,
+    "frac_ci_ge_0.2": 0.5115398886827458,
+    "ci_mean": 0.26195343389529724,
+    "frac_no_solution": 0.006236992820843753,
+    "fit_mean_deg_excl_no_solution": 1.6017794618042027,
+    "area_mm2": 7.748125
+   },
+   "outline_region": {
+    "5x5": {
+     "n_points": 223785,
+     "frac_ci_ge_0.1": 0.8211006099604531,
+     "frac_ci_ge_0.2": 0.7052349353173806,
+     "ci_mean": 0.3567981991643765,
+     "frac_no_solution": 0.0006434747637241102,
+     "fit_mean_deg_excl_no_solution": 1.416992966405981,
+     "area_mm2": 5.594625,
+     "equivalent_circle_diameter_mm": 2.6689506904332196
+    },
+    "7x7": {
+     "n_points": 224537,
+     "frac_ci_ge_0.1": 0.8179765472951006,
+     "frac_ci_ge_0.2": 0.7025434560896422,
+     "ci_mean": 0.3555296632626249,
+     "frac_no_solution": 0.0007125774371261751,
+     "fit_mean_deg_excl_no_solution": 1.4194013379267927,
+     "area_mm2": 5.613425,
+     "equivalent_circle_diameter_mm": 2.673431258028712
+    },
+    "11x11": {
+     "n_points": 227369,
+     "frac_ci_ge_0.1": 0.8080257203048788,
+     "frac_ci_ge_0.2": 0.6940787882253078,
+     "ci_mean": 0.35138343397736715,
+     "frac_no_solution": 0.0009587938549230545,
+     "fit_mean_deg_excl_no_solution": 1.4273894017635846,
+     "area_mm2": 5.684225,
+     "equivalent_circle_diameter_mm": 2.69023791720588
+    }
+   }
+  }
+ }
+}

@@ -170,6 +170,14 @@ at the bottom of the vacuum column, below the chamber.}
 % reach); see paper/review-round-1/response_to_reviewers.md.
 
 \subsection{Temperature measurement and its uncertainty}
+% Round-1 review (A8): aiming method from S. Baird (PR #21, 2026-12-29);
+% distance from paper/review-round-1/pyrometer_distance/ (photos of
+% 20 May 2020); spot sizes from the ISR 6 manual (MB25 table and the
+% Sec. 3.3.3 non-focused formula, D = 12 mm at maximum and 16 mm at minimum
+% focus); focus notes IFrun073 (minimum), IFrun076 (maximum), IFrun081 and
+% IFrun084 (out of focus / defocused). K and t90 are device parameters set
+% over the RS485 interface (InfraWin or UPP commands); factory K = 1.000,
+% t90 = min.
 \label{sec:s-pyrometry}
 
 The pyrometer is a LumaSense IMPAC ISR\,6 Advanced with the 800 to
@@ -178,9 +186,28 @@ channels at 0.9 and 1.05\um. Its optics focus from 210 to 5000\,mm with a
 distance ratio of about 350:1, so the measuring spot is 0.9\,mm across at a
 300\,mm working distance, 1.5\,mm at 500\,mm, and 2.3\,mm at 800\,mm. Its
 response time is adjustable from below 2\,ms to 10\,s. The instrument was
-purchased used and runs on its factory graybody calibration, which assumes
-an emissivity slope $K = \varepsilon_1/\varepsilon_2 = 1$ between the two
-channels.
+purchased used. Its factory graybody calibration assumes an emissivity
+slope $K = \varepsilon_1/\varepsilon_2 = 1$ between the two channels.
+
+The pyrometer is aimed through its through-the-lens viewfinder. For the
+nickel anneals, photographs of the setup put the lens 0.30 to 0.39\,m above
+the viewed surface (central estimate 0.33\,m), scaled from the quartz
+tube, the vacuum gauge body, and a KF40 tube; the measurement is in the data
+repository. At that distance the focused spot is 0.9 to 1.2\,mm across. The
+run notes record the focusing distance set to its minimum (210\,mm) in one
+trial run and to its maximum (5000\,mm) in the next, and they describe the
+pyrometer as out of focus in the 20\,h anneals that followed. By the
+manufacturer's formula for non-focused distances, the measured area at the
+target is then about 12\,mm across at maximum focus and 8 to 16\,mm at
+minimum focus, wider than the 3.5\,mm lid bore and close to the 13.7\,mm
+lid diameter, so in those runs the reading averages over the lid top
+around the bore. The emissivity slope $K$ and the response time are stored
+in the pyrometer and changed only through its software interface; the
+values in use during the nickel anneals were not recorded. The factory
+settings are $K = 1$ and the shortest response time. A known $K$ setting
+other than 1 would shift each reading by an amount that can be corrected
+afterward from the logged temperature, and the response time only smooths
+the reading, so it does not change soak means.
 
 The optical path depends on the sample assembly. In the graphite-crucible
 configuration, the pyrometer sights down the chamber axis through the
@@ -253,20 +280,21 @@ Viewed surface vs.\ specimen temperature difference & \multicolumn{3}{c}{not mea
 \includegraphics[width=0.6\linewidth]{fig_calibration.png}
 \caption{Power-command\,$\rightarrow$\,temperature operating curve for one
 fixed Ni (4N5, i.e., 99.995\,\% purity) configuration, from four early
-anneals that carry no gas-flow record. The command is expressed in volts
-on the DAQ's 0--5\,V analog-output scale (top axis: the equivalent percent
-of full scale). Points are pyrometer-indicated soak-mean values;
+anneals that carry no gas-flow record, run on the earlier 10\,kW
+vacuum-tube generator. The command is a current on that generator's 0 to
+5\,mA command scale (top axis: the equivalent percent of full scale).
+Points are pyrometer-indicated soak-mean values;
 horizontal bars are the
 in-soak standard deviation of the command. The dashed line is the linear
-fit $T = (931 \pm 24) + (632 \pm 42)\,V_{\mathrm{P}}$ (standard errors;
+fit $T = (931 \pm 24) + (632 \pm 42)\,I_{\mathrm{P}}$, with $I_{\mathrm{P}}$ in mA (standard errors;
 $R^2 = 0.991$, $n = 4$). The residuals are $-9.2$, $+9.5$, $+2.2$, and
 $-2.6$\dC{} at 1200, 1250, 1300, and 1400\dC, the residual standard
 deviation is 9.7\dC, and the 95\,\% prediction interval is $\pm 46$ to
 $\pm 57$\dC{} across the fitted range. The 1300 and 1400\dC{} points come
-from 1\,h and 10\,min soaks. The fit is valid only for 0.44 to 0.74\,V in
+from 1\,h and 10\,min soaks. The fit is valid only for 0.44 to 0.74\,mA in
 this configuration.}
 \label{fig:s-calibration}
-\alttext{Scatter plot of pyrometer-indicated soak-mean temperature against power command, with four points between 1200 and 1400 degrees Celsius lying close to a dashed straight fit line, showing an approximately linear power-temperature relation.}
+\alttext{Scatter plot of pyrometer-indicated soak-mean temperature against power command in milliamperes, with four points between 1200 and 1400 degrees Celsius at commands of 0.44 to 0.74 milliamperes lying close to a dashed straight fit line, showing an approximately linear power-temperature relation.}
 \end{figure}
 
 
@@ -275,20 +303,23 @@ this configuration.}
 \includegraphics[width=0.6\linewidth]{fig_representative.png}
 \caption{Representative closed-loop anneal (Ni (4N5), nominal
 1300\dC{} / 12\,h, under the logged 20\,SCCM argon flow): pyrometer
-temperature with setpoint overlay (top) and power command in volts on the
-DAQ's 0--5\,V scale (bottom; the soak-mean command of $1.61 \pm 0.05$\,V
-corresponds to approximately 32\,\% of full scale). Soak mean
+temperature with setpoint overlay (top) and power command on the earlier
+10\,kW vacuum-tube generator's 0 to 5\,mA command scale (bottom; the
+soak-mean command of $1.61 \pm 0.05$\,mA corresponds to approximately
+32\,\% of full scale). Soak mean
 $1302.1 \pm 3.0$\dC, drift $-0.02$\dC/h. The command is nearly three times
-the 0.58\,V that the operating curve of Fig.~\ref{fig:s-calibration}
+the 0.58\,mA that the operating curve of Fig.~\ref{fig:s-calibration}
 gives for 1300\dC{} because this anneal belongs to the later campaign, which ran under the logged argon flow and
-needed 1.55 to 1.71\,V to hold 1200\dC{} (eight runs) and 1.0 to
-1.6\,V at 1300\dC. The early runs of Fig.~\ref{fig:s-calibration} carry
+needed 1.55 to 1.71\,mA to hold 1200\dC{} (eight runs) and 1.0 to
+1.6\,mA at 1300\dC. The early runs of Fig.~\ref{fig:s-calibration} carry
 no flow record. The operator's notes record other changes between the
 campaigns (an open crucible under vacuum for the 1300\dC{} point; later,
 a lidded crucible with a sapphire window, two specimens in most
-repeatability runs, and a lower crucible position), as described in Sec.~IV of the main text.}
+repeatability runs, a lower crucible position, and, for the 1300\dC{}
+anneals, the pyrometer focused away from the target), as described in
+Sec.~IV of the main text.}
 \label{fig:s-representative}
-\alttext{Two stacked line plots of a run lasting about thirteen hours. The pyrometer-indicated temperature rises to and holds the 1300 degree Celsius setpoint for twelve hours, while the power command stays nearly constant during the soak and drops to zero at the end.}
+\alttext{Two stacked line plots of a run lasting about thirteen hours. The pyrometer-indicated temperature rises to and holds the 1300 degree Celsius setpoint for twelve hours, while the power command, in milliamperes, stays nearly constant at about 1.6 milliamperes during the soak and drops to zero at the end.}
 \end{figure}
 
 \begin{figure}[htbp]
@@ -312,7 +343,7 @@ a pooled standard deviation of 3.1\dC.}
 nickel, UNS N02200) anneals at a pyrometer-indicated 1325\dC{} held for
 20\,h
 ($1326.5 \pm 1.5$\dC) and 40\,h ($1328.7 \pm 7.1$\dC). Over the soaks,
-the power command averaged $1.054 \pm 0.019$\,V and $1.104 \pm 0.050$\,V,
+the power command averaged $1.054 \pm 0.019$\,mA and $1.104 \pm 0.050$\,mA,
 with linear drifts of $+0.17$ and $-0.08$\,\% per hour, and the logged
 argon flow stayed between 20.00 and 20.10\,SCCM. Chamber pressure was not
 logged.}
@@ -361,13 +392,19 @@ averaged over points that returned a solution. Image-quality values depend
 on detector settings that the files do not record, so they are not
 compared between sessions.
 
-The specimen of main-text Fig.~4(b) was masked, so its map includes
+The specimen of main-text Fig.~4(b) was masked, so its maps include
 background around the circular specimen. We defined the specimen region as
-the points whose image quality, averaged over a 35 by 35\um{} window,
-exceeds an automatic (Otsu) threshold. Averaging keeps the low-quality
-points on grain boundaries inside the region. The region covers 5.3\,mm$^2$,
-equivalent to a disc 2.6\,mm across. Its indexed fraction varies between
-82.7 and 85.7\,\% for averaging windows from 15 to 85\um{} wide.
+the filled outline of the indexed points: the points with CI $\geq 0.1$
+were smoothed by a morphological closing and opening over a 35 by 35\um{}
+window, and the largest connected region was filled. Unindexed points
+inside the specimen, such as those on grain boundaries, therefore stay in
+the region. The map shown in Fig.~4(b) (side~1 of the specimen) has a
+region of 4.0\,mm$^2$, equivalent to a disc 2.3\,mm across, and an indexed
+fraction of 77.0 to 79.6\,\% for windows from 25 to 55\um{} wide. A map
+of the specimen's other side (side~2) gives 81.8\,\% over 5.6\,mm$^2$
+(80.8 to 82.1\,\%). Thresholding the locally averaged image quality
+instead also drops low-quality points inside the specimen and gives higher
+fractions (85.6\,\% for side~1 and 84.0\,\% for side~2).
 
 Not every scan indexed well. Lower values came from a region the operator
 selected for its rough surface (52\,\%), from a specimen used in a separate
@@ -404,8 +441,9 @@ points.}
 Specimen & Scan & Grid, step (\textmu m) & Area (mm$^2$) & Points & CI $\geq 0.1$ (\%) & CI $\geq 0.2$ (\%) & Mean CI & No solution (\%) & Band fit (\textdegree) \\
 \midrule
 Ni4N5\_034 & Main-text Fig.~4(a) & hex, 3 & 0.25 & 32\,135 & 89.0 & 82.8 & 0.47 & 0.02 & 1.16 \\
-Ni4N5\_069 & Fig.~4(b) specimen, specimen region & square, 5 & 5.27 & 210\,912 & 84.0 & 72.3 & 0.37 & 0.03 & 1.40 \\
-Ni4N5\_069 & Same map, all points & square, 5 & 7.75 & 309\,925 & 59.7 & 51.2 & 0.26 & 0.62 & 1.60 \\
+Ni4N5\_069 & Main-text Fig.~4(b) (side~1), specimen region & square, 5 & 3.99 & 159\,676 & 79.0 & 73.4 & 0.48 & 0.17 & 1.23 \\
+Ni4N5\_069 & Same map, all points & square, 5 & 5.74 & 229\,425 & 55.5 & 51.4 & 0.34 & 0.66 & 1.49 \\
+Ni4N5\_069 & Side~2, specimen region & square, 5 & 5.61 & 224\,537 & 81.8 & 70.3 & 0.36 & 0.07 & 1.42 \\
 Ni4N5\_028 & Specimen of main-text Fig.~3 & hex, 5 & 1.00 & 46\,316 & 93.0 & 90.0 & 0.65 & 0.03 & 1.03 \\
 Ni4N5\_069 & Rough-surface region & hex, 1 & 0.023 & 27\,060 & 52.4 & 51.0 & 0.40 & 0.75 & 1.45 \\
 Ni4N5\_053 & Grooving-trial specimen & hex, 2 & 0.25 & 72\,395 & 34.4 & 22.8 & 0.11 & 0.12 & 1.80 \\
@@ -414,7 +452,7 @@ Ni4N5\_081 & As annealed (SiGe phase file) & hex, 0.25 & 0.0004 & 7\,326 & 68.6 
 Ni4N5\_081 & After electropolishing (line strip) & square, 0.005 & --- & 4\,252 & 58.6 & 34.1 & 0.16 & 0.02 & 1.62 \\
 \bottomrule
 \end{tabular}
-\alttext{Indexing statistics of orientation maps of furnace-annealed nickel, computed without cleanup. Maps of the unprepared specimens in the main-text figures index 84 to 93 percent of points at a confidence index of at least 0.1; a rough region, a grooving-trial specimen, and a detector-shadowed scan index 52, 34, and 3 percent.}
+\alttext{Indexing statistics of orientation maps of furnace-annealed nickel, computed without cleanup. Maps of the unprepared specimens in the main-text figures index 79 to 93 percent of points at a confidence index of at least 0.1; a rough region, a grooving-trial specimen, and a detector-shadowed scan index 52, 34, and 3 percent.}
 \end{table}
 
 

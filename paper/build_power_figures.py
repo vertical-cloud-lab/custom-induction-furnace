@@ -1,30 +1,29 @@
 #!/usr/bin/env python3
-"""Rebuild the power-command figures with the command axis in volts.
+"""Rebuild the power-command figures (SI Figs. S4 and S5) in milliamperes.
 
-The LabVIEW VI logs the generator power command in a column headed
-``Power Control (mA)``, but that header is a mislabel: per the operators
-(R. Weber, C. Nyborg, relayed by R. Guymon, PR #12, 2026-07-24), the
-command was generated on the DAQ's 0--5 V analog-output scale, not as a
-loop current. The logged values are therefore volts: 0.43--0.74 V during
-the calibration soaks and about 1.6 V during the representative
-IFrun079 soak -- one consistent scale that also resolves why IFrun079's
-values could never be a 0--1 fraction. Only the unit labels change; the
-data and the fit's R^2 are untouched. A secondary top axis gives the
-equivalent percent of full scale (V / 5 V x 100).
+The nickel anneals ran on the earlier 10 kW vacuum-tube generator, whose
+power command is a current from 0 to 5 mA ("off" to "full power"; SOP of
+1 Sep 2020, paper/extracted-context/SOP_induction_200901.md on main). The
+LabVIEW VI logged it in a column headed ``Power Control (mA)``, and the
+front panel of 18 Feb 2020 (frontPanel_200219.PNG, repository root) gives
+the ramp setpoints in mA. The logged values are therefore milliamperes:
+0.44-0.74 mA during the operating-curve soaks and about 1.6 mA during the
+representative IFrun079 soak. Percent of full scale is the same as in the
+earlier volt labels (5 mA here, 5 V there), so only the unit labels change.
 
-This supersedes build_power_figures_percent.py, which briefly relabeled
-the calibration axis as percent under the earlier fraction reading.
+History: build_power_figures_volts.py (PR #12, 2026-07-24) relabeled the
+axis in volts on the 0-5 V scale of the later 6 kW build's DAQ. S. Baird
+corrected this (PR #21, 2026-12-29): the nickel command was mA.
 
 Reads the per-run CSV traces in ``docs/data_log/processed/csv/``
-(produced by ``build_run_traces.py`` on the data-import branch; the CSV
-column name ``power_mA`` is kept to match the raw log header) and
+(produced by ``build_run_traces.py`` on the data-import branch) and
 rewrites ``paper/figures/fig_calibration.png`` (SI Fig. S4) and
 ``paper/figures/fig_representative.png`` (SI Fig. S5). Soak-window
 logic and cohort are identical to ``build_validation_figures.py``.
 
 Usage::
 
-    python3 paper/build_power_figures_volts.py
+    python3 paper/build_power_figures.py
 """
 from __future__ import annotations
 
@@ -49,7 +48,7 @@ CALIBRATION = [
 ]
 REPRESENTATIVE = "IFrun079_Ni4N5_084_1300C_12h"
 BAND = 15.0  # +/- deg C deadband used to define the soak window
-FULL_SCALE_V = 5.0  # DAQ analog-output full scale
+FULL_SCALE_MA = 5.0  # vacuum-tube generator command full scale (mA)
 
 
 def load_trace(stem: str):
@@ -58,7 +57,7 @@ def load_trace(stem: str):
         for row in csv.DictReader(fh):
             try:
                 t.append(float(row["elapsed_s"]))
-                p.append(float(row["power_mA"]))  # logged value is volts
+                p.append(float(row["power_mA"]))  # logged command, mA
                 temp.append(float(row["temperature_C"]))
             except (ValueError, KeyError):
                 continue
@@ -102,8 +101,8 @@ def linregress(xs, ys):
 def add_percent_axis(ax):
     sec = ax.secondary_xaxis(
         "top",
-        functions=(lambda v: v / FULL_SCALE_V * 100.0,
-                   lambda p: p / 100.0 * FULL_SCALE_V),
+        functions=(lambda v: v / FULL_SCALE_MA * 100.0,
+                   lambda p: p / 100.0 * FULL_SCALE_MA),
     )
     sec.set_xlabel("Power command (% of full scale)", fontsize=8)
     sec.tick_params(labelsize=8)
@@ -123,13 +122,13 @@ def fig_calibration():
     ax.errorbar(xs, ys, xerr=xerr, fmt="o", color="#1f77b4", capsize=3, zorder=3)
     xline = [min(xs) - 0.02, max(xs) + 0.02]
     ax.plot(xline, [intercept + slope * x for x in xline], "--", color="#444",
-            label=f"T = {intercept:.0f} + {slope:.0f}·V  (R² = {r2:.3f})")
+            label=f"T = {intercept:.0f} + {slope:.0f}·I  (I in mA; R² = {r2:.3f})")
     for s, x, y in zip(CALIBRATION, xs, ys):
         nominal = s.split("_")[3]  # e.g. "1200C"
         ax.annotate(nominal.replace("C", " °C"), (x, y),
                     textcoords="offset points",
                     xytext=(6, -10), fontsize=7, color="#333")
-    ax.set_xlabel("Soak-mean power command (V, 0–5 V DAQ scale)")
+    ax.set_xlabel("Soak-mean power command (mA, 0–5 mA full scale)")
     ax.set_ylabel("Soak-mean pyrometer temperature (°C)")
     ax.set_title("Power-command → temperature (fixed Ni4N5 configuration)",
                  fontsize=10, pad=28)
@@ -139,8 +138,8 @@ def fig_calibration():
     fig.tight_layout()
     fig.savefig(FIG_DIR / "fig_calibration.png", dpi=200)
     plt.close(fig)
-    print(f"calibration fit: T = {intercept:.1f} + {slope:.1f}*V, R2 = {r2:.4f}")
-    print("soak means (V):", [round(x, 3) for x in xs])
+    print(f"calibration fit: T = {intercept:.1f} + {slope:.1f}*I_mA, R2 = {r2:.4f}")
+    print("soak means (mA):", [round(x, 3) for x in xs])
 
 
 def fig_representative():
@@ -164,7 +163,7 @@ def fig_representative():
                  f"soak {mean(st):.1f} ± {std(st):.1f} °C, "
                  f"drift {slope:+.3f} °C/h", fontsize=9)
     a2.plot(th, p, color="#1f77b4", lw=0.8)
-    a2.set_ylabel("Power cmd (V)")
+    a2.set_ylabel("Power cmd (mA)")
     a2.set_xlabel("Elapsed time (h)")
     a2.grid(alpha=0.3)
     fig.tight_layout()
@@ -172,8 +171,8 @@ def fig_representative():
     plt.close(fig)
     sp_soak = [p[i] for i in idx]
     print(f"representative soak: {mean(st):.1f} +/- {std(st):.1f} C, "
-          f"drift {slope:+.3f} C/h, power {mean(sp_soak):.2f} V "
-          f"({mean(sp_soak) / FULL_SCALE_V * 100:.0f}% of full scale)")
+          f"drift {slope:+.3f} C/h, power {mean(sp_soak):.2f} mA "
+          f"({mean(sp_soak) / FULL_SCALE_MA * 100:.0f}% of full scale)")
 
 
 if __name__ == "__main__":

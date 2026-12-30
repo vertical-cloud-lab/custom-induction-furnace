@@ -82,11 +82,13 @@ dual-wavelength optical temperature feedback, and a high-vacuum
 quartz-tube chamber with inert-gas backfill. A machined graphite crucible
 doubles as a susceptor, an RF-absorbing element that heats the specimen
 it encloses. The main requirement is a monotonic analog power-control
-input, so the retrofit transfers between generators. Our reference build
-uses a 6\,kW solid-state generator. Surprisingly, nickel annealed in this
+input, so the retrofit transfers between generators. The nickel anneals
+reported here ran on an earlier 10\,kW vacuum-tube RF generator, and the
+same retrofit then moved to the 6\,kW solid-state generator of our
+reference build. Surprisingly, nickel annealed in this
 system produced high-quality electron backscatter diffraction (EBSD)
 patterns straight from the furnace, without grinding, polishing, or
-etching. Without data cleanup, 84 to 89\,\% of map points indexed with a
+etching. Without data cleanup, 79 to 89\,\% of map points indexed with a
 confidence index of at least 0.1, resolving hundreds of equiaxed grains
 delineated by deep thermal grooves. A modified sample assembly extends the furnace to
 ceramics that do not couple to the RF field. It coarsened
@@ -181,9 +183,15 @@ compatibility with the specimen (Sec.~\ref{sec:ysz}).
 The reproducible build documented here is anchored on a modern
 6\,kW solid-state generator whose controller accepts a standard analog
 power setpoint. The reference generator is a CEIA ``Power Cube'' PW3-90/50
-with its matching controller, heating head, and chiller. The generator
+with its matching controller, heating head, and chiller. The nickel
+anneals of Secs.~IV and~V predate
+this generator: they ran on an earlier 10\,kW vacuum-tube RF generator,
+and the retrofit was then moved to the 6\,kW unit. The generator
 package and the retrofit components are itemized, with the cost of each
 part, in the bill of materials in the supplementary material.
+% Author correction (S. Baird, PR #21, 2026-12-29): the nickel campaign
+% (2019-2020) used the earlier vacuum-tube generator (nameplate rating
+% 10 kW; 1970s unit), not the 6 kW CEIA unit, which was quoted in Feb 2021.
 
 
 %==============================================================
@@ -252,7 +260,9 @@ inlet, below the hot zone, so it reads the pump side of the chamber rather
 than the gas around the specimen. The operating vacuum of 10$^{-6}$ to
 10$^{-8}$\,Torr quoted here is the pressure this gauge indicates.%
 \todo{state whether 1e-6 to 1e-8 Torr is the cold base pressure or holds
-with the hot graphite assembly installed, and the typical pump-down time}
+with the hot graphite assembly installed, and the typical pump-down time;
+also confirm the gauge location for each campaign: the 20 May 2020
+photographs of the nickel setup show it on the cross above the quartz tube}
 % Round-1 review (A6): gauge type, range, and location added (Edwards
 % wide-range gauge manual in the repository root).
 An automated, electrically triggered
@@ -280,14 +290,19 @@ duration of the anneal using a mass flow controller. Many of the reported nickel
 ran under this continuous flow. In the logged anneals at this setting, the
 recorded flow stayed within 0.12\,SCCM of 20\,SCCM for the whole soak. The
 flow controller has a 0 to 20\,SCCM range, and its rated accuracy is
-1\,\% of full scale. Oxygen
-and moisture levels in the chamber were not measured.%
-\todo{argon grade and purity; any purifier or getter on the gas line (an
-early run log mentions a heated gas purifier); the gas selected on the
-flow controller (its label gives a factory calibration for air, which
-affects the accuracy for argon); chamber pressure and exhaust path during flow (turbopump
-stopped or running, venting through the relief valve?); confirm no O2/H2O
-sensor}
+1\,\% of full scale. The flow values are as the controller indicated.
+Its label gives a factory calibration for air, and the gas selected on the
+controller during the anneals was not recorded; if it was left on air, the
+true argon flow was 1.4 times the indicated value (manufacturer's K-factor
+1.398). The argon was high purity (about 99.99\,\%). During the nickel
+anneals under flow, the turbopump and the roughing pump were both switched
+off, and the argon left through them to the room's exhaust canopy, so the
+chamber sat near atmospheric pressure. That pressure was not logged. Oxygen
+and moisture levels in the chamber were not measured.
+% Round-1 review (A7): argon grade, exhaust path, and pumps-off flow from
+% S. Baird (PR #21, 2026-12-29); run notes agree (IFrun073 "atmospheric
+% pressure runs"; IFrun060 tubing on the roughing-pump exhaust). Ar K-factor
+% 1.398 (air = 1) from the Sierra SmartTrak 100 manual, App. F, p. 95.
 % Round-1 review (A7): flow statistics from the processed run logs
 % (IFrun055-IFrun083, 20 SCCM setting); MFC accuracy from the Sierra
 % SmartTrak 100L manual in the repository root; 0-20 SCCM range and air
@@ -306,12 +321,16 @@ Temperature is sensed optically. A dual-wavelength ratio
 pyrometer~\cite{tapetado2016twocolorpyrometerfor,belikov2024fastmultiwavelengthpyrometer}
 (LumaSense IMPAC ISR\,6 Advanced, 800 to 2500\,\celsius{} range) measures
 at 0.9 and 1.05\,\textmu m and infers temperature from the ratio of the two
-signals. Its optics have a distance ratio of about 350:1, so the measuring
-spot is smaller than the 3.5\,mm sighting bore of the crucible lid at any
-working distance below about 1.2\,m. Its response time is adjustable from
-2\,ms to 10\,s. The pyrometer sights straight down the chamber axis through
-the quartz disc that seals the top of the chamber (Sec.~III), and its
-built-in laser aiming light is used to center the spot on the target. With
+signals. Its optics have a distance ratio of about 350:1, so when focused
+on the target the measuring spot is smaller than the 3.5\,mm sighting bore
+of the crucible lid at any working distance below about 1.2\,m. Its
+response time is adjustable from 2\,ms to 10\,s. The pyrometer sights
+straight down the chamber axis through the quartz disc that seals the top
+of the chamber (Sec.~III), and it is aimed through its through-the-lens
+viewfinder. In the nickel anneals, the lens sat about 0.3 to 0.4\,m above
+the viewed surface (estimated from photographs), where the focused spot is
+about 1\,mm across; the supplementary material describes the later anneals
+in which the focus was set away from the target. With
 the graphite crucible, it looks through the sapphire lid window and down
 the lid bore onto the alumina disc that covers the specimen
 (Fig.~\ref{fig:crucible}). With the ceramic sample assembly, it views the
@@ -322,9 +341,12 @@ thermocouples~\cite{ham2016insituspectralemissivity,suleiman2025improvingpyromet
 It also cancels gray losses that are equal at both wavelengths. It does not
 cancel a difference between the emissivities, or the window transmittances,
 at the two wavelengths. Section~IV quantifies the resulting uncertainty,
-and all temperatures reported here are pyrometer-indicated values.%
-\todo{confirm: working distance and spot size; t90 setting; emissivity
-slope K used (factory graybody default is K = 1.000); alignment procedure}
+and all temperatures reported here are pyrometer-indicated values.
+% Round-1 review (A8): through-the-lens aiming from S. Baird (PR #21,
+% 2026-12-29); distance estimated from the 20 May 2020 photographs and
+% spot sizes from the manual's MB25 table and non-focused-distance formula
+% (paper/review-round-1/pyrometer_distance/). K and t90 were not recorded
+% (SI Sec. SII.A).
 % Round-1 review (Reviewer 2 comment 1; A8): pyrometer model, channels,
 % distance ratio, and response-time range from the ISR 6 Advanced manual in
 % the repository root (MB25 range); viewed surfaces from the crucible
@@ -343,23 +365,41 @@ configuration.
 In
 this build, the data-acquisition (DAQ) device's 0--5\,V analog output
 drives a voltage-to-current loop conditioner, and the conditioner's
-4--20\,mA output drives the generator's power-setpoint input. The
+4--20\,mA output drives the generator's power-setpoint input. For the
+nickel anneals, the DAQ instead supplied the earlier generator's 0 to
+5\,mA command current. The
 pyrometer's analog output returns to a DAQ input, which closes the PID loop.
 Below the pyrometer's 800\,\celsius{} detection floor, the VI
-ramps open-loop. Once the pyrometer returns a sustained valid reading, the
+ramps open-loop. Once the pyrometer returns a valid reading, the
 VI switches to closed-loop PID control based on the optically-measured
-temperature~\cite{meng2023designofvacuum,rapoport2006optimalcontrolof}.%
-\todo{state the valid-signal criterion the VI uses before handing over to
-PID (threshold and hold time)}
+temperature~\cite{meng2023designofvacuum,rapoport2006optimalcontrolof}.
+In every logged nickel anneal, the handover came at the first reading of
+850\,\celsius{} or above, 50\,\celsius{} above the floor.
+% Round-1 review (A9): handover read from the processed logs of the 30 runs
+% IFrun032-IFrun084 whose reading left the floor: the command stops rising
+% at the sample after the first reading >= 850 C (850.0-857.1 C), 7-139 s
+% after leaving the floor; S. Baird recalls an automatic handover.
 The programmed ramp and the PID gains limit overshoot. In the later logged
 nickel anneals, the peak exceeded the soak setpoint by 7 to 27\,\celsius.
 Interlocks end a run and remove the power command when the indicated
 temperature rises or drops faster than a set rate, which also catches a
 lost or blocked pyrometer signal. They also end a run when the chamber
-pressure exceeds a set limit, as happens when the quartz tube is breached.%
-\todo{confirm which interlocks live in the LabVIEW VI and which in the
-generator controller, their thresholds, and how coolant flow/temperature
-faults remove RF power}
+pressure exceeds a set limit, as happens when the quartz tube is breached.
+These two interlocks come from the later ceramic work.%
+\todo{6 kW era: which of these interlocks live in the VI and which in the
+generator controller, their thresholds, and how a coolant fault removes RF
+power}
+During the nickel anneals, the run notes record automatic shut-offs by the
+earlier generator's own protection, one of them traced to its cooling-water
+flow. The VI also limits the PID output, which caps the command but does
+not end a run. On the front panel saved on 18 February 2020 the limit was
+0.1 to 2.5\,mA; the value used in each run was not logged.
+% Nickel era (A9): IFrun082 notes ("RF power, plate, and filament shut off
+% ... issue with the water flow"); IFrun057 and IFrun084 note automatic
+% shut-offs of unrecorded cause; output range "high 2.5, low 0.1" on
+% frontPanel_200219.PNG (repository root; the only saved front panel).
+% IFrun080 reached 4.47 mA during its failed first heat-up, with readings
+% above 850 C, so the 2.5 mA limit was not in force for every run.
 % Round-1 review (A9): the rise/drop and pressure interlocks are documented
 % in the laboratory's YSZ run summaries ("Grain Growth Summary.pdf": rise/drop
 % error shutdown; quartz puncture stopped the system) and in SI Fig. S9
@@ -400,8 +440,12 @@ built to melt charges of tens of grams to hundreds of kilograms, not to
 anneal small specimens.
 
 A generator can host the retrofit if it meets five conditions. It must
-accept an analog power setpoint, 0--5\,V or 4--20\,mA, with output power
-that rises monotonically with the command. It must deliver enough RF power
+accept an analog power setpoint (0--5\,V or 4--20\,mA on the 6\,kW unit,
+0--5\,mA on the earlier generator), with output power that rises
+monotonically with the command.%
+% Author correction (S. Baird, PR #21, 2026-12-29): the nickel anneals ran on
+% the earlier generator, whose command was 0-5 mA, so the requirement names
+% both inputs. It must deliver enough RF power
 for the intended charge. With the 6\,kW generator used here, the two-block
 tantalum stack reached a pyrometer-indicated 2344\,\celsius{} at 33\,\% of
 full-scale command (Fig.~S9 of the supplementary material). Its heating head
@@ -530,11 +574,11 @@ provides links to raw run logs for specific samples.
 Four early anneals spanning 1200 to 1400\,\celsius{} were run with one
 fixed configuration of Ni (4N5) specimen, quartz tube, graphite crucible,
 and optics. Across these anneals, the soak-mean pyrometer temperature
-follows the soak-mean power command, expressed in volts on the DAQ's
-0--5\,V output scale, monotonically and approximately linearly. Over 0.44
-to 0.74\,V (9 to 15\,\% of full scale), the relation is
-$T = (931 \pm 24) + (632 \pm 42)\,V_{\mathrm{P}}$, with $T$ in \celsius,
-$V_{\mathrm{P}}$ the power command in volts, standard errors on the
+follows the soak-mean power command, a current on the earlier generator's
+0 to 5\,mA command scale, monotonically and approximately linearly. Over
+0.44 to 0.74\,mA (9 to 15\,\% of full scale), the relation is
+$T = (931 \pm 24) + (632 \pm 42)\,I_{\mathrm{P}}$, with $T$ in \celsius,
+$I_{\mathrm{P}}$ the power command in mA, standard errors on the
 coefficients, and $R^2 = 0.991$ (Fig.~S4 of the supplementary material).
 The residuals reach 9.5\,\celsius. With only four points, the 95\,\%
 prediction interval is about $\pm 50$\,\celsius, and two of the points come
@@ -547,8 +591,8 @@ The power needed to hold a given temperature depends strongly on the
 configuration. The four early anneals carry no gas-flow record. All of the
 later anneals described below ran under the logged 20\,SCCM argon flow,
 and they needed much larger commands. Holding 1200\,\celsius{} took
-0.44\,V in the early configuration but 1.55 to 1.71\,V in eight later runs,
-and the later anneals at 1300\,\celsius{} needed 1.0 to 1.6\,V. The
+0.44\,mA in the early configuration but 1.55 to 1.71\,mA in eight later
+runs, and the later anneals at 1300\,\celsius{} needed 1.0 to 1.6\,mA. The
 operator's run notes record other changes between the two campaigns. The
 1300\,\celsius{} point of the operating curve was run under vacuum, at
 about $6\times10^{-5}$\,Torr, in a crucible without a lid. The later
@@ -556,12 +600,17 @@ anneals used the lidded crucible with its sapphire window, and seven of
 the eight 1200\,\celsius{} repeatability runs held two specimens. During
 the second of those runs, the crucible was lowered relative to the coil,
 which alone raised the command needed to hold temperature by about a
-third. The shift therefore cannot be
+third. The later anneals at 1300\,\celsius{} also ran with the pyrometer
+focused away from the target (Sec.~II). The notes do not record the
+atmosphere of the other three early anneals or whether their crucible
+had its lid, and the generator's own settings were not changed between the campaigns. The shift
+therefore cannot be
 assigned to a single variable. Any change to the charge, crucible,
-atmosphere, or optics calls for re-establishing the operating curve.%
-\todo{authors: confirm, and state whether the other three early runs
-(IFrun032, 039, 040) were also under vacuum in the lidless crucible, and
-whether any generator settings changed between the campaigns}
+atmosphere, or optics calls for re-establishing the operating curve.
+% R2.3 (S. Baird, PR #21, 2026-12-29): IFrun032/039/040 atmosphere and lid
+% not remembered and not in the notes; generator settings unchanged (no
+% note records a change). Defocus: IFrun073 focus at minimum, IFrun076 at
+% maximum, IFrun081 "out of focus", IFrun084 "defocused".
 % Run notes on main: docs/data_log/IFrun021-040/IFrun038_...txt (open
 % crucible, no lid, 6.1E-5 while heating); IFrun054_...txt (two specimens,
 % crucible lid with sapphire window, backfills then purge flow; crucible
@@ -579,7 +628,7 @@ ramp to temperature, is specified by the user in the control software in
 advance. The recorded trace is given in Fig.~S5 of the supplementary
 material. The soak held a pyrometer-indicated $1302.1 \pm 3.0$\,\celsius{} (mean and standard
 deviation of the logged readings) over the 12\,h plateau, with a power
-command of $1.61 \pm 0.05$\,V.
+command of $1.61 \pm 0.05$\,mA.
 
 Eight Ni (4N5) anneals at a nominal 1200\,\celsius{} and 12\,h condition were
 run under the same gas-flow configuration. Their pyrometer-indicated
@@ -656,10 +705,10 @@ We quantified this from the raw orientation-map files, with no data
 cleanup applied. In the map of Fig.~\ref{fig:ebsd}(a), 89\,\% of the
 points indexed with a confidence index (CI) of at least 0.1, a common
 acceptance threshold~\cite{field1997recentadvancesin}, and
-the mean CI was 0.47. In a 2.9 by 2.7\,mm map of the specimen in
-Fig.~\ref{fig:ebsd}(b), 84\,\% of the points on the specimen met the same
-criterion (mean CI 0.37)\todo{confirm that this scan, 069\_s2/Scan1, is
-the source of Fig.~4(b)}. A 1\,mm$^2$ map of the specimen in
+the mean CI was 0.47. In the 2.2 by 2.6\,mm map of
+Fig.~\ref{fig:ebsd}(b), 79\,\% of the points on the specimen met the same
+criterion (mean CI 0.48), and a map of the same specimen's other side
+reached 82\,\%. A 1\,mm$^2$ map of the specimen in
 Fig.~\ref{fig:kikuchi} reached 93\,\% (mean CI 0.65). Scans of a rough
 region and of a face partly shadowed by the sample holder indexed 52\,\%
 and 3\,\% of points. The supplementary material lists these statistics
@@ -731,13 +780,15 @@ index directly to the nickel lattice.}
 % TODO (confirm with S. Baird): at which step the (b) specimen was masked,
 % so the caption's masking wording can be made more specific.
 \caption{EBSD inverse-pole-figure (IPF) orientation maps of two
-furnace-annealed Ni (4N5, 99.995\,\% purity) specimens, rendered from the
-recorded EBSD scans. Neither specimen received any sample preparation.
+furnace-annealed Ni (4N5, 99.995\,\% purity) specimens, as exported by the
+EBSD software. Neither specimen received any sample preparation.
 (a)~A furnace-annealed specimen (100\,\textmu m scale bar). (b)~A second
 furnace-annealed specimen (800\,\textmu m scale bar). This second specimen was
 masked for a downstream application related to hydrogen diffusivity measurements, which is why indexed points fill only the circular unmasked region
 against the black surroundings. The maps resolve hundreds of grains for
-grain-size and texture analysis. Both specimens appear in the
+grain-size and texture analysis. As exported, they show fewer unindexed
+points than the raw files, from which the indexed fractions in
+Sec.~V are computed. Both specimens appear in the
 specimen--thermal-history linkage table in the supplementary material.}
 \label{fig:ebsd}
 \end{figure}
@@ -919,7 +970,8 @@ high-quality EBSD patterns and orientation maps with no grinding,
 polishing, or etching.
 
 Complete annealing workflows were demonstrated on both nickel and YSZ. The
-nickel campaign produced pyrometer-indicated soak temperatures with a
+nickel campaign, run on the earlier vacuum-tube generator, produced
+pyrometer-indicated soak temperatures with a
 run-to-run standard deviation of 1.3\,\celsius, stable closed-loop soaks
 up to 40\,h with a power command that drifted by less than 0.2\,\% per
 hour, and the controlled grain growth the system was built to produce. The
@@ -932,11 +984,9 @@ choices run by run.
 % Round-1 review (A19, A20): "Every failure mode was a contact reaction"
 % softened to the reviewer's suggested wording; whole-system stability
 % (power-command drift) added. "On a modern solid-state generator" removed:
-% the nickel run logs are dated 2019-2020 (e.g., IFrun081 on 2020-05-02),
-% which predates the generator quotes in docs/east-coast-induction/ -- the
-% authors should confirm which generator ran the nickel campaign. This is
-% the one deletion in the revision that no reviewer asked for; it is kept
-% pending the authors' decision (PR #21, 2026-12-16).
+% S. Baird confirmed (PR #21, 2026-12-29) that the nickel campaign ran on
+% the earlier vacuum-tube generator, so the deletion is an author
+% correction.
 
 High-temperature grain growth was achieved for YSZ in under an hour at a
 pyrometer-indicated 2500\,\celsius{} in this system. In the laboratory's

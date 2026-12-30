@@ -1,0 +1,30 @@
+{
+ "200423_Ni4N5_069/Scan3.ang": {
+  "method": "IQ box mean (7x7 points) >= Otsu threshold (ang_stats.py --region-match)",
+  "region_area_mm2": 3.295,
+  "n_points": 131796,
+  "frac_region_points_with_pointwise_iq_below_T": 0.2265,
+  "frac_ci_ge_0.1": 0.8563,
+  "frac_ci_ge_0.2": 0.8027,
+  "sensitivity_frac_ci_ge_0.1": {
+   "3x3": 0.9066,
+   "5x5": 0.8741,
+   "11x11": 0.8383,
+   "17x17": 0.8257
+  }
+ },
+ "200423_Ni4N5_069_s2/Scan1.ang": {
+  "method": "IQ box mean (7x7 points) >= Otsu threshold (ang_stats.py --region-match)",
+  "region_area_mm2": 5.273,
+  "n_points": 210912,
+  "frac_region_points_with_pointwise_iq_below_T": 0.1349,
+  "frac_ci_ge_0.1": 0.8396,
+  "frac_ci_ge_0.2": 0.7226,
+  "sensitivity_frac_ci_ge_0.1": {
+   "3x3": 0.8568,
+   "5x5": 0.8451,
+   "11x11": 0.8328,
+   "17x17": 0.827
+  }
+ }
+}
