@@ -103,7 +103,10 @@ no-band definition keeps:
 - **`IFrun038`.** A dip to 1273 °C, 3 min into a soak that lasted only about
   7 min before the reading fell away. The run notes say the specimen melted
   a few minutes into the soak, "probably" at a sudden dip in the reading.
-  The text calls this point a 1 h soak; that is unchanged.
+  The submitted SI table called this point a 1 h soak, from the file name.
+  Corrected to about 7 min on 2026-12-31 (SI Table S4 and the Fig. S4
+  caption). `IFrun040`'s 1250 °C soak, given as 6 h, lasted 5.0 h after
+  about 1.4 h at 1200 °C, and is corrected in the same table.
 - **`IFrun039`.** Oscillations down to 1146 °C in the last minutes of the
   soak.
 

@@ -23,9 +23,11 @@ journal's voice), the **change** made in this revision, and a **status**:
 **Scope.** On 2026-12-16, R. Guymon asked (PR 21) that the revision make
 only changes that directly address the reviewers' remarks and the
 annotations in Reviewer 1's PDF. Every item below cites the remark it
-answers. The two exceptions are author corrections that S. Baird confirmed
-on 2026-12-29 (PR 21): the generator behind the nickel results and the
-unit of the nickel-era power command. They are in their own section below.
+answers. The exceptions are author corrections: the generator behind the
+nickel results and the unit of the nickel-era power command, which
+S. Baird confirmed on 2026-12-29 (PR 21), and, since 2026-12-31, the full
+scale of that command and two soak times that the raw logs contradict.
+They are in their own section below.
 Other issues found along the way that no reviewer raised are listed
 separately at the end of this file and are not changed.
 
@@ -47,21 +49,44 @@ Ordered by how much they affect the response.
    and the uncertainty is discussed (Sec. IV; SI Sec. SII.A and Table S1).
    Reviewer 1's main remarks and A4, A13, and A16 also ask for that
    uncertainty estimate. It is built from the pyrometer manual, so it needs
-   no new data.
-2. **Polished-control EBSD comparison (Needs new data; R1.1, A3).** See
-   R1.1 below. The only before/after pair in the Box archive (`Ni4N5_081`)
-   cannot serve: the as-annealed scan was indexed against a SiGe phase file
-   and the post-electropolish scan is a drifting 5 nm-step line strip at a
-   different working distance (`ebsd_quality/EBSD_SUMMARY.md`). Options:
-   electropolish half of an annealed specimen that still exists and map both
-   halves in one session, or find an older polished scan in the
-   uncatalogued Box folders (for example `191116_Ni200_002_side1`,
-   `191108_Ni_003b2a_side1`). If neither is possible, the response says so.
-   **Recommendation:** if an annealed specimen survives, electropolish half
-   of it briefly and map both halves in one session. Otherwise decline,
-   using the wording drafted under R1.1. Removal amounts and sources for
-   each option are under R1.1. **S. Baird:** check whether any annealed
-   nickel specimen still exists.
+   no new data. Added 2026-12-31 (S. Baird's request): the rough checks in
+   the run notes, a temperature-indicating crayon test and five nickel
+   specimens that melted at readings below their melting temperatures.
+   They show that the specimen can be hotter than the reading by more than
+   the ±16 °C budget term (Sec. IV; SI Sec. SII.A). The sentence that no
+   independent check was made now says that, beyond these rough checks, the
+   readings were not compared with a thermocouple or a calibrated fixed
+   point.
+2. **Polished-control EBSD comparison (declined for now; R1.1, A3).**
+   S. Baird decided on 2026-12-31 (PR 21) to decline it for now. The
+   specimens are thin foils (53 µm for the one on record), the furnace has
+   been disassembled, and the claim that the patterns rival those of
+   polished specimens has been removed. The only pair of scans before and
+   after electropolishing in the Box archive (`Ni4N5_081`) cannot serve:
+   the as-annealed scan was indexed against a SiGe phase file and the
+   post-electropolish scan is a drifting 5 nm-step line strip at a
+   different working distance (`ebsd_quality/EBSD_SUMMARY.md`). The reply
+   under R1.1 now declines it.
+   **Optional before/after comparison.** R. Guymon could map a raw foil
+   that was never annealed and, if one survives, an annealed foil in one
+   session with identical settings:
+   [`ebsd_before_after_protocol.md`](ebsd_before_after_protocol.md). This
+   shows what the anneal changed. It is not a polished control and must not
+   be presented as one. A bracketed paragraph under R1.1 adds it to the
+   reply only if it is measured. The five 2019 scans in the Box share of
+   foil with no logged anneal (`Ni200_002`, `Ni4N5_001`, `Ni4N5_001a`) were
+   recomputed and are not used, in either the paper or the letter: three
+   were indexed against a silicon phase file, `Ni4N5_001a` was
+   electropolished, the preparation of the other two is not recorded, and
+   they come from three sessions at different working distances and step
+   sizes ([`ebsd_quality/raw_foil_2019/`](ebsd_quality/raw_foil_2019/)).
+   They do show that the foil was already recrystallized before any anneal
+   (grains a half to a third the size of the annealed maps, with twins),
+   and `Ni200_002` indexes 97.9 %, better than any annealed map in the
+   paper (79–93 %). If a new raw-foil map also indexes well, Sec. V's
+   hypothesis that the anneal removes a deformed surface layer needs
+   rewording. **S. Baird:** find a raw 4N5 foil (`Ni4N5_043` first; label
+   caveats in the protocol) and, if one survives, an annealed specimen.
 3. **Grain-size statistics (YSZ done; Ni needs new data; R1.3, R2.2,
    A5 item 3, A15).** YSZ: measured on the two micrographs in the
    laboratory record (`Grain Growth Summary.pdf` pp. 13 and 14), since the
@@ -208,21 +233,28 @@ Ordered by how much they affect the response.
 
 ## Author corrections (not raised by the reviewers)
 
-S. Baird confirmed both on 2026-12-29 (PR 21). Both are corrected
-throughout this revision and should be declared in the cover letter.
+S. Baird confirmed the generator and the unit on 2026-12-29 (PR 21); the
+full scale and the soak times were checked against the records on
+2026-12-31, at his request. All are corrected throughout this revision
+and should be declared in the cover letter.
 Suggested wording:
 
-> While revising, we found and corrected two errors of our own. (1) The
+> While revising, we found and corrected three errors of our own. (1) The
 > nickel anneals reported in Secs. IV and V were run on an earlier 10 kW
 > vacuum-tube RF generator, not on the 6 kW solid-state generator of the
 > reference build; the retrofit was moved to the 6 kW unit afterward. The
 > abstract, Secs. I, II, and IV, the Conclusions, and the supplementary
 > captions now say so. (2) For those anneals, the power command was a
-> current with a 0 to 5 mA full scale. The submitted Sec. IV and Figs. S4,
-> S5, and S7 gave it in volts by mistake. The values are unchanged and only
-> the unit is corrected. For example, the operating curve is now
-> T = (931 ± 24) + (632 ± 42) I_P, with I_P in mA, valid for 0.44 to
-> 0.74 mA. Percentages of full scale are also unchanged.
+> current, in milliamperes, sent to that generator's remote power-control
+> input. The submitted Sec. IV and Figs. S4, S5, and S7 gave it in volts
+> by mistake. The values are unchanged and only the unit is corrected. For
+> example, the operating curve is now T = (931 ± 24) + (632 ± 42) I_P,
+> with I_P in mA, valid for 0.44 to 0.74 mA. Because our records disagree
+> on the full scale of that input, we removed the percentages of full
+> scale given for these commands. (3) The submitted supplementary table
+> gave the soak times of two operating-curve runs from their file names.
+> The logs show that the 1300 °C soak lasted about 7 min, not 1 h, and the
+> 1250 °C soak 5 h, not 6 h; both are corrected, and the fit is unchanged.
 
 - **Generator.** The nickel logs run from Nov 2019 to May 2020, and the 6 kW
   CEIA package was quoted on 3 Feb 2021. The earlier generator's nameplate
@@ -239,8 +271,18 @@ Suggested wording:
   (`IFrun073`), "ramp to 1 mA" (`IFrun074`), and "up to 0.5 mA"
   (`IFrun076`). The numbers carry over one to one: the regenerated
   Figs. S4 and S5 give the same fit (931.4 + 632.3 I, R² = 0.9914), the
-  same soak means (0.440, 0.489, 0.578, 0.744 mA), and 1.61 mA (32 % of
-  full scale) for the representative soak. The 0–5 V and 4–20 mA wording
+  same soak means (0.440, 0.489, 0.578, 0.744 mA), and 1.61 mA for the
+  representative soak. The full scale is not settled (R2.3, Status), so
+  the percentages are removed (submitted: "9 to 15 % of full scale" in
+  Sec. IV and "32 %" in the Fig. S5 caption).
+- **Soak times (2026-12-31).** From the raw logs: `IFrun038` held within
+  15 °C of 1300 °C for about 7 min (03:43:53–03:51:07, 22 Jan 2020), not
+  the 1 h of its file name, and its specimen melted a few minutes into the
+  soak. `IFrun040` reached 1250 °C after about 1.4 h at 1200 °C and held it
+  for 5.0 h, not 6 h. Corrected in SI Table S4 and the Fig. S4 caption.
+  Without `IFrun038`, the fit is T = 931 + 631 I_P (n = 3, R² = 0.992);
+  that point lies 2 °C from the four-point line, so the operating curve
+  stands, with wider uncertainty. The 0–5 V and 4–20 mA wording
   is kept where it describes the 6 kW generator's own input (Sec. II and
   the BOM). The script is now
   [`paper/build_power_figures.py`](../build_power_figures.py) (renamed from
@@ -274,29 +316,34 @@ fit. Image-quality values are not compared between sessions because they
 depend on detector settings that the files do not record. As an
 independent check, the open-source PyEBSDIndex package indexes all nine
 saved raw patterns as face-centered cubic nickel (3–8 of 9 bands matched;
-mean band fit 0.22–0.62°). On the polished control, our archive holds an
-as-annealed map and a post-electropolishing scan of one specimen, but they
-are not comparable: the as-annealed map was indexed against a
-silicon–germanium phase file, and the electropolished scan is a single
-drifting line strip at 5 nm steps taken at a different working distance.
-We therefore removed the claim that the patterns rival those of polished
-specimens and now state that the values show that unprepared surfaces
-index well, not that they match polished ones. [If a polished control is
-measured (action item 2), add the comparison here. Otherwise, add the
-declining paragraph below.]
+mean band fit 0.22–0.62°). We agree that a polished control mapped under
+identical conditions would make this comparison quantitative, but we could
+not add one. The annealed nickel specimens are thin foils (53 µm before
+annealing for the one whose thickness was recorded), so the usual grinding
+and polishing sequence would consume them, and the furnace has since been
+disassembled, so a new specimen cannot be annealed for the purpose. Our
+archive holds an as-annealed map and a post-electropolishing scan of one
+specimen, but they are not comparable: the as-annealed map was indexed
+against a silicon–germanium phase file, and the electropolished scan is a
+single drifting line strip at 5 nm steps taken at a different working
+distance. We therefore report the raw-file statistics without a polished
+reference. We removed the statement that the patterns rival those of
+polished specimens, and the manuscript now says that the values show that
+the unprepared surfaces index well, not that they match a polished
+surface.
 
-**Draft wording if the polished control is declined.** "We agree that a
-polished control mapped under identical conditions would make this
-comparison quantitative, but we could not add one. The annealed nickel
-specimens are thin foils (53 µm before annealing for the one whose thickness
-was recorded), so the usual grinding and polishing sequence would consume
-them. [No annealed specimen remains / the remaining specimens have since
-been used for other measurements.] The furnace has also been disassembled,
-so a new specimen cannot be annealed for the purpose. We therefore report
-the raw-file statistics without a polished reference and have removed the
-statement that the patterns rival those of polished specimens. The
-manuscript now says that the values show that the unprepared surfaces
-index well, not that they match a polished surface."
+[Add only if the before/after maps are measured (action item 2; protocol in
+`ebsd_before_after_protocol.md`). Do not call them a polished control.]
+"As an additional test, we mapped a foil from the same stock that was never
+annealed (`[ID]`) and an annealed specimen (`[ID]`) in one session with
+identical settings ([kV], [nA], 1 µm step, [exposure], nickel phase
+file). The raw foil indexed [x] % of points at CI ≥ 0.1 (mean CI [y];
+mean grain diameter [z] µm), and the annealed foil [x′] % ([y′]; [z′] µm).
+This compares the surface before and after the anneal. It does not show
+how a polished surface would index."
+
+**Decided 2026-12-31: declined for now (S. Baird, PR 21).** The options
+weighed before the decision are kept below for the record.
 
 **Recommendation on the polished control (for S. Baird; not for the
 letter).** Standard mechanical preparation is ruled out: it starts with SiC
@@ -327,7 +374,7 @@ steps. Starting at a fine step, as S. Baird suggests, leaves these options:
   takes off the near-surface layer and keeps almost all of the foil.
   Needs a surviving specimen and an electropolishing setup approved for
   perchloric-acid electrolytes.
-- **Decline**, with the wording above, if neither is available.
+- **Decline**, with the wording above, if neither is available (chosen).
 
 **Change.** Sec. V: new quantitative paragraph (indexed fractions, mean CI, the
 poorly indexing scans, no polished control); abstract ("79 to 89 % of map
@@ -339,8 +386,9 @@ analysis files in `paper/review-round-1/ebsd_quality/`. The overstated phrase "r
 high-quality polishing procedures and without scratch artifacts" was
 removed.
 
-**Status.** Partly done. Statistics are done. A polished control under identical
-conditions is action item 2. **Fig. 4(b) correction:** the panel is not
+**Status.** Done. Statistics are done; the polished control is declined
+for now (action item 2). The optional before/after maps are drafted as a
+protocol for R. Guymon. **Fig. 4(b) correction:** the panel is not
 `069_s2/Scan1`. The committed `docs/SEM/200423_Ni4N5_069/IPF.png` is
 byte-identical to `IPF.png` in the Box folder `200423_Ni4N5_069`
 (side 1), and its specimen outline matches `Scan3.ang` of that folder
@@ -377,18 +425,37 @@ metal targets such as the tantalum susceptor (the emissivity ratio of
 metals is normally slightly above unity, which makes a graybody reading
 high), the clean-window transmittance term (0.13 %, under 5 °C), and the
 terms we could not quantify (nongray window deposits; viewed surface vs.
-specimen). An independent check against a thermocouple or a fixed point
-is no longer feasible, because the furnace has since been disassembled and
-its components reused; we therefore report every furnace temperature as
-pyrometer-indicated, with the uncertainty budget above.
+specimen). The operator's run notes also show that the specimen can be
+hotter than the reading by more than the ±16 °C of the budget, and we now
+say so (Sec. IV; SI Sec. SII.A). In an early test, temperature-indicating
+crayon rated to melt at 1204 °C melted inside the crucible while the
+pyrometer read at most 1115 °C on the lid. Five nickel specimens melted in
+anneals whose readings peaked at 1311–1373 °C, below the melting point of
+nickel (1455 °C) and, for three of them, below the nickel–carbon eutectic
+(1329 °C). The notes do not say whether these specimens touched the
+graphite, so they were at least 16–18 °C hotter than the highest reading
+if they did, and at least 82–144 °C hotter if they did not. No melting was
+recorded in three other soaks of about 20 h at 1300 and 1325 °C, and the
+configuration changed between these runs, so the size of the difference
+depends on the configuration. Beyond these rough checks, a check against a
+thermocouple or a calibrated fixed point is no longer feasible, because
+the furnace has since been disassembled and its components reused; we
+therefore report every furnace temperature as pyrometer-indicated, with
+the uncertainty budget and these bounds.
 
 **Change.** Abstract; Sec. II temperature paragraph; Sec. IV final
-paragraph; SI Sec. SII.A and Table S1; "pyrometer-indicated" on every
+paragraphs (including the run-note bounds, 2026-12-31); SI Sec. SII.A
+(new paragraph on the crayon test and the melted specimens) and Table S1
+(last row); "pyrometer-indicated" on every
 temperature measured in the furnace (abstract, Secs. II, IV, and V, the
 Fig. 5–7 captions, the Conclusions, and the SI text, captions, and tables).
 
 **Status.** Done, without an independent check (settled, action item 1).
-The K and t90 settings were not recorded (now stated in SI Sec. SII.A); the
+The melting and crayon bounds use the notes of `IFrun018`, `IFrun034`,
+`IFrun036`–`IFrun038`, `IFrun080`, and `IFrun084`, and the raw logs; the
+melting temperatures are checked against NIST-JANAF (nickel, 1728 K),
+Special Metals (Ni200, 1435–1446 °C), and Yamada et al. 2001 (Ni–C
+eutectic, 1329 °C, not the 1326 °C first quoted). The K and t90 settings were not recorded (now stated in SI Sec. SII.A); the
 working distance is estimated from photographs (A8).
 
 ### R1.3. YSZ grain growth needs statistics (also A5 item 3, A15, A17)
@@ -480,15 +547,15 @@ item 5).
 |---|---|---|---|
 | A1 | Benchmark vs. commercial furnaces (cost, temperature, chamber size, ramp rate, atmosphere) | Sec. II now states the system's own specifications: specimen size (up to about 14 mm across in the graphite crucible); pyrometer-indicated temperature range (1400–1500 °C for metals, 2500 °C with the ceramic assembly); logged 10–90 % rise times (9–56 min, set by the programmed ramp); and atmosphere (high vacuum or flowing argon). It also summarizes the cost comparison in ratios. SI Table S6 sets the build's cost and specifications beside ten commercial vacuum induction furnaces (price, maximum temperature, vacuum, capacity, and temperature control). Ramp rates are not given by the commercial sources. See R1.4. | Done |
 | A2 | Define minimum interface requirements and operating limits | New Sec. II paragraph: five requirements (monotonic 0–5 V or 4–20 mA setpoint; enough RF power, with the 6 kW data point of 2344 °C at 33 % command for the two-block Ta stack; a liquid-cooled head for the chamber-sized coil; isolation of the control input; independent RF-off protection) and what must be re-established when porting. With the generator correction, the abstract and Sec. I also say that the nickel anneals ran on an earlier 10 kW vacuum-tube generator and that the retrofit then moved to the 6 kW unit, which is the case for portability that A2 asks about. | Done |
-| A3 | Quantify preparation-free EBSD | See R1.1. | see R1.1 |
-| A4 | Uncertainty budget and independent calibration | See R1.2. Uncertainty budget added; no independent calibration (furnace disassembled; action item 1). | Done (no independent check) |
+| A3 | Quantify preparation-free EBSD | See R1.1. Statistics added; polished control declined for now (action item 2); optional before/after maps drafted. | Done (polished control declined) |
+| A4 | Uncertainty budget and independent calibration | See R1.2. Uncertainty budget added. Rough lower bounds from the run notes (a crayon test and five melted specimens) show that the specimen can be hotter than the reading by more than the budget; Sec. IV and SI Sec. SII.A. No thermocouple or fixed-point calibration (furnace disassembled; action item 1). | Done (no independent check) |
 | A5 | Overall assessment (five principal revisions) | Items 1–4 above; item 5 (safety, calibration, gas purity, interlocks) under A6–A10. | — |
 | A6 | Pressure: where measured, gauge type and range, base pressure, pump-down, hot assembly | Sec. II: combined Pirani/inverted-magnetron wide-range gauge, rated 100 to 1e-9 mbar. Location: in the nickel anneals, on the cross above the quartz tube (S. Baird, 2026-12-30, and the 20 May 2020 photographs); in the later layout of Fig. 1, below the hot zone, on the pump side; in neither position does it read the gas around the specimen. This revision's earlier "between the bellows and the turbopump inlet" was removed, because Fig. 1 and SI Fig. S3(a) don't show it; the exact later position is a `\todo`. The 1e-6 to 1e-8 Torr figure is that gauge's reading. Cold vs. hot base pressure and pump-down time are `\todo`; the run notes answer both (action item 7). | Partly done (approve logged values; confirm the later-layout gauge position) |
 | A7 | Chamber pressure during flow, gas purity, purifier, MFC accuracy, exhaust, O2/H2O | Sec. II: logged flow stayed within 0.12 SCCM of 20 SCCM over the soaks; MFC range 0–20 SCCM (label photo, `docs/MFC/specs.jpg` on `main`) and rated accuracy 1 % of full scale (Sierra SmartTrak 100L manual). New, from S. Baird (2026-12-29) and the run notes: the flows are as indicated; the label gives an air calibration and the gas selected on the controller was not recorded, so if it was left on air the true argon flow was 1.4 times the indicated value (the manual's argon K-factor 1.398, App. F); argon of high purity (about 99.99 %); during the flow anneals both pumps were off and the argon left through them to the room's exhaust canopy, so the chamber sat near atmospheric pressure (`IFrun073`: "atmospheric pressure runs"; `IFrun060`: exhaust tubing on the roughing pump), which was not logged; O2/H2O not measured. The purifier is left out, as S. Baird asked; the supplier is not given. | Done |
 | A8 | Pyrometer model, bands, spot size, response time, transmission assumptions, alignment, traceability | Sec. II and SI Sec. SII.A: LumaSense IMPAC ISR 6 Advanced, 800–2500 °C, channels 0.9/1.05 µm, distance ratio about 350:1 (spot < 3.5 mm bore below about 1.2 m working distance; 0.9/1.5/2.3 mm at 300/500/800 mm), t90 2 ms–10 s, factory graybody calibration (bought used; not re-verified), windows' transmission ratio quantified. New: aimed through its through-the-lens viewfinder (S. Baird). Lens 0.30–0.39 m above the viewed surface in the nickel anneals (central 0.33 m), from the 20 May 2020 photographs scaled by three parts of known size (S. Baird recalled about 0.4 m, at the top of the range); focused spot 0.9–1.2 mm. The notes record two focus trials, at minimum (`IFrun073`) and then maximum (`IFrun076`) focus, and describe the pyrometer as out of focus in only two 20 h anneals (`IFrun081`, 1325 °C, "out of focus"; `IFrun084`, 1300 °C, "defocused"). By the manual's non-focused formula, the measured area in those two was 8–16 mm, wider than the 3.5 mm lid bore. The notes of the other long anneals (`IFrun079`, `IFrun080`, `IFrun082`, `IFrun083`) don't mention focus, and the text now says so (corrected 2026-12-30; the earlier draft applied the defocus to all the later 1300 °C anneals). K and t90 are device parameters set only through the instrument's software interface, and their values were not recorded (factory: K = 1, shortest t90). A known K ≠ 1 could be corrected afterward from the logged temperatures; t90 only smooths the reading. Method: [`pyrometer_distance/`](pyrometer_distance/). | Done |
 | A9 | Open/closed-loop handover, valid-signal criteria, overshoot, interlocks, failure response | Sec. II: overshoot 7–27 °C in the later logged anneals; interlocks end a run on a too-fast temperature rise/drop (also catching a lost pyrometer signal) and on chamber over-pressure (e.g., quartz breach), as documented in the lab's YSZ run summaries and SI Fig. S9; the text now says these come from the later ceramic work. New: in every logged nickel anneal (30 runs, `IFrun032`–`IFrun084`), the handover came at the first reading of 850 °C or above (850.0–857.1 °C, 50 °C above the pyrometer floor). In the nickel anneals, the run notes record automatic shut-offs by the earlier generator's own protection, one traced to its cooling-water flow (`IFrun082`; also `IFrun057`, `IFrun084`, causes not recorded). The VI has a PID output limit, which caps the command but does not end a run: 0.1–2.5 mA on the only saved front panel (18 Feb 2020), not logged per run (`IFrun080` exceeded it). This matches S. Baird's recollection of a maximum-current setting, but it is not a shut-off. Still a `\todo`: the 6 kW-era interlock locations, thresholds, and coolant-fault path. | Partly done (6 kW interlocks) |
 | A10 | 3D-printed housing: material, rating, distance, outgassing, not part of seal | Sec. III: the housing is outside the vacuum envelope (the quartz disc and O-ring form the seal), carries no vacuum load, cannot outgas into the chamber, and sits at the top end of the tube. Material, rating, distance are `\todo`. | Partly done |
-| A11 | Four calibration points and R² are insufficient | Renamed "operating curve" (it is not a temperature calibration). Sec. IV and SI Fig. S4 now give coefficient standard errors (931 ± 24 °C, 632 ± 42 °C/mA), residuals (−9.2, +9.5, +2.2, −2.6 °C), residual SD 9.7 °C, 95 % prediction interval ±46–57 °C, the valid domain (0.44–0.74 mA, that configuration), and note that two points are short soaks. The closed loop does not depend on it. | Done |
+| A11 | Four calibration points and R² are insufficient | Renamed "operating curve" (it is not a temperature calibration). Sec. IV and SI Fig. S4 now give coefficient standard errors (931 ± 24 °C, 632 ± 42 °C/mA), residuals (−9.2, +9.5, +2.2, −2.6 °C), residual SD 9.7 °C, 95 % prediction interval ±46–57 °C, the valid domain (0.44–0.74 mA, that configuration), and note that two points are short soaks, of about 7 min at 1300 °C and 10 min at 1400 °C. The 1300 °C soak, given as 1 h before, is corrected from the raw log, and its specimen melted; without it the fit is T = 931 + 631 I_P (n = 3). The closed loop does not depend on it. | Done |
 | A12 | Define ±1.3 °C; give n in caption | It is the sample standard deviation of the eight per-run soak means (n = 8, range 1199.8–1204.2 °C, SE of the mean 0.5 °C); the pooled within-run SD is 3.1 °C. Stated in Sec. IV and the SI Fig. S6 caption. | Done |
 | A13 | Quantify "absolute temperature still depends on emissivity" | See R1.2 (sensitivity analysis: SI Table S1). | Done |
 | A14 | Label mechanisms as hypotheses | "We surmise" → "We hypothesize"; "would" in place of "plausibly keeps"; new sentence saying they remain hypotheses and naming XPS/AES and a vacuum-only vs. argon-flow comparison as the tests. | Done |
@@ -541,9 +608,14 @@ the two channels by 0.13 %, a shift of less than 5 °C at 2500 °C. Gray
 contamination cancels in ratio mode, but a nongray deposit such as
 sublimed graphite would not, and we state this as an unquantified term.
 The spectral-emissivity ratio is the dominant term, and the new uncertainty
-budget (SI Table S1) gives its effect. An independent validation is no
-longer feasible: the furnace has since been disassembled and its components
-reused. Following the reviewer's alternative, the manuscript and the
+budget (SI Table S1) gives its effect. The run notes provide rough checks:
+a temperature-indicating crayon and five nickel specimens melted at
+readings below their melting temperatures, by at least about 90 °C in the
+crayon test. The specimen can therefore be hotter than the reading by more
+than the budget's ±16 °C, and Sec. IV and SI Sec. SII.A now say so and give
+the bounds. A validation against a thermocouple or a calibrated fixed point
+is no longer feasible: the furnace has since been disassembled and its
+components reused. Following the reviewer's alternative, the manuscript and the
 supplementary material now label every temperature measured in the furnace
 as pyrometer-indicated and discuss the associated uncertainty (Sec. IV; SI
 Sec. SII.A and Table S1). [Optional: a cross-sectional schematic
@@ -551,8 +623,9 @@ of the optical path, which the reviewer suggested, is not yet drawn; the SI
 text describes the path element by element with the dimensions of
 SI Fig. S1.]
 
-**Change.** Sec. II temperature paragraph; Sec. IV uncertainty paragraph;
-SI Sec. SII.A and Table S1; "pyrometer-indicated" wording.
+**Change.** Sec. II temperature paragraph; Sec. IV uncertainty paragraph
+and the new paragraph on the run-note bounds; SI Sec. SII.A and Table S1;
+"pyrometer-indicated" wording.
 
 **Status.** Done, without an independent validation (settled, action
 item 1). The optional optical-path schematic is not drawn. Aiming method
@@ -614,10 +687,12 @@ ramp rate (C. Nyborg; action item 3), atmosphere and pressure.
 
 **Draft reply.** We thank the reviewer for catching this. We must first
 correct the unit. The submitted Figs. S4 and S5 labeled the power command
-in volts by mistake; for the nickel anneals it was a current with a 0 to
-5 mA full scale, sent to the earlier vacuum-tube generator that ran them
-(see the author corrections in the cover letter). The values are
-unchanged. Fig. S4 spans 0.44–0.74 mA over 1200–1400 °C, and the
+in volts by mistake; for the nickel anneals it was a current, in
+milliamperes, sent to the remote power-control input of the earlier
+vacuum-tube generator that ran them (see the author corrections in the
+cover letter). The values are unchanged. Our records disagree on the full
+scale of that input, so the percentages of full scale given in the
+submitted Sec. IV and Fig. S5 caption are removed. Fig. S4 spans 0.44–0.74 mA over 1200–1400 °C, and the
 representative run of Fig. S5 held 1300 °C at 1.61 ± 0.05 mA. The
 difference itself is real. The four points in Fig. S4 come from early
 anneals (logs `IFrun032`, `IFrun038`–`IFrun040`) that carry no gas-flow
@@ -653,9 +728,20 @@ does not depend on it.
 **Change.** Sec. IV (unit corrected to mA; the paragraph cites the run
 notes and now covers the early runs without notes, the unchanged generator
 settings, and the two anneals recorded as out of focus); SI Figs. S4, S5, and S7 (regenerated in mA
-by `paper/build_power_figures.py`; captions and alt text).
+by `paper/build_power_figures.py`; captions and alt text). Percentages of
+full scale removed for the nickel runs (Sec. IV; Fig. S4, whose top axis
+is gone; Fig. S5 caption).
 
-**Status.** Done. S. Baird (2026-12-29): the atmosphere and lid of
+**Status.** Done. **Full scale (2026-12-31):** not settled. The SOP of
+1 Sep 2020 gives 0 to 5 mA as off to full power. The `IFrun069` notes (not
+in this repository) say the maximum current was changed from 5 to 10 mA
+and that "20 mA is considered full power", and that run's logged command
+tops out at exactly 5 mA (S. Baird). The VI drives an NI 9265 module
+(0–20 mA output), and no log on `main` exceeds 4.47 mA (`IFrun080`). The
+generator manual (Lepel, 1974) predates the lab's remote input, which the
+SOP says was added in Aug 2019, and the front panel shows no maximum
+setting. The mA values stand; the 6 kW unit's 33 % is unaffected.
+S. Baird (2026-12-29): the atmosphere and lid of
 `IFrun032`, `IFrun039`, and `IFrun040` are not remembered, and the notes do
 not record them, so the text says only what `IFrun038`'s notes show. He
 recalls no change of generator settings, and no note records one. The
@@ -674,11 +760,15 @@ to `IFrun081` and `IFrun084`, and it is no longer offered as a cause of the
 
 | Quantity | Value | Source |
 |---|---|---|
-| Operating-curve fit | T = (931 ± 24) + (632 ± 42) I_P, I_P in mA (SE), R² = 0.991, residual SD 9.7 °C, residuals −9.2/+9.5/+2.2/−2.6 °C, 95 % PI ±46–57 °C | Soak means of `IFrun039`, `IFrun040`, `IFrun038`, `IFrun032` (processed CSVs on `main`, soak window ±15 °C after first reach, as in `paper/build_validation_figures.py` on `main`) |
+| Operating-curve fit | T = (931 ± 24) + (632 ± 42) I_P, I_P in mA (SE), R² = 0.991, residual SD 9.7 °C, residuals −9.2/+9.5/+2.2/−2.6 °C, 95 % PI ±46–57 °C. Without `IFrun038`: T = (931 ± 33) + (631 ± 58) I_P, R² = 0.992, residuals −8.6/+10.2/−1.6 °C, residual SD 13.4 °C (1 dof) | Soak means of `IFrun039`, `IFrun040`, `IFrun038`, `IFrun032` (processed CSVs on `main`, soak window ±15 °C after first reach, as in `paper/build_validation_figures.py` on `main`) |
+| Operating-curve soak times | `IFrun038` 7.2 min at 1300 °C (readings ≥ 1285 °C from 03:43:53 to 03:51:07, 22 Jan 2020), file name 1 h; `IFrun040` 5.0 h at 1250 °C after about 1.4 h at 1200 °C, file name 6 h; `IFrun032` about 11 min (10 min nominal) | raw logs on `main`; [`soak_statistics/soak_stats.json`](soak_statistics/soak_stats.json) |
+| Crayon test | `IFrun036` (21 Jan 2020): crayon rated 1204 °C above, between, and below the alumina plates, melted at all three positions; pyrometer focused on the bottom of a blind hole in the lid; reading held at 1100 °C for 6 min, peak 1114.8 °C. `IFrun037`: repeat, crucible inverted, peak 1112.0 °C, bottom and middle melted, top largely unmelted | run notes and raw logs, `docs/data_log/IFrun021-040/` on `main` |
+| Melted specimens (peak reading) | `IFrun018` 1311.0 °C (11 Jan 2020); `IFrun034` 1373.1 °C (setpoint 1400 °C not reached); `IFrun038` 1310.9 °C; `IFrun080` 1302–1350 °C over the 40 h soak (Ni200); `IFrun084` 1313.3 °C. No melting recorded: `IFrun020` (1250 °C), `IFrun054` (1200 °C), `IFrun081` (1325 °C, Ni200), `IFrun082` and `IFrun083` (1300 °C); no notes for `IFrun071` and `IFrun072` | run notes and raw logs on `main` |
+| Melting temperatures | Ni 1455 °C (1728 K); Ni200 1435–1446 °C; Ni–C eutectic 1329 °C | NIST-JANAF table Ni-001 (Chase 1998); Special Metals, Nickel 200 & 201, SMC-061 (2006); Yamada et al., Metrologia 38, 213–219 (2001), doi:10.1088/0026-1394/38/3/3 (Crossref record) |
 | Repeatability | 1201.2 ± 1.3 °C (sample SD of 8 soak means), range 1199.8–1204.2 °C, SE 0.5 °C, pooled within-run SD 3.1 °C | `IFrun052`, `IFrun054`–`IFrun060` |
 | Commands under flow | 1.55–1.71 mA at 1200 °C; 1.01 (`IFrun082`), 1.13 (`IFrun083`), 1.61 (`IFrun079`) mA at 1300 °C; 2.04 mA at 1400 °C (`IFrun072`) | same |
 | Long soaks | every reading from the first to the last at or above 1310 °C (no band). 20 h: 1326.5 ± 1.5 °C (n = 71 886), 1.054 ± 0.019 mA, +0.17 %/h; 40 h: 1330.7 ± 8.3 °C (n = 14 410), 1.107 ± 0.049 mA, −0.07 %/h; flow 20.00–20.10 SCCM | raw logs `IFrun081`, `IFrun080`; [`soak_statistics/`](soak_statistics/) |
-| Command unit (nickel anneals) | mA, 0–5 mA full scale | raw-log column "Power Control (mA)" (`docs/data_log/` on `main`); SOP of 1 Sep 2020; `frontPanel_200219.PNG`; notes of `IFrun073`, `IFrun074`, `IFrun076` |
+| Command unit (nickel anneals) | mA; full scale not settled (0–5 mA in the SOP; 20 mA "considered full power" in the `IFrun069` notes; NI 9265 module 0–20 mA; highest logged command 4.47 mA, `IFrun080`) | raw-log column "Power Control (mA)" (`docs/data_log/` on `main`); SOP of 1 Sep 2020; `frontPanel_200219.PNG`; notes of `IFrun073`, `IFrun074`, `IFrun076`; VI in `code/` on `main` (DAQmx current output on `cDAQ1Mod2/ao0`); NI 9265 datasheet; `IFrun069` notes and log (S. Baird; not in the repository) |
 | Generator (nickel anneals) | earlier 10 kW vacuum-tube RF generator, nameplate T-10-3-KC-F1, 25.4 kVA, 460 V, 3-phase; logs Nov 2019 to May 2020; 6 kW package quoted 3 Feb 2021 | nameplate photograph of 20 May 2020 (`docs/lepel furnace pictures/` on `main`); quote 210203AP; S. Baird (PR 21, 2026-12-29) |
 | Open- to closed-loop handover | first reading ≥ 850 °C in all 30 logged runs whose reading left the 800 °C floor (850.0–857.1 °C; 7–139 s after the reading first left the floor) | processed logs `IFrun032`–`IFrun084` on `main` |
 | PID output limit (nickel anneals) | 0.1–2.5 mA | `frontPanel_200219.PNG` (saved 18 Feb 2020); `IFrun080` reached 4.47 mA with readings above 850 °C, so the limit was not in force for every run |
