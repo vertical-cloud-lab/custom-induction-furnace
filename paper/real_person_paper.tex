@@ -732,21 +732,26 @@ emissivity-ratio uncertainty of $\pm 1$\,\%, the first two terms combine to
 about $\pm 16$\,\celsius{} at 1200\,\celsius{} and $\pm 38$\,\celsius{} at
 2500\,\celsius.
 
-The run notes show that the specimen can be hotter than the reading by
-more than this. In an early test, temperature-indicating crayon rated to
+The run notes show that the crucible interior, including parts of the
+specimen, can be hotter than the reading by more than this. In an early
+test, temperature-indicating crayon rated to
 melt at 1204\,\celsius{} melted inside the crucible while the pyrometer
 read at most 1115\,\celsius{} on the lid, so the interior ran at least
 roughly 90\,\celsius{} above the reading. Nickel specimens melted, wholly
 or only at corners or edges, in eight logged anneals whose readings peaked
 between 1214 and 1373\,\celsius. Pure nickel melts at
 1455\,\celsius~\cite{chase1998nistjanafthermochemicaltables}, but nickel
-that has taken up carbon melts at the nickel--carbon eutectic,
-1329\,\celsius~\cite{yamada2001hightemperaturefixedpoints}. The nickel
+that has taken up carbon melts at the nickel--carbon eutectic, reported at
+1326 to
+1329\,\celsius~\cite{greenidge2021carbontransformations,yamada2001hightemperaturefixedpoints}.
+The nickel
 specimens were generally held between alumina plates inside the graphite
 crucible, but the notes record no alumina in the earliest runs and do not
-record the support for every run. Even if carbon had reached them, the
-four specimens that melted at peak readings of 1214 to 1313\,\celsius{}
-were at least 15 to 115\,\celsius{} hotter than the reading. Other
+record the support for every run. Even if carbon had reached them, and
+taking the lower eutectic value, the melted regions of the four specimens
+whose readings peaked at 1214 to 1313\,\celsius{} were at least 12 to
+112\,\celsius{} hotter than the reading. These bounds apply to the parts
+that melted, not to the whole specimen. Other
 specimens did not melt in 1\,h at readings of 1350 and
 1400\,\celsius, so the difference depends on the crucible, the specimen
 support, and the viewing geometry, all of which changed between runs. The
@@ -763,8 +768,13 @@ here are pyrometer-indicated values.
 % IFrun038 1310.9, IFrun080 1349.9 (Ni200, surface/edge), IFrun084 1313.3.
 % Also IFrun023 1362.8 (melting or sagging, "not completely clear"),
 % IFrun032 (overshoot to 1458.6), Ni4N5_029 (IFrun044 notes; no reading).
-% Bounds with carbon (1329 C minus peak, rounded down): 115, 18, 18, 15 C
-% for IFrun014/018/038/084. Not melted: IFrun031 (1400 C, 1 h, alumina
+% Bounds with carbon (1326 C, the lower reported eutectic value, minus the
+% peak, rounded down; PR #21, 2026-12-31, third request): 112, 15, 15, 12 C
+% for IFrun014/018/038/084 (with 1329 C: 115, 18, 18, 15 C). 1326 C:
+% Greenidge et al., Carbon 184, 669 (2021); 1329 C: Yamada et al. (2001).
+% The Edison report (review-round-1/graphite_melting_query/) supports
+% bounding with the eutectic; the bounds hold only for the melted region
+% and assume no other melting-point depressant (SI Sec. SII.A). Not melted: IFrun031 (1400 C, 1 h, alumina
 % plates, inverted crucible) and IFrun067 (1350 C, 12 h). The 2019-2020
 % "five specimens" sentence counted only the runs whose notes are on main.
 % Alumina in the stack: first recorded in IFrun019; IFrun026, 054, 055,
@@ -1209,11 +1219,31 @@ Visualization.
 
 \section*{Data Availability}
 
-The data that support the findings of this study are openly available in the
-development repository
-(\url{https://github.com/vertical-cloud-lab/custom-induction-furnace}); an
-archival snapshot is deposited at Zenodo,
+The data that support the findings of this study are openly available.
+The design files, software, and processed data are in the development
+repository (\url{https://github.com/vertical-cloud-lab/custom-induction-furnace}),
+archived at Zenodo,
 \href{https://doi.org/10.5281/zenodo.20878017}{https://doi.org/10.5281/zenodo.20878017}.
+The raw data (EBSD scans, Kikuchi patterns, nickel run logs and notes,
+YSZ micrographs, and tantalum heat curves) are at Zenodo,
+\href{https://doi.org/10.5281/zenodo.25837268}{https://doi.org/10.5281/zenodo.25837268}.\todo{S. Baird:
+publish Zenodo record 10.5281/zenodo.25837268 before submission (it is an
+unpublished draft, and its DOI does not resolve until it is published) and
+confirm its data license (CC BY 4.0 proposed)}
+The YSZ heating logs named in SI Table~S3 are in neither
+deposit.\todo{C. Nyborg: the seven YSZ
+heating logs named in SI Table S3 were not found in the deposit or in the
+Box folders searched. Deposit them, or say whether they are available on
+request or lost}
+% Data Availability (PR #21, 2026-12-31, third request): the raw data are
+% in a separate Zenodo record (reserved DOI 10.5281/zenodo.25837268, an
+% unpublished draft prepared by S. Baird) holding the raw EBSD scans, the
+% full nickel data_log folder (IFrun001-085, including IFrun069), the four
+% Kikuchi archives (one, 191031_Ni_003b1a.zip, truncated), the two YSZ
+% micrographs, and the tantalum heat curves. The repository snapshot
+% (10.5281/zenodo.20878017) stays. Data license CC BY 4.0 proposed, not yet
+% confirmed. The seven YSZ heating logs named in SI Table S3 are not in the
+% deposit and were not found in the Box folders searched.
 
 \bibliography{references}
 \end{document}
