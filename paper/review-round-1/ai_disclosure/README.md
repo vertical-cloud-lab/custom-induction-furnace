@@ -36,6 +36,7 @@ that reports `"model": "claude-opus-5-5"`. Claude Code reported version
 | 52812934073 | 2026-12-30 | 2.1.345 | 20 h and 40 h soak statistics (Sec. IV, Fig. S7) |
 | 52870795590 | 2026-12-31 | 2.1.345 | melting evidence; IFrun038 soak time (Table S4); operating-curve refit; 2019 raw-foil EBSD scans |
 | 52970485311 | 2026-12-31 | 2.1.345 | melting observations from the full Box run log (Sec. IV, Table S7); this inventory |
+| 52989931061 | 2026-12-31 | (Claude Opus 5.5, `claude-opus-5-5`) | fetched the Edison graphite-melting report and checked its key citations; melting bounds recomputed with 1326 °C; uncertain melting runs (Table S7); Table S4 `IFrun066` soak statistics |
 
 The submitted version (June to August 2026) was prepared with GitHub
 Copilot's coding agent (`copilot-swe-agent[bot]`, e.g. the first figure
@@ -60,7 +61,9 @@ general, as drafted.
 | Table S4 soak temperatures and durations | per-specimen soak means | `../soak_statistics/soak_stats.py` | 48817198468 and 52812934073; IFrun038 52870795590 |
 | Sec. II pyrometer working distance | distance from photographs | `../pyrometer_distance/` | 52642971715 |
 | Sec. V A and Fig. S11 YSZ grain sizes | 21.5 µm (n = 36), 52.6 µm (n = 160), spreads | `../ysz_grain_size/` | 52588256417 |
-| Sec. IV, SI Sec. SII A and Table S7 melting | peaks 1214.0 to 1373.1 °C; bounds 15 to 115 °C and 81 to 241 °C; ≤ 45 °C | `../melting_evidence/` | 52870795590, 52970485311 |
+| Sec. IV, SI Sec. SII A and Table S7 melting | peaks 1214.0 to 1373.1 °C; bounds 12 to 112 °C (1326 °C eutectic; 15 to 115 °C before 2026-12-31's third request) and 81 to 241 °C; ≤ 45 °C | `../melting_evidence/` | 52870795590, 52970485311, 52989931061 |
+| Table S4, Ni4N5_069 row | 1299.3 °C, 12 h (`IFrun066`) | `../soak_statistics/ifrun066_soak.py` | 52989931061 |
+| Literature synthesis behind the melting bounds (which eutectic applies, alumina, other contaminants) | Ni–C eutectic 1326–1329 °C; caveats in SI Sec. SII.A | Edison Scientific literature search (PaperQA, `job-futurehouse-paperqa3`), task `798aea16-9751-44e4-a288-c011b218fd0a`, 2026-12-31, submitted by S. Baird outside the repository; report and citation check in `../graphite_melting_query/` | Edison Scientific (report); its key citations checked against the papers in run 52989931061 |
 | Tables S5, S6 and Sec. II cost ratios | totals; 1.7 to 2.8 and 10 to 26 times | `../cost_comparison/` | 49001543477 |
 | Main-text figure scripts (`paper/build_*.py`) | layout of Figs. 2 to 6 and S4 to S7 | `paper/` | Copilot coding agent and Claude, June to August 2026; later edits in round 1 |
 
@@ -69,9 +72,19 @@ text, the response letter, and LaTeX formatting. Literature searches by
 Edison Scientific (tasks e646f435-cd6f-4489-b67d-5ca6b5a0c19b and
 0404a0f9-f8d6-46f8-bea3-a81e8dcbe4f5) found some references, each checked
 against Crossref; S. Baird should decide whether that counts as
-"extracting or synthesizing information". The graphite-melting search for
-this round was refused by Edison (insufficient balance), so nothing in this
-round came from Edison.
+"extracting or synthesizing information". The graphite-melting search was
+first refused by Edison (insufficient balance), then run by S. Baird
+outside the repository on the same account (task
+`798aea16-9751-44e4-a288-c011b218fd0a`, 31 Dec 2026). Its report
+synthesized the literature on which melting point each observation bounds,
+and it shaped the melting text (the 1326–1329 °C range, the caveats that
+the bounds hold only for the melted region and assume no other
+contaminant, and that alumina plates do not rule out carbon), so it is
+listed in the table above. Only claims checked against the cited papers
+were used (see `../graphite_melting_query/README.md`). This is the
+clearest case of "extracting or synthesizing information" so far; the
+drafted disclosure paragraph does not yet name Edison, and the `\todo`
+leaves that to S. Baird.
 
 ## The "by hand" error, and what a person should check
 

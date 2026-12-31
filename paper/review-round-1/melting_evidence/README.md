@@ -2,10 +2,26 @@
 
 S. Baird asked (PR #21, 31 Dec 2026) whether contact with the graphite
 crucible could explain why nickel specimens melted at pyrometer readings
-below the melting point of nickel. The Edison search for this was refused
-(insufficient balance; see [`../graphite_melting_query/`](../graphite_melting_query/)),
-so the literature below was checked directly against the sources by the AI
-agent of this run. **It is not an Edison result.**
+below the melting point of nickel. The Edison search for this was at first
+refused (insufficient balance), so the literature below was checked
+directly against the sources by the AI agent of that run; **that check is
+not an Edison result.** The Edison report arrived later the same day (task
+`798aea16`, run outside the repository); it and the check of its
+citations are in [`../graphite_melting_query/`](../graphite_melting_query/).
+
+**Update, 31 Dec 2026 (third request).** The paper now gives the Ni–C
+eutectic as 1326–1329 °C (Greenidge et al., Carbon 184, 669 (2021), checked
+in full text: 1326 °C; Yamada et al. 2001: 1329 °C) and computes the
+with-carbon bounds from **1326 °C**: 1326 − peak, rounded down, gives
+**112, 15, 15 and 12 °C** for `IFrun014`, `IFrun018`, `IFrun038` and
+`IFrun084` ("at least 12 to 112 °C"; with 1329 °C, 15 to 115 °C). The
+bounds apply only to the melted region and assume no other contaminant.
+`IFrun061` (peak 1207.8 °C; notes: "I may have melted the samples") and
+`IFrun081` (peak 1334.2 °C; the `IFrun082` notes lower the setpoint "to try
+to prevent too much surface melting") are listed with `IFrun023` as
+uncertain in SI Table S7 and are not counted among the eight. The
+`eutectic_C` and `min_above_1329` fields of `melting_runs.json` still refer
+to 1329 °C; the peak readings, which the bounds use, do not depend on it.
 
 ## Short answer
 
@@ -72,20 +88,22 @@ note and log by Box file ID. The per-run table is SI Table S7.
   surface/edge melting"), IFrun084 (Ni4N5_086, 1313.3 °C, "The sample
   melted").
 - Unclear: IFrun023 (1362.8 °C, "melting or sagging (it's not completely
-  clear)").
+  clear)"); IFrun061 (1207.8 °C, "I may have melted the samples"); IFrun081
+  (1334.2 °C; see the update above).
 - Melted without a bound: IFrun032 (reading overshot to 1458.6 °C under
   about 10 Torr of gas); Ni4N5_029 (IFrun044 notes: high power set by
   mistake; no logged reading).
 - Did not melt: IFrun030 (1 h, peak 1357.5 °C, "didn't exactly melt");
   IFrun031 (1 h, peak 1410.1 °C, hole "'ripped' rather than melted").
 - No melting recorded: IFrun066, IFrun067 (12 h, 1358.8 °C), IFrun070,
-  IFrun081–IFrun083. Outcome not recorded: IFrun071, IFrun072 (their notes
+  IFrun082, IFrun083. Outcome not recorded: IFrun071, IFrun072 (their notes
   exist and mention alumina plates).
 - Contact: IFrun055 notes say Ni4N5_040 (IFrun052) touched the graphite;
   IFrun015 notes report graphite dust on the specimen.
 
-Bounds are rounded down. With carbon: 1329 − peak for melted specimens
-with peaks below 1329 °C. Without carbon: 1455 °C (1435 °C for Ni200) −
+Bounds are rounded down. With carbon: 1326 − peak (was 1329 − peak until
+the third request of 31 Dec 2026) for melted specimens with peaks below the
+eutectic. Without carbon: 1455 °C (1435 °C for Ni200) −
 peak. Upper bound for IFrun031: 1455 − 1410.1 = 44.9 °C.
 
 ## What the observations cannot settle

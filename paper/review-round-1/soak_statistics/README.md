@@ -132,3 +132,15 @@ SI Fig. S7 is redrawn by `paper/build_power_figures.py` (function
 processed CSVs of `IFrun080` and `IFrun081`, copied unchanged from `main` to
 `docs/data_log/processed/csv/`. Its legend values (1326.5 ± 1.5 and
 1330.7 ± 8.3 °C) match the raw-log values above.
+
+## `IFrun066` (Table S4, Ni4N5_069 row; added 2026-12-31)
+
+Table S4 said the log of Ni4N5_069, the specimen of main-text Fig. 4(b),
+was not available. It is `IFrun066` (`Ni4N5_068,069_1300C_12h`), in the
+laboratory's Box `data_log` folder and the raw-data deposit, not on `main`.
+[`ifrun066_soak.py`](ifrun066_soak.py) applies the definitions above to it:
+1299.3 ± 2.9 °C (n = 8641) over 12.0 h with no band and with the ±15 °C
+band alike, command 2.05 mA, 20.0–20.1 SCCM indicated. The fetch record,
+with the file's SHA-256, is
+[`../melting_evidence/box_fetch_manifest_round3.json`](../melting_evidence/box_fetch_manifest_round3.json).
+
