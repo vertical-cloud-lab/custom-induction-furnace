@@ -14,13 +14,23 @@ that the anneal removes a deformed surface layer has to be reworded.
 - **Raw foil.** Use a 4N5 piece with no logged anneal, and confirm the label
   on the bag against the run log before scanning. Candidates, in order:
   `Ni4N5_043` (the `IFrun054` notes say it was miscut and not used), then
-  `Ni4N5_082` (no log names it), then whichever of `Ni4N5_083`/`085` was not
-  annealed (`IFrun083`'s log file names 083, its notes name 085), then
-  uncut stock of the same foil. `Ni4N5_037`–`039` and `003`–`005` were also
-  suggested, but they fall in stretches with no saved logs (`IFrun010`–`015`,
-  `041`–`051`) while numbering ran on, and Box has Feb 2020 folders for
-  038 (SEM images) and 039 (detector photos). Treat them as possibly annealed unless a label or notebook
-  says otherwise.
+  `Ni4N5_082`, `Ni4N5_037`–`039` and `Ni4N5_003`–`005`, then whichever of
+  `Ni4N5_083`/`085` was not annealed (`IFrun083`'s log file names 083, its
+  notes name 085), then uncut stock of the same foil.
+- **What the run log shows, and what it doesn't.** The full run log in the
+  lab's Box folder (`data_log/`) covers `IFrun001`–`085`, including the
+  runs whose files are missing from `main` (`IFrun010`–`015`, `021`–`031`,
+  `033`, `041`–`048`, `050`, `051`, `053` and `061`–`070`). No run file
+  name or note names `Ni4N5_003`–`005`, `037`–`039` or `082`, and `043`
+  appears only in the `IFrun054` note as miscut and not used (checked
+  31 Dec 2026 against all 68 notes and every file name). That still isn't
+  proof that a piece was never heated: a run's file name gives only the
+  specimens its operator recorded, and Box also has Feb 2020 SEM folders
+  for 038 (images) and 039 (detector photos), whose purpose isn't recorded.
+  Look at a candidate under the SEM before mapping it: grain-boundary
+  grooves, or grains much larger than the 2019 raw-foil scans (mean
+  equivalent diameter 7 to 19 µm, `ebsd_quality/raw_foil_2019/`), mean it
+  was annealed.
 - **Annealed foil, if one survives.** Prefer a specimen already in the
   paper: `Ni4N5_034` (Fig. 4(a)), `Ni4N5_069` (Fig. 4(b)) or `Ni4N5_028`
   (Fig. 3). Map the side that was mapped before, if it is known. If none

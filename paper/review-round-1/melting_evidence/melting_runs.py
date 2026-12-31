@@ -129,7 +129,17 @@ def first_timestamp(path: Path):
     return None
 
 
+# Setpoints of runs whose file names carry none, from their notes:
+# IFrun018 "Heated to 1300 C"; IFrun020 file IFrun020_..._1250C_1h.txt;
+# IFrun019 "Heating to 1200 C". IFrun014's notes give only the lid reading
+# ("~1200 C"), so 1200 C is used as a nominal value for its window.
+SETPOINT_OVERRIDE = {"IFrun014": 1200.0, "IFrun018": 1300.0, "IFrun019": 1200.0, "IFrun020": 1250.0}
+
+
 def setpoint_or_none(name: str):
+    run = Path(name).stem.split("_")[0]
+    if run in SETPOINT_OVERRIDE:
+        return SETPOINT_OVERRIDE[run]
     for tok in Path(name).stem.split("_"):
         if tok.endswith("C") and tok[:-1].isdigit():
             return float(tok[:-1])

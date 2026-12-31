@@ -74,36 +74,31 @@ Provo, Utah 84602, USA}
 % Availability). The "soak" and "sample assembly" glosses cut here moved to
 % those terms' first body mentions.
 \begin{abstract}
-High-temperature vacuum annealing near a metal's melting point drives
-controlled grain growth, but it normally requires a turn-key vacuum
-induction furnace. We retrofit a bare commercial radiofrequency
-(RF) induction generator with computer power control through LabVIEW,
-dual-wavelength optical temperature feedback, and a high-vacuum
-quartz-tube chamber with inert-gas backfill. A machined graphite crucible
-doubles as a susceptor, an RF-absorbing element that heats the specimen
-it encloses. The main requirement is a monotonic analog power-control
-input, so the retrofit transfers between generators. The nickel anneals
-reported here ran on an earlier 10\,kW vacuum-tube RF generator, and the
-same retrofit then moved to the 6\,kW solid-state generator of our
-reference build. Surprisingly, nickel annealed in this
+Near-melting-point vacuum annealing drives controlled grain growth but
+normally requires a turn-key vacuum induction furnace. We retrofit a bare
+commercial radiofrequency (RF) induction generator with LabVIEW power
+control, two-color pyrometer feedback, and a high-vacuum quartz-tube
+chamber with inert-gas backfill. A machined graphite crucible acts as a
+susceptor that heats the enclosed specimen. Needing only a monotonic
+analog power-control input, the retrofit transfers between generators: the
+nickel anneals used an earlier 10\,kW vacuum-tube generator, and our
+reference build uses a 6\,kW solid-state one. Nickel annealed in this
 system produced high-quality electron backscatter diffraction (EBSD)
 patterns straight from the furnace, without grinding, polishing, or
 etching. Without data cleanup, 79 to 89\,\% of map points indexed with a
 confidence index of at least 0.1, resolving hundreds of equiaxed grains
-delineated by deep thermal grooves. A modified sample assembly extends the furnace to
-ceramics that do not couple to the RF field. It coarsened
-yttria-stabilized zirconia (YSZ) grains in 45\,min at a
-pyrometer-indicated 2500\,\celsius. Eight 12\,h nickel
-anneals at 1200\,\celsius{} reproduced their pyrometer-indicated soak
-temperature with a run-to-run standard deviation of 1.3\,\celsius, and
-40\,h soaks at 1325\,\celsius{} remained stable. For a $\pm 1$\,\%
-uncertainty in the target's emissivity ratio, the readings
-are uncertain by about $\pm 16$\,\celsius{} at 1200\,\celsius{} and
+delineated by deep thermal grooves. A modified sample assembly extends the
+furnace to non-coupling ceramics, coarsening yttria-stabilized zirconia
+(YSZ) grains in 45\,min at a pyrometer-indicated 2500\,\celsius. Eight
+12\,h nickel anneals at a pyrometer-indicated 1200\,\celsius{} reproduced
+their soak temperature with a run-to-run standard deviation of
+1.3\,\celsius, and a 40\,h soak at a pyrometer-indicated 1325\,\celsius{}
+remained stable. A $\pm 1$\,\% emissivity-ratio uncertainty makes the
+readings uncertain by about $\pm 16$\,\celsius{} at 1200\,\celsius{} and
 $\pm 38$\,\celsius{} at 2500\,\celsius, and the specimen can be hotter
-than the reading. Complete design files, a bill of materials, control
-software, and data are openly available. This gives laboratories an
-accessible route to near-melting-point annealing with direct
-anneal-to-EBSD characterization.
+than the reading. Design files, a bill of materials, control software, and
+data are openly available, giving laboratories an accessible route to
+near-melting-point annealing with direct anneal-to-EBSD characterization.
 % Round-1 review: the abstract now states pyrometer-indicated temperatures,
 % the run-to-run statistic, and the uncertainty estimate (A4, A13; Reviewer
 % 2 comment 1). The box-furnace comparison and the operating-curve R^2 moved
@@ -120,6 +115,11 @@ anneal-to-EBSD characterization.
 % because the run notes (crayon test, melted specimens; Sec. IV and SI
 % Sec. SII.A) show differences larger than the +/-16 C budget term.
 % "the indicated temperatures" -> "the readings" saves one word (net +8).
+% Abstract cut to AIP's 250-word limit (PR #21, 2026-12-31, second request):
+% 247 words by a word-processor count of the PDF text (was about 285).
+% Wording only; every statement is kept, including "the specimen can be
+% hotter than the reading". "40 h soaks" -> "a 40 h soak" (there was one
+% 40 h soak, IFrun080), and its 1325 C is now labeled pyrometer-indicated.
 
 \keywords{induction furnace; grain growth; vacuum annealing; LabVIEW;
 pyrometer; open-source hardware}
@@ -724,8 +724,9 @@ the reading high. A difference in window transmittance between the two
 wavelengths acts the same way. For clean quartz and sapphire windows, the
 reflection losses at the two wavelengths differ by only 0.13\,\%, a shift
 of less than 5\,\celsius, but a nongray deposit such as sublimed carbon
-would add to it. Third, the pyrometer views the alumina cover disc or the
-tantalum susceptor rather than the specimen, and the temperature difference
+would add to it. Third, the pyrometer views a surface other than the specimen: the graphite
+lid, or the alumina disc above the specimen, in the nickel anneals, and
+the upper tantalum block in the YSZ anneals. The temperature difference
 between that surface and the specimen was not measured directly. For an
 emissivity-ratio uncertainty of $\pm 1$\,\%, the first two terms combine to
 about $\pm 16$\,\celsius{} at 1200\,\celsius{} and $\pm 38$\,\celsius{} at
@@ -735,43 +736,41 @@ The run notes show that the specimen can be hotter than the reading by
 more than this. In an early test, temperature-indicating crayon rated to
 melt at 1204\,\celsius{} melted inside the crucible while the pyrometer
 read at most 1115\,\celsius{} on the lid, so the interior ran at least
-roughly 90\,\celsius{} above the reading. Five nickel specimens melted in
-anneals whose readings peaked at 1311 to 1373\,\celsius, among them the
-1300\,\celsius{} point of the operating curve and the 40\,h soak. Pure
-nickel melts at 1455\,\celsius~\cite{chase1998nistjanafthermochemicaltables},
-and nickel in contact with graphite melts at the nickel--carbon eutectic,
-1329\,\celsius~\cite{yamada2001hightemperaturefixedpoints}. The notes do
-not say whether these specimens touched graphite. If they did, the three
-whose readings stayed below 1329\,\celsius{} were at least 16 to
-18\,\celsius{} hotter than the highest reading of their runs. If they did
-not, all five were at least 82 to 144\,\celsius{} hotter. No melting was
-recorded in three other soaks of about 20\,h at 1300 and 1325\,\celsius,
-and the crucible, specimen support, and viewing geometry changed between
-runs, so the size of the difference depends on the configuration.
-Beyond these rough checks, which the supplementary material details, the
-readings were not compared with a thermocouple or a calibrated fixed
-point, so all temperatures reported here are pyrometer-indicated values.
-% Melting and indicator evidence (R1.2, R2.1, A4; PR #21, 2026-12-31). Run
-% notes on main (docs/data_log/): IFrun036 (21 Jan 2020; crayon "designed
-% to melt at 1204 deg C" melted above, between, and below the alumina
-% plates; lid reading peaked at 1114.8 C, so >= 89 C; the operator wrote
-% "at least a ~90 deg C difference"); IFrun037 repeated it with the
-% crucible upside down (top crayon "relatively unmelted", bottom "most
-% melted"; peak 1112.0 C). Melted specimens, with the peak logged reading
-% of each run: IFrun018 (Ni4N5_011, 1311.0 C, "two corners ... melted"),
-% IFrun034 (Ni4N5_024, 1373.1 C, setpoint 1400 never reached, crucible
-% half gone), IFrun038 (Ni4N5_025, 1310.9 C, open crucible, specimen
-% "pushed off to the edge"), IFrun080 (Ni200_017, 1349.9 C, "Some
-% surface/edge melting"), IFrun084 (Ni4N5_086, 1313.3 C, defocused). Bounds:
-% eutectic 1329 C (Yamada et al. 2001, Crossref-checked) minus the peak
-% reading gives 18.0, 18.1, 15.7 C for IFrun018/038/084; pure Ni 1455 C
-% (NIST-JANAF Ni table: crystal-liquid 1728 K) gives 144, 82, 144, 142 C,
-% and the Ni200 solidus 1435 C (Special Metals SMC-061) gives 85 C for
-% IFrun080. No melting recorded: IFrun081 (1325 C, 20 h), IFrun082 and
-% IFrun083 (1300 C, 19-20 h); IFrun020 (1250 C) and IFrun054 (1200 C) say
-% the specimens did not melt. IFrun071 (1350 C) and IFrun072 (1400 C) have
-% no surviving notes. Details: SI Sec. SII.A (an itemized list, so the SI
-% table numbers referenced elsewhere do not shift).
+roughly 90\,\celsius{} above the reading. Nickel specimens melted, wholly
+or only at corners or edges, in eight logged anneals whose readings peaked
+between 1214 and 1373\,\celsius. Pure nickel melts at
+1455\,\celsius~\cite{chase1998nistjanafthermochemicaltables}, but nickel
+that has taken up carbon melts at the nickel--carbon eutectic,
+1329\,\celsius~\cite{yamada2001hightemperaturefixedpoints}. The nickel
+specimens were generally held between alumina plates inside the graphite
+crucible, but the notes record no alumina in the earliest runs and do not
+record the support for every run. Even if carbon had reached them, the
+four specimens that melted at peak readings of 1214 to 1313\,\celsius{}
+were at least 15 to 115\,\celsius{} hotter than the reading. Other
+specimens did not melt in 1\,h at a reading of 1400\,\celsius{} or 12\,h
+at 1350\,\celsius, so the difference depends on the crucible, the specimen
+support, and the viewing geometry, all of which changed between runs. The
+supplementary material lists these runs (Table~S7) and discusses what each
+bounds. Beyond these rough checks, the readings were not compared with a
+thermocouple or a calibrated fixed point, so all temperatures reported
+here are pyrometer-indicated values.
+% Melting and indicator evidence (R1.2, R2.1, A4; PR #21, 2026-12-31,
+% corrected the same day from the full run log in the laboratory's Box
+% data_log folder, which holds the notes of IFrun010-033, 041-053 and
+% 061-072 that main lacks). Melted (peak logged reading): IFrun014
+% 1214.0 C (no alumina recorded; lid viewed), IFrun018 1311.0, IFrun025
+% 1361.2 (corner), IFrun026 1368.5 (two alumina plates), IFrun034 1373.1,
+% IFrun038 1310.9, IFrun080 1349.9 (Ni200, surface/edge), IFrun084 1313.3.
+% Also IFrun023 1362.8 (melting or sagging, "not completely clear"),
+% IFrun032 (overshoot to 1458.6), Ni4N5_029 (IFrun044 notes; no reading).
+% Bounds with carbon (1329 C minus peak, rounded down): 115, 18, 18, 15 C
+% for IFrun014/018/038/084. Not melted: IFrun031 (1400 C, 1 h, alumina
+% plates, inverted crucible) and IFrun067 (1350 C, 12 h). The 2019-2020
+% "five specimens" sentence counted only the runs whose notes are on main.
+% Alumina in the stack: first recorded in IFrun019; IFrun026, 054, 055,
+% 057, 058, 071, 072 record plates; IFrun055 records that Ni4N5_040
+% (IFrun052) touched the graphite. Details: SI Sec. SII.A and Table S7
+% (melting_evidence/ in review-round-1).
 % No independent temperature check (R. Guymon, PR #21, 2026-12-16): the
 % furnace has been disassembled and its parts reused, so the revision takes
 % Reviewer 2's stated alternative -- "pyrometer-indicated" throughout plus
@@ -998,7 +997,7 @@ runs and their outcomes.
 
 Reaching this temperature range required only
 minor modifications to the sample assembly
-(Fig.~\ref{fig:ysz-stack}). Direct contact between graphite and alumina was eliminated because alumina is not inert
+(Fig.~\ref{fig:ysz-stack}). In this ceramic assembly, direct contact between graphite and alumina was eliminated because alumina is not inert
 to carbon at these temperatures. Under vacuum or low oxygen potential,
 carbon carbothermally reduces alumina at the interface. This evolves
 carbon monoxide and forms aluminum carbides and oxycarbides that degrade
@@ -1149,10 +1148,53 @@ The authors have no conflicts to disclose. \todo{confirm with all authors.}
 Ethics approval not required. This work did not involve human or animal
 subjects.
 
+\subsection*{Use of AI Tools}
+
+\todo{S.~Baird: approve, edit, or remove. AIP asks for this description
+in the Methods; this manuscript has no Methods section, so it sits here
+unless you prefer the end of Sec.~IV. State which results a person
+checked, and add the model versions for the submitted version's analyses
+(their run logs have expired).}
+Parts of the data analysis were carried out by an AI agent, Claude Opus
+5.5 (model \texttt{claude-opus-5-5}; Anthropic), run through Claude Code
+(versions 2.1.337 and 2.1.345) in GitHub Actions under the authors'
+direction. For the revised manuscript, the agent wrote and ran the Python
+scripts that compute the EBSD indexing statistics from the raw
+orientation-map files (Sec.~V; Table~S2 of the supplementary material),
+the soak statistics, command drift, and operating-curve fit from the run
+logs (Sec.~IV; Figs.~S4--S7 and Table~S4), the uncertainty budget
+(Table~S1), the pyrometer working distance from photographs (Sec.~II), and
+the YSZ grain-size statistics, including the placement of segmentation
+markers and boundary corrections (Sec.~V\,A; Fig.~S11). It also extracted
+the melting observations from the run notes (Sec.~IV; Table~S7) and
+compiled the commercial prices from public sources (Table~S6). We used the
+agent to make these analyses faster and reproducible from the raw files.
+The scripts, inputs, and outputs are in the data repository. The figure
+scripts and statistics of the originally submitted version were first
+written with AI coding agents (GitHub Copilot coding agent and Claude). No
+AI tool was used to generate or alter the images shown; the micrographs
+and orientation maps are the recorded originals, and Fig.~S11 overlays the
+traced boundaries on them.
+% AI disclosure (S. Baird's request, PR #21, 2026-12-31, item 5; AIP AI
+% policy: disclose AI use that could affect findings, e.g. "analysis of
+% content, data, or images", with the tool's name, version and
+% manufacturer, its purpose, and the reason, in the Methods). Model and
+% versions from the run records: the "system init" message of every
+% round-1 run log reports "model": "claude-opus-5-5" (runs 48817198468,
+% 49001543477, 49862188575, 49868067858, 49875958762, 52588256417,
+% 52642971715, 52812934073, 52870795590, 52970485311), with Claude Code
+% v2.1.337 (2026-12-11) and v2.1.345 (later runs). Logs of the June-August
+% 2026 runs behind the submitted version return HTTP 410 (expired); their
+% commits name GitHub Copilot's coding agent (copilot-swe-agent, June 2026)
+% and Claude ("Claude Fable 5" in commit trailers, July-August 2026), which
+% is not a run record. Inventory: paper/review-round-1/ai_disclosure/.
+
 \subsection*{Author Contributions}
 
-\todo{confirm CRediT roles} --- provisional: \textbf{Sterling G. Baird:}
+\todo{confirm CRediT roles (provisional)}\textbf{Sterling G. Baird:}
 Conceptualization, Software, Investigation, Writing -- original draft.
+% PR #21 (2026-12-31): "--- provisional:" moved inside the \todo; it printed
+% in the submission PDF ("Author Contributions ... - provisional: ...").
 % CRediT mapping of stated contributions: "YSZ grain growth data" ->
 % Investigation, Data curation; "procedure" -> Methodology; "photos" ->
 % Visualization; "editing" -> Writing - review & editing; O. Johnson (last
