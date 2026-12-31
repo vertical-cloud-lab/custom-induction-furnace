@@ -381,8 +381,8 @@ In
 this build, the data-acquisition (DAQ) device's 0--5\,V analog output
 drives a voltage-to-current loop conditioner, and the conditioner's
 4--20\,mA output drives the generator's power-setpoint input. For the
-nickel anneals, the DAQ instead supplied the earlier generator's 0 to
-5\,mA command current. The
+nickel anneals, the DAQ instead supplied a command current, in
+milliamperes, to the earlier generator's remote power-control input. The
 pyrometer's analog output returns to a DAQ input, which closes the PID loop.
 Below the pyrometer's 800\,\celsius{} detection floor, the VI
 ramps open-loop. Once the pyrometer returns a valid reading, the
@@ -456,12 +456,14 @@ anneal small specimens.
 
 A generator can host the retrofit if it meets five conditions. It must
 accept an analog power setpoint (0--5\,V or 4--20\,mA on the 6\,kW unit,
-0--5\,mA on the earlier generator), with output power that rises
-monotonically with the command. It must deliver enough RF power
+a milliampere-level current on the earlier generator), with output power
+that rises monotonically with the command. It must deliver enough RF power
 for the intended charge.
 % Author correction (S. Baird, PR #21, 2026-12-29): the nickel anneals ran on
-% the earlier generator, whose command was 0-5 mA, so the requirement names
-% both inputs.
+% the earlier generator, whose command was a current in mA, so the
+% requirement names both inputs. Its full-scale value (5 mA per the SOP,
+% possibly 20 mA per the IFrun069 notes) is not settled (PR #21,
+% 2026-12-31), so no range is given for it.
 With the 6\,kW generator used here, the two-block
 tantalum stack reached a pyrometer-indicated 2344\,\celsius{} at 33\,\% of
 full-scale command (Fig.~S9 of the supplementary material). Its heating head
@@ -590,18 +592,35 @@ provides links to raw run logs for specific samples.
 Four early anneals spanning 1200 to 1400\,\celsius{} were run with one
 fixed configuration of Ni (4N5) specimen, quartz tube, graphite crucible,
 and optics. Across these anneals, the soak-mean pyrometer temperature
-follows the soak-mean power command, a current on the earlier generator's
-0 to 5\,mA command scale, monotonically and approximately linearly. Over
-0.44 to 0.74\,mA (9 to 15\,\% of full scale), the relation is
+follows the soak-mean power command, a current in milliamperes sent to the
+earlier generator, monotonically and approximately linearly. Over
+0.44 to 0.74\,mA, the relation is
 $T = (931 \pm 24) + (632 \pm 42)\,I_{\mathrm{P}}$, with $T$ in \celsius,
 $I_{\mathrm{P}}$ the power command in mA, standard errors on the
 coefficients, and $R^2 = 0.991$ (Fig.~S4 of the supplementary material).
 The residuals reach 9.5\,\celsius. With only four points, the 95\,\%
 prediction interval is about $\pm 50$\,\celsius, and two of the points come
-from short soaks of 1\,h and 10\,min. The relation is therefore an
+from short soaks, of about 7\,min at 1300\,\celsius{} and 10\,min at
+1400\,\celsius. The 1300\,\celsius{} specimen melted a few minutes into
+its soak (see below). Without that point, the fit is nearly unchanged,
+$T = 931 + 631\,I_{\mathrm{P}}$. The relation is therefore an
 operating curve for choosing open-loop commands in that range and
 configuration. It is not a temperature calibration, and the closed-loop
 control does not depend on it.
+% IFrun038 soak (PR #21, 2026-12-31): the raw log holds readings at or above
+% 1285 C only from 03:43:53 to 03:51:07 on 22 Jan 2020 (7.2 min); the
+% command then ramps down. The notes: "Sample melted sometime during the
+% soak temperature of 1300 C. Maybe a few minutes after it reached it".
+% The submitted "1 h" came from the file name (..._1300C_1h). Three-point
+% refit without IFrun038: T = 931.2 + 631.4 I (SE 33 and 58), R^2 = 0.992,
+% residuals -8.6, +10.2, -1.6 C; IFrun038 itself sits +2.2 C off the
+% four-point line. Full scale (PR #21, 2026-12-31): the percent-of-full-scale
+% figures were dropped for the nickel anneals. The SOP of 1 Sep 2020 gives
+% 0-5 mA as "off" to "full power", but the IFrun069 notes (March 2020)
+% say "changed the max current to 10 mA instead of 5 mA. I belive 20 mA is
+% considered full power"; the DAQ output module (NI 9265) spans 0-20 mA,
+% no logged run exceeds 4.47 mA, and the VIs cannot be read here, so the
+% full-scale current is not settled.
 
 The power needed to hold a given temperature depends strongly on the
 configuration. The four early anneals carry no gas-flow record. All of the
@@ -701,12 +720,52 @@ reflection losses at the two wavelengths differ by only 0.13\,\%, a shift
 of less than 5\,\celsius, but a nongray deposit such as sublimed carbon
 would add to it. Third, the pyrometer views the alumina cover disc or the
 tantalum susceptor rather than the specimen, and the temperature difference
-between that surface and the specimen was not measured. For an
+between that surface and the specimen was not measured directly. For an
 emissivity-ratio uncertainty of $\pm 1$\,\%, the first two terms combine to
 about $\pm 16$\,\celsius{} at 1200\,\celsius{} and $\pm 38$\,\celsius{} at
-2500\,\celsius. No independent check against a thermocouple or a fixed
-point was made, so all temperatures reported here are
-pyrometer-indicated values.
+2500\,\celsius.
+
+The run notes show that the specimen can be hotter than the reading by
+more than this. In an early test, temperature-indicating crayon rated to
+melt at 1204\,\celsius{} melted inside the crucible while the pyrometer
+read at most 1115\,\celsius{} on the lid, so the interior ran at least
+roughly 90\,\celsius{} above the reading. Five nickel specimens melted in
+anneals whose readings peaked at 1311 to 1373\,\celsius, among them the
+1300\,\celsius{} point of the operating curve and the 40\,h soak. Pure
+nickel melts at 1455\,\celsius~\cite{chase1998nistjanafthermochemicaltables},
+and nickel in contact with graphite melts at the nickel--carbon eutectic,
+1329\,\celsius~\cite{yamada2001hightemperaturefixedpoints}. The notes do
+not say whether these specimens touched graphite. If they did, the three
+whose readings stayed below 1329\,\celsius{} were at least 16 to
+18\,\celsius{} hotter than the highest reading of their runs. If they did
+not, all five were at least 82 to 144\,\celsius{} hotter. No melting was
+recorded in three other soaks of about 20\,h at 1300 and 1325\,\celsius,
+and the crucible, specimen support, and viewing geometry changed between
+runs, so the size of the difference depends on the configuration.
+Beyond these rough checks, which the supplementary material details, the
+readings were not compared with a thermocouple or a calibrated fixed
+point, so all temperatures reported here are pyrometer-indicated values.
+% Melting and indicator evidence (R1.2, R2.1, A4; PR #21, 2026-12-31). Run
+% notes on main (docs/data_log/): IFrun036 (21 Jan 2020; crayon "designed
+% to melt at 1204 deg C" melted above, between, and below the alumina
+% plates; lid reading peaked at 1114.8 C, so >= 89 C; the operator wrote
+% "at least a ~90 deg C difference"); IFrun037 repeated it with the
+% crucible upside down (top crayon "relatively unmelted", bottom "most
+% melted"; peak 1112.0 C). Melted specimens, with the peak logged reading
+% of each run: IFrun018 (Ni4N5_011, 1311.0 C, "two corners ... melted"),
+% IFrun034 (Ni4N5_024, 1373.1 C, setpoint 1400 never reached, crucible
+% half gone), IFrun038 (Ni4N5_025, 1310.9 C, open crucible, specimen
+% "pushed off to the edge"), IFrun080 (Ni200_017, 1349.9 C, "Some
+% surface/edge melting"), IFrun084 (Ni4N5_086, 1313.3 C, defocused). Bounds:
+% eutectic 1329 C (Yamada et al. 2001, Crossref-checked) minus the peak
+% reading gives 18.0, 18.1, 15.7 C for IFrun018/038/084; pure Ni 1455 C
+% (NIST-JANAF Ni table: crystal-liquid 1728 K) gives 144, 82, 144, 142 C,
+% and the Ni200 solidus 1435 C (Special Metals SMC-061) gives 85 C for
+% IFrun080. No melting recorded: IFrun081 (1325 C, 20 h), IFrun082 and
+% IFrun083 (1300 C, 19-20 h); IFrun020 (1250 C) and IFrun054 (1200 C) say
+% the specimens did not melt. IFrun071 (1350 C) and IFrun072 (1400 C) have
+% no surviving notes. Details: SI Sec. SII.A (an itemized list, so the SI
+% table numbers referenced elsewhere do not shift).
 % No independent temperature check (R. Guymon, PR #21, 2026-12-16): the
 % furnace has been disassembled and its parts reused, so the revision takes
 % Reviewer 2's stated alternative -- "pyrometer-indicated" throughout plus

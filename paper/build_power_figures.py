@@ -2,14 +2,20 @@
 """Rebuild the power-command figures (SI Figs. S4 and S5) in milliamperes.
 
 The nickel anneals ran on the earlier 10 kW vacuum-tube generator, whose
-power command is a current from 0 to 5 mA ("off" to "full power"; SOP of
-1 Sep 2020, paper/extracted-context/SOP_induction_200901.md on main). The
-LabVIEW VI logged it in a column headed ``Power Control (mA)``, and the
-front panel of 18 Feb 2020 (frontPanel_200219.PNG, repository root) gives
-the ramp setpoints in mA. The logged values are therefore milliamperes:
-0.44-0.74 mA during the operating-curve soaks and about 1.6 mA during the
-representative IFrun079 soak. Percent of full scale is the same as in the
-earlier volt labels (5 mA here, 5 V there), so only the unit labels change.
+power command is a current in mA (SOP of 1 Sep 2020,
+paper/extracted-context/SOP_induction_200901.md on main). The LabVIEW VI
+logged it in a column headed ``Power Control (mA)``, and the front panel of
+18 Feb 2020 (frontPanel_200219.PNG, repository root) gives the ramp
+setpoints in mA. The logged values are therefore milliamperes: 0.44-0.74 mA
+during the operating-curve soaks and about 1.6 mA during the representative
+IFrun079 soak.
+
+Full scale (PR #21, 2026-12-31): the figures no longer give a percent of full
+scale. The SOP calls 5 mA "full power", but the IFrun069 notes (March 2020)
+say "changed the max current to 10 mA instead of 5 mA. I belive 20 mA is
+considered full power". The NI 9265 output module spans 0-20 mA and no logged
+run exceeds 4.47 mA, so the full-scale current is not settled. Only the mA
+values are shown.
 
 History: build_power_figures_volts.py (PR #12, 2026-07-24) relabeled the
 axis in volts on the 0-5 V scale of the later 6 kW build's DAQ. S. Baird
@@ -61,7 +67,6 @@ LONG_SOAK = [
     "IFrun080_Ni200_017_1325C_40h",
 ]
 BAND = 15.0  # +/- deg C deadband used to define the soak window
-FULL_SCALE_MA = 5.0  # vacuum-tube generator command full scale (mA)
 
 
 def load_trace(stem: str):
@@ -120,17 +125,6 @@ def linregress(xs, ys):
     return slope, intercept, 1 - ss_res / ss_tot
 
 
-def add_percent_axis(ax):
-    sec = ax.secondary_xaxis(
-        "top",
-        functions=(lambda v: v / FULL_SCALE_MA * 100.0,
-                   lambda p: p / 100.0 * FULL_SCALE_MA),
-    )
-    sec.set_xlabel("Power command (% of full scale)", fontsize=8)
-    sec.tick_params(labelsize=8)
-    return sec
-
-
 def fig_calibration():
     xs, ys, xerr = [], [], []
     for stem in CALIBRATION:
@@ -150,11 +144,10 @@ def fig_calibration():
         ax.annotate(nominal.replace("C", " °C"), (x, y),
                     textcoords="offset points",
                     xytext=(6, -10), fontsize=7, color="#333")
-    ax.set_xlabel("Soak-mean power command (mA, 0–5 mA full scale)")
+    ax.set_xlabel("Soak-mean power command (mA)")
     ax.set_ylabel("Soak-mean pyrometer temperature (°C)")
     ax.set_title("Power-command → temperature (fixed Ni4N5 configuration)",
-                 fontsize=10, pad=28)
-    add_percent_axis(ax)
+                 fontsize=10)
     ax.legend(fontsize=8, loc="upper left")
     ax.grid(alpha=0.3)
     fig.tight_layout()
@@ -193,8 +186,7 @@ def fig_representative():
     plt.close(fig)
     sp_soak = [p[i] for i in idx]
     print(f"representative soak: {mean(st):.1f} +/- {std(st):.1f} C, "
-          f"drift {slope:+.3f} C/h, power {mean(sp_soak):.2f} mA "
-          f"({mean(sp_soak) / FULL_SCALE_MA * 100:.0f}% of full scale)")
+          f"drift {slope:+.3f} C/h, power {mean(sp_soak):.2f} mA")
 
 
 def fig_longsoak():
