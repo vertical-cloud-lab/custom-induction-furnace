@@ -889,3 +889,15 @@ listed so the authors can decide.
 10. **Exported EBSD maps.** The vendor-exported IPF maps of Fig. 4 show far
     fewer unindexed (black) points than the raw files (R1.1). Only the
     caption was changed; the maps themselves are unchanged.
+11. **"— provisional:" in the submitted PDF. Fixed 2026-12-31** (an error).
+    The submitted Author Contributions printed "— provisional:" before the
+    CRediT list, because the marker sat outside the `\todo`. It is now
+    inside the `\todo`, so it prints only in the draft build.
+12. **Table S4, Ni4N5_069.** The row says "log not in parsed set", but the
+    run's log (`IFrun066`) is in the Box `data_log` folder. Unchanged.
+13. **Leads in the Box run notes (unchanged).** `IFrun061` says "I may have
+    melted the samples"; `IFrun082` was set up "to try to prevent too much
+    surface melting", which hints that `IFrun081` surface-melted; the top
+    folder of the Box share holds `pyrometer_holder.form` and
+    `pyrometer_holder_v2.form` (Formlabs print files, which may record the
+    resin asked about in A10).
