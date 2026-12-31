@@ -50,8 +50,10 @@ Ordered by how much they affect the response.
    Reviewer 1's main remarks and A4, A13, and A16 also ask for that
    uncertainty estimate. It is built from the pyrometer manual, so it needs
    no new data. Added 2026-12-31 (S. Baird's request): the rough checks in
-   the run notes, a temperature-indicating crayon test and five nickel
-   specimens that melted at readings below their melting temperatures.
+   the run notes, a temperature-indicating crayon test and nickel
+   specimens that melted, in eight logged anneals, at readings below their
+   melting temperatures (corrected 2026-12-31 from the full run log on Box;
+   the first draft said five).
    They show that the specimen can be hotter than the reading by more than
    the ±16 °C budget term (Sec. IV; SI Sec. SII.A). The sentence that no
    independent check was made now says that, beyond these rough checks, the
@@ -208,9 +210,15 @@ Ordered by how much they affect the response.
 8. **Data deposit (Partly done; A21).** Reviewer 1 asks that the archive
    contain a tagged software version, wiring diagrams, interlock logic,
    calibration data, raw EBSD files, licenses, and a build/run guide. The
-   raw `.ang`/`.osc` EBSD scans and most SEM data are only on Box; the
-   current branch carries no license file (the SI's licensing sentence was
-   removed on 2026-08-12). A new tagged Zenodo version is needed.
+   raw `.ang`/`.osc` EBSD scans and most SEM data are only on Box. The
+   repository does carry a license file: `LICENSE` at its root (MIT,
+   "Copyright (c) 2026 Vertical Cloud Lab @ BYU", on this branch and on
+   `main`; corrected 2026-12-31, the earlier draft said there was none).
+   The SI does not name a license (its licensing sentence was removed on
+   2026-08-12), and the authors should decide whether MIT also covers the
+   design files and data or whether those need a separate license. A new
+   tagged Zenodo version is needed; the files to deposit are listed in
+   [`journal_requirements.md`](journal_requirements.md).
 9. **Length.** The added material lengthens the main text by about one
    and a half pages (the compiled PDF goes from 8 to 10 pages including
    references; page 10 holds only references, and the answers of
@@ -427,17 +435,23 @@ high), the clean-window transmittance term (0.13 %, under 5 °C), and the
 terms we could not quantify (nongray window deposits; viewed surface vs.
 specimen). The operator's run notes also show that the specimen can be
 hotter than the reading by more than the ±16 °C of the budget, and we now
-say so (Sec. IV; SI Sec. SII.A). In an early test, temperature-indicating
-crayon rated to melt at 1204 °C melted inside the crucible while the
-pyrometer read at most 1115 °C on the lid. Five nickel specimens melted in
-anneals whose readings peaked at 1311–1373 °C, below the melting point of
-nickel (1455 °C) and, for three of them, below the nickel–carbon eutectic
-(1329 °C). The notes do not say whether these specimens touched the
-graphite, so they were at least 16–18 °C hotter than the highest reading
-if they did, and at least 82–144 °C hotter if they did not. No melting was
-recorded in three other soaks of about 20 h at 1300 and 1325 °C, and the
-configuration changed between these runs, so the size of the difference
-depends on the configuration. Beyond these rough checks, a check against a
+say so (Sec. IV; SI Sec. SII.A and new Table S7). In an early test,
+temperature-indicating crayon rated to melt at 1204 °C melted inside the
+crucible while the pyrometer read at most 1115 °C on the lid. Nickel
+specimens melted, wholly or only at corners or edges, in eight logged
+anneals whose readings peaked at 1214–1373 °C, below the melting point of
+nickel (1455 °C). The specimens were generally held between alumina plates
+inside the graphite crucible, but the notes record no alumina in the
+earliest runs and do not record the support for every run, so carbon from
+the graphite may have reached some of them, and nickel that has taken up
+carbon melts at the nickel–carbon eutectic (1329 °C). Even so, the four
+specimens that melted at peak readings of 1214–1313 °C were at least
+15–115 °C hotter than the reading; if no carbon reached them, all eight
+were at least 81–241 °C hotter. Other specimens did not melt in 1 h at
+readings of 1350 and 1400 °C, so in that configuration the specimen ran
+at most about 45 °C above the reading. The crucible, the specimen support,
+and the viewing geometry changed between runs, so the size of the
+difference depends on the configuration. Beyond these rough checks, a check against a
 thermocouple or a calibrated fixed point is no longer feasible, because
 the furnace has since been disassembled and its components reused; we
 therefore report every furnace temperature as pyrometer-indicated, with
@@ -452,8 +466,10 @@ temperature measured in the furnace (abstract, Secs. II, IV, and V, the
 Fig. 5–7 captions, the Conclusions, and the SI text, captions, and tables).
 
 **Status.** Done, without an independent check (settled, action item 1).
-The melting and crayon bounds use the notes of `IFrun018`, `IFrun034`,
-`IFrun036`–`IFrun038`, `IFrun080`, and `IFrun084`, and the raw logs; the
+The melting and crayon bounds use the run notes and raw logs of the full
+run log in the laboratory's Box `data_log` folder (fetched 2026-12-31: 68
+notes and 38 logs, including runs and notes that `main` lacks), tabulated
+in SI Table S7 and [`melting_evidence/`](melting_evidence/); the
 melting temperatures are checked against NIST-JANAF (nickel, 1728 K),
 Special Metals (Ni200, 1435–1446 °C), and Yamada et al. 2001 (Ni–C
 eutectic, 1329 °C, not the 1326 °C first quoted). The K and t90 settings were not recorded (now stated in SI Sec. SII.A); the
@@ -467,8 +483,10 @@ longer exist, so we analyzed the two optical micrographs in the laboratory
 record: the specimen of Fig. 7, annealed for 45 min at a
 pyrometer-indicated 2500 °C, and a specimen annealed for 24 h at a
 pyrometer-indicated 2000 °C. In each image we traced the grain boundaries
-(marker-controlled watershed segmentation, checked against the micrograph
-and corrected by hand) and computed the equivalent-circle diameter (ECD)
+(marker-controlled watershed segmentation; the markers and corrections
+were entered individually by the AI agent named in the manuscript's
+statement on AI use, and SI Fig. S11 overlays the traced boundaries on the
+micrographs) and computed the equivalent-circle diameter (ECD)
 of every grain lying wholly inside the field. After 45 min at 2500 °C,
 160 grains have a mean ECD of 52.6 ± 28.5 µm (mean ± standard deviation;
 95 % confidence interval of the mean 48.3–57.2 µm; median 45.0 µm). After
@@ -549,7 +567,7 @@ item 5).
 | A1 | Benchmark vs. commercial furnaces (cost, temperature, chamber size, ramp rate, atmosphere) | Sec. II now states the system's own specifications: specimen size (up to about 14 mm across in the graphite crucible); pyrometer-indicated temperature range (1400–1500 °C for metals, 2500 °C with the ceramic assembly); logged 10–90 % rise times (9–56 min, set by the programmed ramp); and atmosphere (high vacuum or flowing argon). It also summarizes the cost comparison in ratios. SI Table S6 sets the build's cost and specifications beside ten commercial vacuum induction furnaces (price, maximum temperature, vacuum, capacity, and temperature control). Ramp rates are not given by the commercial sources. See R1.4. | Done |
 | A2 | Define minimum interface requirements and operating limits | New Sec. II paragraph: five requirements (monotonic 0–5 V or 4–20 mA setpoint; enough RF power, with the 6 kW data point of 2344 °C at 33 % command for the two-block Ta stack; a liquid-cooled head for the chamber-sized coil; isolation of the control input; independent RF-off protection) and what must be re-established when porting. With the generator correction, the abstract and Sec. I also say that the nickel anneals ran on an earlier 10 kW vacuum-tube generator and that the retrofit then moved to the 6 kW unit, which is the case for portability that A2 asks about. | Done |
 | A3 | Quantify preparation-free EBSD | See R1.1. Statistics added; polished control declined for now (action item 2); optional before/after maps drafted. | Done (polished control declined) |
-| A4 | Uncertainty budget and independent calibration | See R1.2. Uncertainty budget added. Rough lower bounds from the run notes (a crayon test and five melted specimens) show that the specimen can be hotter than the reading by more than the budget; Sec. IV and SI Sec. SII.A. No thermocouple or fixed-point calibration (furnace disassembled; action item 1). | Done (no independent check) |
+| A4 | Uncertainty budget and independent calibration | See R1.2. Uncertainty budget added. Rough lower bounds from the run notes (a crayon test and specimens that melted in eight logged anneals; SI Table S7) show that the specimen can be hotter than the reading by more than the budget; Sec. IV and SI Sec. SII.A. No thermocouple or fixed-point calibration (furnace disassembled; action item 1). | Done (no independent check) |
 | A5 | Overall assessment (five principal revisions) | Items 1–4 above; item 5 (safety, calibration, gas purity, interlocks) under A6–A10. | — |
 | A6 | Pressure: where measured, gauge type and range, base pressure, pump-down, hot assembly | Sec. II: combined Pirani/inverted-magnetron wide-range gauge, rated 100 to 1e-9 mbar. Location: in the nickel anneals, on the cross above the quartz tube (S. Baird, 2026-12-30, and the 20 May 2020 photographs); in the later layout of Fig. 1, below the hot zone, on the pump side; in neither position does it read the gas around the specimen. This revision's earlier "between the bellows and the turbopump inlet" was removed, because Fig. 1 and SI Fig. S3(a) don't show it; the exact later position is a `\todo`. The 1e-6 to 1e-8 Torr figure is that gauge's reading. Cold vs. hot base pressure and pump-down time are `\todo`; the run notes answer both (action item 7). | Partly done (approve logged values; confirm the later-layout gauge position) |
 | A7 | Chamber pressure during flow, gas purity, purifier, MFC accuracy, exhaust, O2/H2O | Sec. II: logged flow stayed within 0.12 SCCM of 20 SCCM over the soaks; MFC range 0–20 SCCM (label photo, `docs/MFC/specs.jpg` on `main`) and rated accuracy 1 % of full scale (Sierra SmartTrak 100L manual). New, from S. Baird (2026-12-29) and the run notes: the flows are as indicated; the label gives an air calibration and the gas selected on the controller was not recorded, so if it was left on air the true argon flow was 1.4 times the indicated value (the manual's argon K-factor 1.398, App. F); argon of high purity (about 99.99 %); during the flow anneals both pumps were off and the argon left through them to the room's exhaust canopy, so the chamber sat near atmospheric pressure (`IFrun073`: "atmospheric pressure runs"; `IFrun060`: exhaust tubing on the roughing pump), which was not logged; O2/H2O not measured. The purifier is left out, as S. Baird asked; the supplier is not given. | Done |
@@ -610,9 +628,11 @@ contamination cancels in ratio mode, but a nongray deposit such as
 sublimed graphite would not, and we state this as an unquantified term.
 The spectral-emissivity ratio is the dominant term, and the new uncertainty
 budget (SI Table S1) gives its effect. The run notes provide rough checks:
-a temperature-indicating crayon and five nickel specimens melted at
-readings below their melting temperatures, by at least about 90 °C in the
-crayon test. The specimen can therefore be hotter than the reading by more
+a temperature-indicating crayon melted at a reading at least about 90 °C
+below its rating, and nickel specimens melted in eight logged anneals at
+readings below the melting point of nickel, four of them by at least
+15–115 °C even if carbon from the graphite lowered their melting point
+(SI Table S7). The specimen can therefore be hotter than the reading by more
 than the budget's ±16 °C, and Sec. IV and SI Sec. SII.A now say so and give
 the bounds. A validation against a thermocouple or a calibrated fixed point
 is no longer feasible: the furnace has since been disassembled and its
@@ -764,7 +784,7 @@ to `IFrun081` and `IFrun084`, and it is no longer offered as a cause of the
 | Operating-curve fit | T = (931 ± 24) + (632 ± 42) I_P, I_P in mA (SE), R² = 0.991, residual SD 9.7 °C, residuals −9.2/+9.5/+2.2/−2.6 °C, 95 % PI ±46–57 °C. Without `IFrun038`: T = (931 ± 33) + (631 ± 58) I_P, R² = 0.992, residuals −8.6/+10.2/−1.6 °C, residual SD 13.4 °C (1 dof) | Soak means of `IFrun039`, `IFrun040`, `IFrun038`, `IFrun032` (processed CSVs on `main`, soak window ±15 °C after first reach, as in `paper/build_validation_figures.py` on `main`) |
 | Operating-curve soak times | `IFrun038` 7.2 min at 1300 °C (readings ≥ 1285 °C from 03:43:53 to 03:51:07, 22 Jan 2020), file name 1 h; `IFrun040` 5.0 h at 1250 °C after about 1.4 h at 1200 °C, file name 6 h; `IFrun032` about 11 min (10 min nominal) | raw logs on `main`; [`soak_statistics/soak_stats.json`](soak_statistics/soak_stats.json) |
 | Crayon test | `IFrun036` (21 Jan 2020): crayon rated 1204 °C above, between, and below the alumina plates, melted at all three positions; pyrometer focused on the bottom of a blind hole in the lid; reading held at 1100 °C for 6 min, peak 1114.8 °C. `IFrun037`: repeat, crucible inverted, peak 1112.0 °C, bottom and middle melted, top largely unmelted | run notes and raw logs, `docs/data_log/IFrun021-040/` on `main` |
-| Melted specimens (peak reading) | `IFrun018` 1311.0 °C (11 Jan 2020); `IFrun034` 1373.1 °C (setpoint 1400 °C not reached); `IFrun038` 1310.9 °C; `IFrun080` 1302–1350 °C over the 40 h soak (Ni200); `IFrun084` 1313.3 °C. No melting recorded: `IFrun020` (1250 °C), `IFrun054` (1200 °C), `IFrun081` (1325 °C, Ni200), `IFrun082` and `IFrun083` (1300 °C); no notes for `IFrun071` and `IFrun072` | run notes and raw logs on `main` |
+| Melted specimens (peak reading) | Melted, wholly or at corners or edges (eight logged anneals): `IFrun014` 1214.0 °C (no alumina recorded), `IFrun018` 1311.0 °C (no alumina recorded), `IFrun025` 1361.2 °C, `IFrun026` 1368.5 °C (two alumina plates and powder; two pellets), `IFrun034` 1373.1 °C (crucible failed; support not recorded), `IFrun038` 1310.9 °C, `IFrun080` 1349.9 °C (40 h), `IFrun084` 1313.3 °C. Unclear: `IFrun023` 1362.8 °C ("melting or sagging"). Melted without a bound: `IFrun032` (reading overshot to 1458.6 °C), Ni4N5_029 (`IFrun044` notes; high command set by mistake, no logged reading). Did not melt: `IFrun030` (1 h, peak 1357.5 °C, "didn't exactly melt"), `IFrun031` (1 h, peak 1410.1 °C; at most 45 °C above the reading). No melting recorded: `IFrun067` (12 h, peak 1358.8 °C), `IFrun066`, `IFrun070`, `IFrun081`–`IFrun083`. Outcome not recorded: `IFrun071`, `IFrun072` (their notes exist and mention alumina plates; corrected 2026-12-31, the first draft said there were no notes). Contact: `IFrun055` notes say Ni4N5_040 (`IFrun052`) touched the graphite. | full run log (notes and logs) in the laboratory's Box `data_log` folder, fetched 2026-12-31; [`melting_evidence/melting_runs.json`](melting_evidence/melting_runs.json) (peaks, from [`melting_evidence/melting_runs.py`](melting_evidence/melting_runs.py)); SI Table S7 |
 | Melting temperatures | Ni 1455 °C (1728 K); Ni200 1435–1446 °C; Ni–C eutectic 1329 °C | NIST-JANAF table Ni-001 (Chase 1998); Special Metals, Nickel 200 & 201, SMC-061 (2006); Yamada et al., Metrologia 38, 213–219 (2001), doi:10.1088/0026-1394/38/3/3 (Crossref record) |
 | Repeatability | 1201.2 ± 1.3 °C (sample SD of 8 soak means), range 1199.8–1204.2 °C, SE 0.5 °C, pooled within-run SD 3.1 °C | `IFrun052`, `IFrun054`–`IFrun060` |
 | Commands under flow | 1.55–1.71 mA at 1200 °C; 1.01 (`IFrun082`), 1.13 (`IFrun083`), 1.61 (`IFrun079`) mA at 1300 °C; 2.04 mA at 1400 °C (`IFrun072`) | same |
