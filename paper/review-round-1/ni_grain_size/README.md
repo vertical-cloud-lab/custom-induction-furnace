@@ -7,12 +7,16 @@ specimens from the raw TSL/EDAX OIM `.ang` files listed in
 [`../ebsd_quality/ebsd_metrics.json`](../ebsd_quality/ebsd_metrics.json)
 (plus `200423_Ni4N5_069/Scan3.ang`, the Fig. 4(b) map identified in
 [`../ebsd_quality/fig4b_source/`](../ebsd_quality/fig4b_source/README.md)).
-The results go into SI Sec. SIX (Table S8, Fig. S12).
+The results go into SI Sec. SX (Table S8, Fig. S13).
 
 **Who did it.** An AI agent (Claude Code, `claude-opus-5-5`, run
 53047734717, 31 Dec 2026) wrote the scripts, chose the settings below, ran
 them, and inspected every grain map in `figures/` before using its numbers.
 No person retraced or checked the grains.
+
+**Both counts kept.** S. Baird decided on 31 Dec 2026 (PR 21, sixth
+request) that Table S8 keeps both ways of counting, with twins counted
+and with Σ3 twins merged.
 
 ## Method ([`scripts/ni_grain_size.py`](scripts/ni_grain_size.py))
 

@@ -131,6 +131,8 @@ Ordered by how much they affect the response.
    the Fig. 6 specimen (Ni4N5_081) contain no whole grain, and no usable
    map of unannealed foil exists, so there are no pre-anneal statistics.
    Sensitivity, caveats and files: [`ni_grain_size/`](ni_grain_size/README.md).
+   **Decided 2026-12-31 (S. Baird, sixth request):** Table S8 keeps both
+   ways of counting, with twins counted and with Σ3 twins merged.
 4. **XRD or Raman phase check of the annealed YSZ (not possible; R2.2).**
    Reviewer 2 says it "would strengthen" the demonstration. The annealed
    induction-furnace specimens, including the 2500 °C one, no longer exist
@@ -726,10 +728,9 @@ is no longer feasible: the furnace has since been disassembled and its
 components reused. Following the reviewer's alternative, the manuscript and the
 supplementary material now label every temperature measured in the furnace
 as pyrometer-indicated and discuss the associated uncertainty (Sec. IV; SI
-Sec. SII.A and Table S1). [Optional: a cross-sectional schematic
-of the optical path, which the reviewer suggested, is not yet drawn; the SI
-text describes the path element by element with the dimensions of
-SI Fig. S1.]
+Sec. SII.A and Table S1). As the reviewer suggests, a cross-sectional
+schematic of the optical path for both sample assemblies is now SI
+Fig. S12 (Sec. SIX).
 
 **Change.** Sec. II temperature paragraph; Sec. IV uncertainty paragraph
 and the new paragraph on the run-note bounds; SI Sec. SII.A and Table S1;
@@ -738,7 +739,9 @@ and the new paragraph on the run-note bounds; SI Sec. SII.A and Table S1;
 **Status.** Done, without an independent validation (settled, action
 item 1). The optical-path schematic the reviewer suggests is now SI
 Fig. S12 (new Sec. SIX), drawn by the AI agent from the elements and
-dimensions in SI Sec. SII.A and Fig. S1 (S. Baird to check it). Aiming method
+dimensions in SI Sec. SII.A and Fig. S1. S. Baird checked it on
+2026-12-31 (sixth request): in the usual nickel setup the pyrometer looked
+down onto an alumina disc on top of the specimen, as drawn. Aiming method
 (S. Baird), working distance (photographs), and the unrecorded K and t90
 are now in Sec. II and SI Sec. SII.A.
 

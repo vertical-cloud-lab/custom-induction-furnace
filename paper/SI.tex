@@ -69,6 +69,10 @@
 \newcommand{\repotree}[2]{\href{https://github.com/vertical-cloud-lab/custom-induction-furnace/tree/main/#1}{\texttt{#2}}}
 
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+% Table S7: two ragged-right X columns sharing the remaining width (hsize
+% factors sum to 2).
+\newcolumntype{Y}{>{\raggedright\arraybackslash\hsize=0.94\hsize}X}
+\newcolumntype{Z}{>{\raggedright\arraybackslash\hsize=1.06\hsize}X}
 % Table S6 layout (R. Guymon, PR #21, 2026-12-16: easier to read, more
 % separation between the systems): a thin gray rule and extra space
 % between entries, an italic header row for each price tier.
@@ -89,7 +93,7 @@ Provo, Utah 84602, USA}
 
 \medskip
 \noindent This document collects the supplementary figures
-(Figs.~S1--S11), the temperature-measurement description and uncertainty
+(Figs.~S1--S13), the temperature-measurement description and uncertainty
 budget (Sec.~\ref{sec:s-pyrometry} and Table~\ref{tab:s-uncertainty}),
 the EBSD indexing statistics of unprepared specimens
 (Sec.~\ref{sec:s-ebsd-stats} and Table~\ref{tab:s-ebsd}),
@@ -98,9 +102,15 @@ the record of the extreme-temperature YSZ runs
 micrographs (Sec.~\ref{sec:s-ysz-grains}), the specimen--thermal-history linkage
 (Table~\ref{tab:linkage}), the itemized bill of materials with per-part
 costs (Table~\ref{tab:bom}), a comparison of the build's total cost with
-commercial vacuum induction furnaces (Table~\ref{tab:s-cost}), and an
+commercial vacuum induction furnaces (Table~\ref{tab:s-cost}), an
 inventory of the openly available design
-files (Sec.~\ref{sec:designfiles}) that support the main text. All
+files (Sec.~\ref{sec:designfiles}), the melting observations in the nickel
+run notes (Table~\ref{tab:s-melting}), a schematic of the pyrometer's
+optical path (Sec.~\ref{sec:s-optical-path}), and the nickel grain-size
+statistics (Sec.~\ref{sec:s-ni-grains} and Table~\ref{tab:s-ni-grains})
+that support the main text.
+% Opening list (PR #21, 2026-12-31, sixth request): it still said
+% Figs. S1-S11 and omitted the sections added after Sec. SVII (an error). All
 temperatures measured in the induction furnace are pyrometer-indicated
 values (Sec.~\ref{sec:s-pyrometry}). The design package, control
 software, analysis scripts, and processed data are openly available at
@@ -265,8 +275,17 @@ emissivity ratio of metals is normally slightly above unity, which makes a
 $K = 1$ reading of a bare metal target, such as the tantalum susceptor,
 read high. For the clean windows, Fresnel reflection losses computed from
 the dispersion of fused silica and sapphire differ between the two channels
-by 0.13\,\%, which lowers the reading by 1.3\dC{} at 1200\dC{} and 4.5\dC{}
-at 2500\dC. A nongray deposit on the windows, such as graphite sublimed
+by 0.13\,\% on the nickel path, through the quartz disc and the sapphire
+lid window, which lowers the reading by 1.3\dC{} at 1200\dC. The ceramic
+path has only the quartz disc, whose losses differ by 0.05\,\%, which
+lowers the reading by 1.6\dC{} at 2500\dC.
+% Window term (PR #21, 2026-12-31, sixth request): the earlier 4.5 C at
+% 2500 C assumed the sapphire window on the ceramic path, which has none
+% (Fig. S12). paper/review-round-1/window_term/window_term.py: tau ratio
+% 0.999521 (fused silica) x 0.999134 (sapphire, o-ray) = 0.998656; shifts
+% -1.277 C at 1200 C and -1.503 C at 1325 C (both windows) and -1.613 C at
+% 2500 C (quartz alone). The combined values exclude this term, so they are
+% unchanged. A nongray deposit on the windows, such as graphite sublimed
 during vacuum-only heating, would add a larger and unquantified shift. The
 temperature difference between the viewed surface and the specimen was not
 measured directly, but the run notes bound it from below in some runs.
@@ -414,7 +433,7 @@ Instrument measurement uncertainty (0.3\,\% of reading + 2\dC{} below
 Instrument repeatability (0.15\,\% of reading + 1\dC) & $\pm 2.8$ & $\pm 3.0$ & $\pm 4.8$ \\
 Emissivity-ratio mismatch, per 1\,\% (manufacturer's table, interpolated) & $\pm 14$ & $\pm 16$ & $\pm 35$ \\
 Emissivity-ratio mismatch, per 1\,\% (Wien estimate) & $\pm 9.5$ & $\pm 11$ & $\pm 34$ \\
-Clean-window transmittance ratio (quartz + sapphire, Fresnel losses) & $-1.3$ & $-1.5$ & $-4.5$ \\
+Clean-window transmittance ratio (Fresnel losses; quartz disc and sapphire window at 1200 and 1325\dC, quartz disc alone at 2500\dC) & $-1.3$ & $-1.5$ & $-1.6$ \\
 \midrule
 Combined, $\pm 1$\,\% emissivity-ratio uncertainty & $\pm 16$ & $\pm 17$ & $\pm 38$ \\
 \midrule
@@ -1376,20 +1395,8 @@ discusses what they bound.
 \begin{landscape}
 \begin{table}[htbp]
 \centering
-\caption{Melting observations in the run notes of the nickel anneals.
-``Set'' is the setpoint, ``Peak'' the highest logged reading, and
-``Near set'' the time from the first to the last reading within 15\dC{}
-of the setpoint, from the raw logs. ``Bound'' is the temperature of the
-melted region minus the peak reading: for melted specimens, the lower
-bound if the specimen had taken up carbon (melting at 1326\dC, the lower
-of the reported nickel--carbon eutectic temperatures) and if it had not
-(1455\dC; 1435\dC{} for Ni200), both assuming that no other contaminant
-lowered the melting point; for specimens that did not melt, an upper bound
-for the whole specimen from the melting point of nickel. Run IDs link to
-the raw logs in the development repository. $^{\dagger}$The run notes, and
-for runs without a link the log too, are not in the development
-repository; they are in the raw-data deposit (Zenodo,
-\href{https://doi.org/10.5281/zenodo.25837268}{10.5281/zenodo.25837268}).}
+\caption{Melting observations in the run notes of the nickel anneals. The
+columns and bounds are defined in the notes below the table.}
 % TO DO (S. Baird; the SI has no \todo macro): publish Zenodo record
 % 10.5281/zenodo.25837268 (reserved DOI of an unpublished draft holding the
 % raw data, including the full data_log folder IFrun001-085) before
@@ -1397,35 +1404,54 @@ repository; they are in the raw-data deposit (Zenodo,
 \label{tab:s-melting}
 \footnotesize
 \setlength{\tabcolsep}{3.5pt}
-\begin{tabular}{lllllL{5.0cm}L{5.4cm}l}
+% Full-width layout (PR #21, 2026-12-31, sixth request): the table ran
+% 36 pt past the bottom margin; the column definitions moved from the
+% caption into footnote-size notes, the two text columns now take all the
+% remaining width, and the year (2020 for every run) left the date column.
+\begin{tabularx}{\linewidth}{lllllYZl}
 \toprule
-Run & Date & Specimen & Set; peak (\dC) & Near set & Crucible and specimen support (notes) & Outcome (notes) & Bound (\dC) \\
+Run & Date & Specimen & Set; peak & Near set & Crucible and specimen support (notes) & Outcome (notes) & Bound \\
 \midrule
 \multicolumn{8}{l}{\emph{Specimens that melted}}\\
-IFrun014$^{\dagger}$ & 7 Jan 2020 & Ni4N5\_009 & ---; 1214.0 & --- & Upright; pyrometer on the lid; no alumina recorded & ``melted inside the graphite crucible'' & $\geq 112$ / $\geq 241$ \\
-\runlog{IFrun001-020/IFrun018_Ni4N5_011.xlsx}{IFrun018} & 11 Jan 2020 & Ni4N5\_011 & 1300; 1311.0 & 82\,min & Inverted, specimen on the graphite lid; no alumina recorded & Two corners melted, on the side of the thicker crucible wall & $\geq 15$ / $\geq 144$ \\
-IFrun025$^{\dagger}$ & 17 Jan 2020 & Ni4N5\_017 & 1350; 1361.2 & 114\,min & Crucible sitting low; specimen in alumina powder & ``A corner of the sample melted'' & --- / $\geq 93$ \\
-IFrun026$^{\dagger}$ & 17 Jan 2020 & Ni4N5\_018 & 1350; 1368.5 & 103\,min & Two alumina plates, powder near the edges & Melted into ``two small pellets in between the alumina plates''; ``evaporated carbon'' on the plates' crucible-facing faces (operator's description) & --- / $\geq 86$ \\
-\runlog{IFrun021-040/IFrun032_Ni4N5_022_1400C_10min.xlsx}{IFrun032}$^{\dagger}$ & 20 Jan 2020 & Ni4N5\_022 & 1400; 1458.6 & 11\,min & Argon at about 10\,Torr; support not recorded & ``melted into a puck'' after the reading overshot & --- / --- \\
-\runlog{IFrun021-040/IFrun034_Ni4N5_024_1400C_5min.xlsx}{IFrun034} & 20 Jan 2020 & Ni4N5\_024 & 1400; 1373.1 & --- & Support not recorded; half of the crucible gone after the run & Melted; setpoint never reached & --- / $\geq 81$ \\
-\runlog{IFrun021-040/IFrun038_Ni4N5_025_1300C_1h.xlsx}{IFrun038} & 22 Jan 2020 & Ni4N5\_025 & 1300; 1310.9 & 7\,min & No lid; specimen on an alumina plate, found ``pushed off to the edge of the interior of the crucible'' & Melted a few minutes into the soak & $\geq 15$ / $\geq 144$ \\
-IFrun044 notes$^{\dagger}$ & Jan 2020 & Ni4N5\_029 & not logged & --- & --- & Melted when a high command (2.5\,mA) was set by mistake & --- / --- \\
-\runlog{IFrun061-080/IFrun080_Ni200_017_1325C_40h.xlsx}{IFrun080} & 30 Apr 2020 & Ni200\_017 & 1325; 1349.9 & 40\,h & Support not recorded & ``Some surface/edge melting'' & --- / $\geq 85$ \\
-\runlog{IFrun081-100/IFrun084_Ni4N5_086_1300C_20h.xlsx}{IFrun084} & 7 May 2020 & Ni4N5\_086 & 1300; 1313.3 & 14\,h & Largest crucible; pyrometer defocused; support not recorded (the previous run was ``contactless'') & ``The sample melted'' & $\geq 12$ / $\geq 141$ \\
+IFrun014$^{\dagger}$ & 7 Jan & Ni4N5\_009 & ---; 1214.0 & --- & Upright; pyrometer on the lid; no alumina recorded & ``melted inside the graphite crucible'' & $\geq 112$ / $\geq 241$ \\
+\runlog{IFrun001-020/IFrun018_Ni4N5_011.xlsx}{IFrun018} & 11 Jan & Ni4N5\_011 & 1300; 1311.0 & 82\,min & Inverted, specimen on the graphite lid; no alumina recorded & Two corners melted, on the side of the thicker crucible wall & $\geq 15$ / $\geq 144$ \\
+IFrun025$^{\dagger}$ & 17 Jan & Ni4N5\_017 & 1350; 1361.2 & 114\,min & Crucible sitting low; specimen in alumina powder & ``A corner of the sample melted'' & --- / $\geq 93$ \\
+IFrun026$^{\dagger}$ & 17 Jan & Ni4N5\_018 & 1350; 1368.5 & 103\,min & Two alumina plates, powder near the edges & Melted into ``two small pellets in between the alumina plates''; operator noted ``evaporated carbon'' on their crucible-facing faces & --- / $\geq 86$ \\
+\runlog{IFrun021-040/IFrun032_Ni4N5_022_1400C_10min.xlsx}{IFrun032}$^{\dagger}$ & 20 Jan & Ni4N5\_022 & 1400; 1458.6 & 11\,min & Argon at about 10\,Torr; support not recorded & ``melted into a puck'' after the reading overshot & --- / --- \\
+\runlog{IFrun021-040/IFrun034_Ni4N5_024_1400C_5min.xlsx}{IFrun034} & 20 Jan & Ni4N5\_024 & 1400; 1373.1 & --- & Support not recorded; half of the crucible gone after the run & Melted; setpoint never reached & --- / $\geq 81$ \\
+\runlog{IFrun021-040/IFrun038_Ni4N5_025_1300C_1h.xlsx}{IFrun038} & 22 Jan & Ni4N5\_025 & 1300; 1310.9 & 7\,min & No lid; specimen on an alumina plate, later found ``pushed off to the edge'' of the crucible & Melted a few minutes into the soak & $\geq 15$ / $\geq 144$ \\
+IFrun044 notes$^{\dagger}$ & Jan & Ni4N5\_029 & not logged & --- & --- & Melted when a high command (2.5\,mA) was set by mistake & --- / --- \\
+\runlog{IFrun061-080/IFrun080_Ni200_017_1325C_40h.xlsx}{IFrun080} & 30 Apr & Ni200\_017 & 1325; 1349.9 & 40\,h & Support not recorded & ``Some surface/edge melting'' & --- / $\geq 85$ \\
+\runlog{IFrun081-100/IFrun084_Ni4N5_086_1300C_20h.xlsx}{IFrun084} & 7 May & Ni4N5\_086 & 1300; 1313.3 & 14\,h & Largest crucible; pyrometer defocused; support not recorded (previous run ``contactless'') & ``The sample melted'' & $\geq 12$ / $\geq 141$ \\
 \midrule
 \multicolumn{8}{l}{\emph{Melting uncertain (not counted among the eight specimens that melted)}}\\
-IFrun023$^{\dagger}$ & 16 Jan 2020 & Ni4N5\_016 & 1350; 1362.8 & 102\,min & Upright; alumina present (form not stated) & A hole where it ``began melting or sagging (it's not completely clear)'', about 5\,\% of the area & --- \\
-IFrun061$^{\dagger}$ & 5 Mar 2020 & Ni4N5\_058, 059 & 1200; 1207.8 & 3.2\,h & Crucible ``sitting a lot higher than before''; support not recorded & ``I may have melted the samples''; run ended early; not settled in later notes & --- \\
-\runlog{IFrun081-100/IFrun081_Ni200_015_1325C_20h.xlsx}{IFrun081} & 2 May 2020 & Ni200\_015 & 1325; 1334.2 & 20\,h & Support not recorded; pyrometer out of focus & No melting in its notes; the next run's notes lower the setpoint ``to try to prevent too much surface melting'' & --- \\
+IFrun023$^{\dagger}$ & 16 Jan & Ni4N5\_016 & 1350; 1362.8 & 102\,min & Upright; alumina present (form not stated) & A hole where it ``began melting or sagging (it's not completely clear)'', about 5\,\% of the area & --- \\
+IFrun061$^{\dagger}$ & 5 Mar & Ni4N5\_058, 059 & 1200; 1207.8 & 3.2\,h & Crucible ``sitting a lot higher than before''; support not recorded & ``I may have melted the samples''; run ended early; not settled in later notes & --- \\
+\runlog{IFrun081-100/IFrun081_Ni200_015_1325C_20h.xlsx}{IFrun081} & 2 May & Ni200\_015 & 1325; 1334.2 & 20\,h & Support not recorded; pyrometer out of focus & None in its notes; IFrun082's notes lower the setpoint ``to try to prevent too much surface melting'' & --- \\
 \midrule
 \multicolumn{8}{l}{\emph{Specimens that did not melt, or whose outcome is not recorded, at readings of 1350\dC{} or more}}\\
-IFrun030$^{\dagger}$ & 18 Jan 2020 & Ni4N5\_020 & 1350; 1357.5 & 61\,min & Inverted; alumina plates & ``didn't exactly melt'' & $\leq 98$ \\
-IFrun031$^{\dagger}$ & 18 Jan 2020 & Ni4N5\_021 & 1400; 1410.1 & 61\,min & Inverted; alumina plates & A small hole that ``looks like it was `ripped' rather than melted'' & $\leq 45$ \\
-IFrun067$^{\dagger}$ & 16 Mar 2020 & Ni4N5\_070, 071 & 1350; 1358.8 & 12\,h & Support not recorded & No melting recorded; grains described & --- \\
-\runlog{IFrun061-080/IFrun071_Ni4N5_077,078_1350C_12h.xlsx}{IFrun071}$^{\dagger}$ & 21 Mar 2020 & Ni4N5\_077, 078 & 1350; 1361.3 & 12\,h & Alumina plates & Not recorded & --- \\
-\runlog{IFrun061-080/IFrun072_Ni4N5_079,080_1400C_12h.xlsx}{IFrun072}$^{\dagger}$ & 24 Mar 2020 & Ni4N5\_079, 080 & 1400; 1412.5 & 12\,h & Alumina plates & Not recorded & --- \\
+IFrun030$^{\dagger}$ & 18 Jan & Ni4N5\_020 & 1350; 1357.5 & 61\,min & Inverted; alumina plates & ``didn't exactly melt'' & $\leq 98$ \\
+IFrun031$^{\dagger}$ & 18 Jan & Ni4N5\_021 & 1400; 1410.1 & 61\,min & Inverted; alumina plates & A small hole that ``looks like it was `ripped' rather than melted'' & $\leq 45$ \\
+IFrun067$^{\dagger}$ & 16 Mar & Ni4N5\_070, 071 & 1350; 1358.8 & 12\,h & Support not recorded & No melting recorded; grains described & --- \\
+\runlog{IFrun061-080/IFrun071_Ni4N5_077,078_1350C_12h.xlsx}{IFrun071}$^{\dagger}$ & 21 Mar & Ni4N5\_077, 078 & 1350; 1361.3 & 12\,h & Alumina plates & Not recorded & --- \\
+\runlog{IFrun061-080/IFrun072_Ni4N5_079,080_1400C_12h.xlsx}{IFrun072}$^{\dagger}$ & 24 Mar & Ni4N5\_079, 080 & 1400; 1412.5 & 12\,h & Alumina plates & Not recorded & --- \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
+\par\smallskip
+{\footnotesize\raggedright
+Dates are in 2020 and temperatures in \dC. ``Set'' is the setpoint, ``Peak'' the highest logged reading, and ``Near
+set'' the time from the first to the last reading within 15\dC{} of the
+setpoint, from the raw logs. ``Bound'' is the temperature of the melted
+region minus the peak reading: for melted specimens, the lower bound if the
+specimen had taken up carbon (melting at 1326\dC, the lower of the reported
+nickel--carbon eutectic temperatures) and if it had not (1455\dC; 1435\dC{}
+for Ni200), both assuming that no other contaminant lowered the melting
+point; for specimens that did not melt, an upper bound for the whole
+specimen from the melting point of nickel. Run IDs link to the raw logs in
+the development repository. $^{\dagger}$The run notes, and for runs without
+a link the log too, are not in the development repository; they are in the
+raw-data deposit (Zenodo,
+\href{https://doi.org/10.5281/zenodo.25837268}{10.5281/zenodo.25837268}).\par}
 \alttext{Outcomes of eighteen nickel anneals. Eight specimens melted at peak pyrometer readings of 1214 to 1373 degrees Celsius; even if carbon lowered their melting point, the melted parts of four were at least 12 to 112 degrees hotter than the reading. Three are uncertain; two survived 1350 and 1400 degrees.}
 \end{table}
 \end{landscape}

@@ -1,0 +1,24 @@
+{
+  "lambda_eq_um": 6.3,
+  "tau_ratio_fused_silica": 0.999521,
+  "tau_ratio_sapphire_o": 0.999134,
+  "paths": {
+    "nickel: quartz disc + sapphire window": {
+      "tau_ratio": 0.998656,
+      "ratio_difference_percent": 0.1344,
+      "shift_C": {
+        "1200": -1.277,
+        "1325": -1.503
+      }
+    },
+    "ceramic: quartz disc alone": {
+      "tau_ratio": 0.999521,
+      "ratio_difference_percent": 0.0479,
+      "shift_C": {
+        "2500": -1.613
+      }
+    }
+  },
+  "both_windows_at_2500C_superseded": -4.523,
+  "max_abs_shift_C": 1.765
+}

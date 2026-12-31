@@ -307,7 +307,7 @@ duration of the anneal using a mass flow controller. Many of the reported nickel
 ran under this continuous flow. In the logged anneals at this setting, the
 recorded flow stayed within 0.12\,SCCM of 20\,SCCM for the whole soak. The
 flow controller has a 0 to 20\,SCCM range, and its rated accuracy is
-1\,\% of full scale. The flow values are as the controller indicated.
+1\,\% of full scale.
 Its label gives a factory calibration for air, and the gas selected on the
 controller during the anneals was not recorded; if it was left on air, the
 true argon flow was 1.4 times the indicated value (manufacturer's K-factor
@@ -320,6 +320,8 @@ and moisture levels in the chamber were not measured.
 % S. Baird (PR #21, 2026-12-29); run notes agree (IFrun073 "atmospheric
 % pressure runs"; IFrun060 tubing on the roughing-pump exhaust). Ar K-factor
 % 1.398 (air = 1) from the Sierra SmartTrak 100 manual, App. F, p. 95.
+% PR #21 (2026-12-31, sixth request): "The flow values are as the controller
+% indicated." cut to keep 10 pages; the next sentence says the same.
 % Round-1 review (A7): flow statistics from the processed run logs
 % (IFrun055-IFrun083, 20 SCCM setting); MFC accuracy from the Sierra
 % SmartTrak 100L manual in the repository root; 0-20 SCCM range and air
@@ -341,7 +343,7 @@ at 0.9 and 1.05\,\textmu m and infers temperature from the ratio of the two
 signals. Its optics have a distance ratio of about 350:1, so when focused
 on the target the measuring spot is smaller than the 3.5\,mm sighting bore
 of the crucible lid at any working distance below about 1.2\,m. Its
-response time is adjustable from 2\,ms to 10\,s. The pyrometer sights
+response time is adjustable from below 2\,ms to 10\,s. The pyrometer sights
 straight down the chamber axis through the quartz disc that seals the top
 of the chamber (Sec.~III), and it is aimed through its through-the-lens
 viewfinder. In the nickel anneals, the lens sat about 0.3 to 0.4\,m above
@@ -395,7 +397,7 @@ ramps open-loop. Once the pyrometer returns a valid reading, the
 VI switches to closed-loop PID control based on the optically-measured
 temperature~\cite{meng2023designofvacuum,rapoport2006optimalcontrolof}.
 In every logged nickel anneal, the handover came at the first reading of
-850\,\celsius{} or above, 50\,\celsius{} above the floor.
+850\,\celsius{} or above.
 % Round-1 review (A9): handover read from the processed logs of the 30 runs
 % IFrun032-IFrun084 whose reading left the floor: the command stops rising
 % at the sample after the first reading >= 850 C (850.0-857.1 C), 7-139 s
@@ -541,17 +543,29 @@ Following the heating path, the generator's heating head mounts on an
 adjustable platform on the bolted support stand so the coil centers on the
 crucible position of the vertically suspended quartz tube. The vacuum path
 begins at the both-ends-open quartz tube. Its lower end joins
-the vacuum hardware below through a KF40 flange. Its upper end mates to the
-pyrometer housing, a custom 3D-printed part that terminates in a KF40-sized
-fitting. At that joint the chamber is sealed not by the printed part but by
+the vacuum hardware below through a KF40 flange. Its upper end leads
+through a KF40 tee (in the nickel anneals, a cross carrying the gauge) to the pyrometer housing, a custom 3D-printed part
+that terminates in a KF40-sized fitting. At that joint the chamber is sealed not by the printed part but by
 a 55\,mm quartz optical disc pressed against an O-ring, and the pyrometer
 sights through this disc down the chamber axis. The printed housing
-therefore sits outside the vacuum envelope. It carries no vacuum load, it
-cannot outgas into the chamber, and it sits at the top end of the quartz
-tube, away from the hot zone.%
+therefore sits outside the vacuum envelope, carries no vacuum load, cannot
+outgas into the chamber, and sits above the top of the quartz tube, away
+from the hot zone.%
 \todo{printed material and its temperature rating; distance from the top
 of the coil to the housing; any observed heating of the housing}
 % Round-1 review (A10).
+% Top of the column (author correction, PR #21, 2026-12-31, sixth request):
+% the submitted "Its upper end mates to the pyrometer housing" (S. Baird's
+% wording pass, e199a6b) skipped the fitting between them. Fig. 1(b)
+% (fig_furnace_photo.jpg) shows, top down: housing, black quick clamp
+% holding the quartz disc, KF40 tee with the vent valve on its side arm,
+% KF clamp and tube collar. The 20 May 2020 photograph
+% (IMG_200520201247483.jpg on main; review-round-1/pyrometer_distance/)
+% shows the same quick clamp and disc above a KF40 nipple and a KF40 cross
+% with the gauge on its left arm (Sec. II). The parts list
+% (docs/induction_parts_list.xlsx on main, rows "YSZ/Ni") gives the same
+% seal for both: "Quartz disc 55 mm x 1.5 mm ... set atop overpressure
+% centering ring & use plastic clamp".
 Every flanged joint compresses an elastomer
 O-ring carried on a centering ring, so the vacuum hardware assembles with
 hand-tightened clamps and no tools. These seals support the 10$^{-6}$ to
@@ -721,11 +735,12 @@ emissivity ratio from that assumption shifts the reading by about
 2500\,\celsius. For bare metal targets such as the
 tantalum susceptor, the ratio is normally slightly above unity, which makes
 the reading high. A difference in window transmittance between the two
-wavelengths acts the same way. For clean quartz and sapphire windows, the
-reflection losses at the two wavelengths differ by only 0.13\,\%, a shift
-of less than 5\,\celsius, but a nongray deposit such as sublimed carbon
-would add to it. Third, the pyrometer views a surface other than the specimen: the graphite
-lid, or the alumina disc above the specimen, in the nickel anneals, and
+wavelengths acts the same way. For the clean windows, the reflection
+losses at the two wavelengths differ by at most 0.13\,\%, a shift of less
+than 2\,\celsius, but a nongray deposit such as sublimed carbon would add
+to it. Third, the pyrometer views a surface other than the specimen: the graphite
+lid, or the alumina disc above the specimen, in the nickel anneals (apart
+from the lidless 1300\,\celsius{} operating-curve run), and
 the upper tantalum block in the YSZ anneals. The temperature difference
 between that surface and the specimen was not measured directly. For an
 emissivity-ratio uncertainty of $\pm 1$\,\%, the first two terms combine to
@@ -793,6 +808,19 @@ here are pyrometer-indicated values.
 % gives 9.5 C and 34 C, so the manufacturer's values are used as the more
 % conservative ones. Window reflection losses use Sellmeier dispersion of
 % fused silica and sapphire (o-ray). Details in SI Sec. SII.
+% Window term (PR #21, 2026-12-31, sixth request): the ceramic path has only
+% the quartz disc (0.05 %, -1.6 C at 2500 C); the nickel path has the disc and
+% the sapphire lid window (0.13 %, -1.3 C at 1200 C, -1.8 C at the 1458.6 C
+% IFrun032 overshoot), so "at most 0.13 %" and "less than 2 C" cover both.
+% The submitted-revision "less than 5 C" (4.5 C at 2500 C) wrongly assumed
+% both windows on the ceramic path. Script: review-round-1/window_term/.
+% Response time (sixth request): ISR 6 Advanced manual, Technical Data
+% ("Exposure Time t90: <2 ms ...; adjustable to min; 0.01 s; ... 10 s") and
+% Sec. 4.6; same wording as SI Sec. SII.A. IFrun038 exception (sixth
+% request): IFrun038 notes, "No lid. Alumina plate on bottom, nickel sample
+% on top of plate" and the pyrometer "was only mostly focused on the nickel
+% sample"; the other early runs' lid status is not recorded. SI Sec. SII.A
+% gives the details ("The run notes record one exception").
 
 \paragraph*{Use of AI tools.}
 An AI agent, Claude Opus 5.5 (\texttt{claude-opus-5-5}; Anthropic), run
