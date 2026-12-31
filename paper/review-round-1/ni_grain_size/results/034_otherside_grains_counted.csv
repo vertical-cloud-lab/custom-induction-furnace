@@ -1,0 +1,16 @@
+grain_id,n_points,area_um2,ecd_um,status
+20659,1,7.794,3.150,below_min_size
+20832,15,116.913,12.201,cut_by_edge
+21478,12,93.531,10.913,cut_by_edge
+21809,1,7.794,3.150,below_min_size
+21986,1,7.794,3.150,below_min_size
+22310,1,7.794,3.150,below_min_size
+23293,22,171.473,14.776,cut_by_edge
+24112,1,7.794,3.150,below_min_size
+24443,1,7.794,3.150,below_min_size
+24612,1,7.794,3.150,below_min_size
+24767,1,7.794,3.150,below_min_size
+25104,1,7.794,3.150,below_min_size
+25266,1,7.794,3.150,below_min_size
+25435,1,7.794,3.150,below_min_size
+25440,1,7.794,3.150,below_min_size
