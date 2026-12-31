@@ -1,5 +1,11 @@
 # YSZ grain-size statistics (round-1 review: R1.3, R2.2, A5 item 3, A15)
 
+> **Correction (31 Dec 2026).** In this README and in `corrections/`, "by hand",
+> "hand seeds", "hand-corrected" and "hand-excluded" mean entered one by one by
+> the AI agent (Claude Opus 5.5, run 52588256417), not by a person. No person
+> has checked them yet; see [`../ai_disclosure/README.md`](../ai_disclosure/README.md).
+
+
 Grain-size statistics measured on the two YSZ micrographs in the
 laboratory record, for the round-1 revision (SI Sec. SIV.A and Fig. S11;
 main-text Sec. V A and Fig. 7). The annealed induction-furnace specimens no
