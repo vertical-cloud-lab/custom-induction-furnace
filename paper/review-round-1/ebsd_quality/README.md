@@ -22,6 +22,13 @@ them.
 - [`fig4b_source/`](fig4b_source/): which scan is main-text Fig. 4(b)
   (`200423_Ni4N5_069/Scan3`, side 1, not `069_s2/Scan1`), and the
   outline-based specimen region now used for both sides of Ni4N5_069.
+- [`raw_foil_2019/`](raw_foil_2019/): five 2019 scans of foil with no
+  logged anneal (`Ni200_002`, `Ni4N5_001`, `Ni4N5_001a`), recomputed the
+  same way, with a grain-size screen
+  ([`scripts/grain_size_ang.py`](scripts/grain_size_ang.py)) and the
+  reasons they are not used. The protocol for a same-session raw/annealed
+  comparison is
+  [`../ebsd_before_after_protocol.md`](../ebsd_before_after_protocol.md).
 
 The raw `.ang` files themselves (about 89 MB in total) are not committed. The
 rounded values used in the manuscript and in SI Table S2 come from
