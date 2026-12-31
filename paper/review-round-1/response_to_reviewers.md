@@ -494,7 +494,7 @@ emissivity-ratio uncertainty, the combined uncertainty is about ±16 °C at
 1200 °C and ±38 °C at 2500 °C. We also state the bias direction for bare
 metal targets such as the tantalum susceptor (the emissivity ratio of
 metals is normally slightly above unity, which makes a graybody reading
-high), the clean-window transmittance term (0.13 %, under 5 °C), and the
+high), the clean-window transmittance term (at most 0.13 %, under 2 °C), and the
 terms we could not quantify (nongray window deposits; viewed surface vs.
 specimen). The operator's run notes also show that parts of the specimen
 can be hotter than the reading by more than the ±16 °C of the budget, and we now
@@ -656,7 +656,7 @@ letter tells the editor that prices appear only in the SI tables.
 | A5 | Overall assessment (five principal revisions) | Items 1–4 above; item 5 (safety, calibration, gas purity, interlocks) under A6–A10. | — |
 | A6 | Pressure: where measured, gauge type and range, base pressure, pump-down, hot assembly | Sec. II: combined Pirani/inverted-magnetron wide-range gauge, rated 100 to 1e-9 mbar. Location: in the nickel anneals, on the cross above the quartz tube (S. Baird, 2026-12-30, and the 20 May 2020 photographs); in the later layout of Fig. 1, below the hot zone, on the pump side; in neither position does it read the gas around the specimen. This revision's earlier "between the bellows and the turbopump inlet" was removed, because Fig. 1 and SI Fig. S3(a) don't show it; the exact later position is a `\todo`. The 1e-6 to 1e-8 Torr figure is that gauge's reading. Cold vs. hot base pressure and pump-down time are `\todo`; the run notes answer both (action item 7). | Partly done (approve logged values; confirm the later-layout gauge position) |
 | A7 | Chamber pressure during flow, gas purity, purifier, MFC accuracy, exhaust, O2/H2O | Sec. II: logged flow stayed within 0.12 SCCM of 20 SCCM over the soaks; MFC range 0–20 SCCM (label photo, `docs/MFC/specs.jpg` on `main`) and rated accuracy 1 % of full scale (Sierra SmartTrak 100L manual). New, from S. Baird (2026-12-29) and the run notes: the flows are as indicated; the label gives an air calibration and the gas selected on the controller was not recorded, so if it was left on air the true argon flow was 1.4 times the indicated value (the manual's argon K-factor 1.398, App. F); argon of high purity (about 99.99 %); during the flow anneals both pumps were off and the argon left through them to the room's exhaust canopy, so the chamber sat near atmospheric pressure (`IFrun073`: "atmospheric pressure runs"; `IFrun060`: exhaust tubing on the roughing pump), which was not logged; O2/H2O not measured. The purifier is left out, as S. Baird asked; the supplier is not given. | Done |
-| A8 | Pyrometer model, bands, spot size, response time, transmission assumptions, alignment, traceability | Sec. II and SI Sec. SII.A: LumaSense IMPAC ISR 6 Advanced, 800–2500 °C, channels 0.9/1.05 µm, distance ratio about 350:1 (spot < 3.5 mm bore below about 1.2 m working distance; 0.9/1.5/2.3 mm at 300/500/800 mm), t90 2 ms–10 s, factory graybody calibration (bought used; not re-verified), windows' transmission ratio quantified. New: aimed through its through-the-lens viewfinder (S. Baird). Lens 0.30–0.39 m above the viewed surface in the nickel anneals (central 0.33 m), from the 20 May 2020 photographs scaled by three parts of known size (S. Baird recalled about 0.4 m, at the top of the range); focused spot 0.9–1.2 mm. The notes record two focus trials, at minimum (`IFrun073`) and then maximum (`IFrun076`) focus, and describe the pyrometer as out of focus in only two 20 h anneals (`IFrun081`, 1325 °C, "out of focus"; `IFrun084`, 1300 °C, "defocused"). By the manual's non-focused formula, the measured area in those two was 8–16 mm, wider than the 3.5 mm lid bore. The notes of the other long anneals (`IFrun079`, `IFrun080`, `IFrun082`, `IFrun083`) don't mention focus, and the text now says so (corrected 2026-12-30; the earlier draft applied the defocus to all the later 1300 °C anneals). K and t90 are device parameters set only through the instrument's software interface, and their values were not recorded (factory: K = 1, shortest t90). A known K ≠ 1 could be corrected afterward from the logged temperatures; t90 only smooths the reading. Method: [`pyrometer_distance/`](pyrometer_distance/). | Done |
+| A8 | Pyrometer model, bands, spot size, response time, transmission assumptions, alignment, traceability | Sec. II and SI Sec. SII.A: LumaSense IMPAC ISR 6 Advanced, 800–2500 °C, channels 0.9/1.05 µm, distance ratio about 350:1 (spot < 3.5 mm bore below about 1.2 m working distance; 0.9/1.5/2.3 mm at 300/500/800 mm), t90 from below 2 ms to 10 s (main text and SI now use the same wording, from the manual's technical data; corrected 2026-12-31), factory graybody calibration (bought used; not re-verified), windows' transmission ratio quantified. New: aimed through its through-the-lens viewfinder (S. Baird). Lens 0.30–0.39 m above the viewed surface in the nickel anneals (central 0.33 m), from the 20 May 2020 photographs scaled by three parts of known size (S. Baird recalled about 0.4 m, at the top of the range); focused spot 0.9–1.2 mm. The notes record two focus trials, at minimum (`IFrun073`) and then maximum (`IFrun076`) focus, and describe the pyrometer as out of focus in only two 20 h anneals (`IFrun081`, 1325 °C, "out of focus"; `IFrun084`, 1300 °C, "defocused"). By the manual's non-focused formula, the measured area in those two was 8–16 mm, wider than the 3.5 mm lid bore. The notes of the other long anneals (`IFrun079`, `IFrun080`, `IFrun082`, `IFrun083`) don't mention focus, and the text now says so (corrected 2026-12-30; the earlier draft applied the defocus to all the later 1300 °C anneals). K and t90 are device parameters set only through the instrument's software interface, and their values were not recorded (factory: K = 1, shortest t90). A known K ≠ 1 could be corrected afterward from the logged temperatures; t90 only smooths the reading. Method: [`pyrometer_distance/`](pyrometer_distance/). | Done |
 | A9 | Open/closed-loop handover, valid-signal criteria, overshoot, interlocks, failure response | Sec. II: overshoot 7–27 °C in the later logged anneals; interlocks end a run on a too-fast temperature rise/drop (also catching a lost pyrometer signal) and on chamber over-pressure (e.g., quartz breach), as documented in the lab's YSZ run summaries and SI Fig. S9; the text now says these come from the later ceramic work. New: in every logged nickel anneal (30 runs, `IFrun032`–`IFrun084`), the handover came at the first reading of 850 °C or above (850.0–857.1 °C, 50 °C above the pyrometer floor). In the nickel anneals, the run notes record automatic shut-offs by the earlier generator's own protection, one traced to its cooling-water flow (`IFrun082`; also `IFrun057`, `IFrun084`, causes not recorded). The VI has a PID output limit, which caps the command but does not end a run: 0.1–2.5 mA on the only saved front panel (18 Feb 2020), not logged per run (`IFrun080` exceeded it). This matches S. Baird's recollection of a maximum-current setting, but it is not a shut-off. Still a `\todo`: the 6 kW-era interlock locations, thresholds, and coolant-fault path. | Partly done (6 kW interlocks) |
 | A10 | 3D-printed housing: material, rating, distance, outgassing, not part of seal | Sec. III: the housing is outside the vacuum envelope (the quartz disc and O-ring form the seal), carries no vacuum load, cannot outgas into the chamber, and sits at the top end of the tube. Material, rating, distance are `\todo`. The two Formlabs print files on Box (`pyrometer_holder.form`, `pyrometer_holder_v2.form`; PreForm 3.1.2) were checked on 2026-12-31: neither holds a readable resin name or material code, so they do not settle the material. Opening either in PreForm would show the resin selected for the print. | Partly done |
 | A11 | Four calibration points and R² are insufficient | Renamed "operating curve" (it is not a temperature calibration). Sec. IV and SI Fig. S4 now give coefficient standard errors (931 ± 24 °C, 632 ± 42 °C/mA), residuals (−9.2, +9.5, +2.2, −2.6 °C), residual SD 9.7 °C, 95 % prediction interval ±46–57 °C, the valid domain (0.44–0.74 mA, that configuration), and note that two points are short soaks, of about 7 min at 1300 °C and 10 min at 1400 °C. The 1300 °C soak, given as 1 h before, is corrected from the raw log, and its specimen melted; without it the fit is T = 931 + 631 I_P (n = 3). The closed loop does not depend on it. | Done |
@@ -706,12 +706,15 @@ configuration it looks through the 0.5 mm sapphire lid window and down the
 3.5 mm lid bore onto the alumina disc that covers the specimen. In the
 YSZ/tantalum configuration it views the top face of the upper tantalum
 block. In neither case does it view the specimen itself; we now say so in
-Sec. II and the SI, which also notes the one lidless early run in which
+Sec. II. Sec. IV and the SI also note the one lidless early run in which
 the specimen lay uncovered and the run notes say the pyrometer was focused
 mostly on it (`IFrun038`; the SI's earlier "never views the specimen
-itself" was corrected on 2026-12-31). We evaluated the window transmission ratio: for clean
-fused quartz and sapphire, the Fresnel reflection losses differ between
-the two channels by 0.13 %, a shift of less than 5 °C at 2500 °C. Gray
+itself" was corrected on 2026-12-31, and Sec. IV gained the exception the
+same day, sixth request). We evaluated the window transmission ratio: for
+the clean quartz disc and sapphire window of the Ni/graphite path, the
+Fresnel reflection losses differ between the two channels by 0.13 %, which
+lowers the reading by 1.3 °C at 1200 °C; the YSZ/tantalum path has only
+the quartz disc, whose losses differ by 0.05 %, or 1.6 °C at 2500 °C. Gray
 contamination cancels in ratio mode, but a nongray deposit such as
 sublimed graphite would not, and we state this as an unquantified term.
 The spectral-emissivity ratio is the dominant term, and the new uncertainty
@@ -894,7 +897,7 @@ to `IFrun081` and `IFrun084`, and it is no longer offered as a cause of the
 | 10–90 % rise time | 9.3–55.6 min | 19 processed logs, `IFrun032`–`IFrun083` |
 | Pyrometer specs | ISR 6 Advanced MB25: 800–2500 °C; 0.9/1.05 µm; uncertainty 0.3 % + 2 °C (< 1500 °C), 0.6 % (> 1500 °C); repeatability 0.15 % + 1 °C; distance ratio about 350:1; focus 210–5000 mm; t90 < 2 ms to 10 s; K = ε1/ε2 adjustable 0.8–1.2 (both set through InfraWin or the RS485 interface; factory K = 1, t90 = min); 1 % error table | `EN-IMPAC-Pyrometer-ISR6-Advanced_Manual.pdf` (repository root) |
 | Emissivity-ratio sensitivity (Wien) | 9.5 °C (1200), 11.2 °C (1325), 33.9 °C (2500) per 1 % | λ_eq = λ1λ2/(λ2 − λ1) = 6.3 µm, c2 = 14 388 µm·K |
-| Window transmission ratio | τ(0.9)/τ(1.05) = 0.99866 (fused silica 0.99952 × sapphire 0.99913) | Sellmeier dispersion (Malitson 1965; Malitson & Dodge 1972, ordinary ray), Fresnel losses at normal incidence, incoherent slab |
+| Window transmission ratio | Nickel path (quartz disc and sapphire window): τ(0.9)/τ(1.05) = 0.99866 (fused silica 0.99952 × sapphire 0.99913), −1.3 °C at 1200 °C, −1.5 °C at 1325 °C. Ceramic path (quartz disc alone): 0.99952, −1.6 °C at 2500 °C (corrected 2026-12-31, sixth request; the earlier −4.5 °C assumed both windows) | Sellmeier dispersion (Malitson 1965; Malitson & Dodge 1972, ordinary ray), Fresnel losses at normal incidence, incoherent slab; [`window_term/window_term.py`](window_term/window_term.py) |
 | Gauge | Combined Pirani + inverted magnetron, 100 to 1e-9 mbar | `Edwards_wide_range_gauge_manual.pdf` |
 | MFC accuracy | 1 % of full scale | `100L_Sierra_MFC.pdf` |
 | MFC range and calibration gas | 0–20 SCCM, air, calibrated 12 Feb 2004 (Sierra C100L) | label photo `docs/MFC/specs.jpg` on `main` |
@@ -1001,3 +1004,39 @@ listed so the authors can decide.
     `IFrun080`. Both are now in Table S7 as uncertain, outside the count of
     eight. The Formlabs print files (`pyrometer_holder.form`,
     `pyrometer_holder_v2.form`) hold no readable resin name (A10 row).
+14. **Errors listed in the fifth request's report. Fixed 2026-12-31**
+    (S. Baird, sixth request).
+    - Table S1 window term at 2500 °C: the ceramic path has only the
+      quartz disc, so the term is −1.6 °C (0.05 %), not −4.5 °C (quartz
+      plus sapphire). SI Sec. SII.A and Sec. IV now say so; Sec. IV's
+      "0.13 %, a shift of less than 5 °C" reads "at most 0.13 %, a shift
+      of less than 2 °C" (the nickel path reaches −1.8 °C at the 1458.6 °C
+      overshoot of `IFrun032`). The combined ±16 and ±38 °C exclude this
+      term and do not change. Script:
+      [`window_term/window_term.py`](window_term/window_term.py), which
+      reproduces the old values exactly.
+    - Top of the column: the submitted Sec. III said the quartz tube's
+      upper end "mates to the pyrometer housing". Both photographs show a
+      KF40 fitting between them: a tee carrying the vent valve in the
+      layout of Fig. 1(b), and a nipple and a cross carrying the gauge in
+      the nickel anneals (20 May 2020). Sec. III now says the upper end
+      "leads through a KF40 tee (in the nickel anneals, a cross carrying
+      the gauge) to the pyrometer housing". Declared as an author
+      correction.
+    - Response time: the manual's technical data give "<2 ms (with
+      dynamical adaption at low signal levels); adjustable to min; 0.01 s;
+      0.05 s; 0.25 s; 1 s; 3 s; 10 s". Sec. II now reads "from below 2 ms
+      to 10 s", as SI Sec. SII.A already did. The submitted version gave no
+      response time.
+    - Viewed surface: Sec. IV now names the exception, "(apart from the
+      lidless 1300 °C operating-curve run)".
+    - Table S7: it ran 36 pt past the bottom margin of its landscape page.
+      It now spans the full text width, its column definitions sit in
+      footnote-size notes under the table, the year (2020 for every run)
+      left the date column, and four cells were shortened. Same font size.
+    - SI opening: it still listed "Figs. S1–S11"; it now lists Figs.
+      S1–S13 and the sections added at the end.
+    - To keep the main text at 10 pages, "The flow values are as the
+      controller indicated." (Sec. II; the next sentence says the same) and
+      "50 °C above the floor" (Sec. II) were cut, and Sec. III's sentence on
+      the printed housing was merged into one.
