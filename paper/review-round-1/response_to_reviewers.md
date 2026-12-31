@@ -43,8 +43,8 @@ Ordered by how much they affect the response.
    two-color discussion he suggested is already in the text (Sec. II: the
    ratio cancels gray losses that are equal at both wavelengths, but not an
    emissivity or window-transmittance difference between them, and the
-   pyrometer never views the specimen itself; SI Sec. SII.A quotes the
-   manual), so nothing was added. The revision
+   pyrometer views a cover rather than the specimen, except in the lidless
+   `IFrun038`; SI Sec. SII.A quotes the manual), so nothing was added. The revision
    takes Reviewer 2's stated alternative: every temperature measured in the
    furnace is labeled "pyrometer-indicated", in the main text and the SI,
    and the uncertainty is discussed (Sec. IV; SI Sec. SII.A and Table S1).
@@ -704,7 +704,10 @@ configuration it looks through the 0.5 mm sapphire lid window and down the
 3.5 mm lid bore onto the alumina disc that covers the specimen. In the
 YSZ/tantalum configuration it views the top face of the upper tantalum
 block. In neither case does it view the specimen itself; we now say so in
-Sec. II and the SI. We evaluated the window transmission ratio: for clean
+Sec. II and the SI, which also notes the one lidless early run in which
+the specimen lay uncovered and the run notes say the pyrometer was focused
+mostly on it (`IFrun038`; the SI's earlier "never views the specimen
+itself" was corrected on 2026-12-31). We evaluated the window transmission ratio: for clean
 fused quartz and sapphire, the Fresnel reflection losses differ between
 the two channels by 0.13 %, a shift of less than 5 °C at 2500 °C. Gray
 contamination cancels in ratio mode, but a nongray deposit such as

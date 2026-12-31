@@ -540,19 +540,19 @@ direction, did parts of the analysis for this revision. It computed the
 soak statistics, command drift, and operating-curve fit (Figs.~S4--S7,
 Table~S4), the uncertainty budget (Table~S1), the pyrometer working
 distance from photographs (Sec.~II), the EBSD indexing statistics
-(Table~S2), and the YSZ grain sizes (Fig.~S11), for which it placed the
-segmentation markers and boundary corrections. It also extracted the
-melting observations from the run notes (Table~S7) and compiled the
-commercial prices (Table~S6). An Edison Scientific literature search
-(\texttt{job-futurehouse-paperqa3}, built by FutureHouse) summarized how
+and the nickel grain sizes (Tables~S2 and S8), and the YSZ grain sizes
+(Fig.~S11), for which it placed the segmentation markers and boundary
+corrections. It also extracted the melting observations from the run notes
+(Table~S7), compiled the commercial prices (Table~S6), and drew Fig.~S12. A
+literature search on Edison Scientific's platform summarized how
 carbon and alumina can lower the melting point of nickel; the melting
 discussion above cites only sources whose statements the agent then
 checked against the publications. We used these tools to work faster and
 to make the analyses reproducible; the scripts are in the development
 repository. The submitted version's figure scripts and statistics were
 first written with the GitHub Copilot coding agent (GitHub) and Claude
-(Anthropic). No AI tool generated or altered the images shown;
-Fig.~S11 overlays the traced boundaries on the recorded micrographs.
+(Anthropic). No AI tool generated or altered any recorded image;
+Figs.~S11 and S13 draw grain boundaries from the recorded data.
 
 \section{Microstructural validation}
 
@@ -634,8 +634,8 @@ EBSD software. Neither specimen received any sample preparation.
 (a)~A furnace-annealed specimen (100\,\textmu m scale bar). (b)~A second
 furnace-annealed specimen (800\,\textmu m scale bar). This second specimen was
 masked for a downstream application related to hydrogen diffusivity measurements, which is why indexed points fill only the circular unmasked region
-against the black surroundings. The maps resolve hundreds of grains for
-grain-size and texture analysis. As exported, they show fewer unindexed
+against the black surroundings. The maps resolve hundreds of grains
+(grain-size statistics in SI Sec.~SX). As exported, they show fewer unindexed
 points than the raw files, from which the indexed fractions in
 Sec.~V are computed. Both specimens appear in the
 specimen--thermal-history linkage table in the supplementary material.}
@@ -813,7 +813,7 @@ application~\cite{zhang2007dynamicsandmechanism}.
 
 \section*{Supplementary Material}
 
-The supplementary material is organized in eight sections.
+The supplementary material is organized in ten sections.
 Sec.~SI (hardware) gives the measured crucible part dimensions, the
 work-coil drawing, and photographs of the vacuum and gas-handling
 hardware. Sec.~SII (thermal performance) describes the pyrometer, its optical
@@ -824,13 +824,14 @@ the raw Kikuchi-pattern survey, the EBSD indexing statistics of every map
 we analyzed, and an open-source re-indexing of saved raw patterns. Sec.~SIV covers the high-temperature
 extension, with the tantalum-susceptor heat curves, the YSZ micrographs,
 the record of the extreme-temperature YSZ runs, and the grain-size
-statistics of the two YSZ micrographs in that record. Sec.~SV holds the
+statistics of its two micrographs. Sec.~SV holds the
 specimen--thermal-history linkage table, with links to raw run logs.
 Sec.~SVI is the itemized bill of materials with per-part costs, and it
 compares the total cost of the build with commercial vacuum induction
 furnaces at low, medium, and high price points. Sec.~SVII is the
 design-file inventory. Sec.~SVIII tabulates the melting observations in
-the nickel run notes, with the peak pyrometer reading of each run.
+the nickel run notes. Sec.~SIX draws the optical path of the pyrometer,
+and Sec.~SX gives nickel grain-size statistics from the EBSD maps.
 
 \begin{acknowledgments}
 The authors thank Kevin Cole for his support of the original

@@ -234,7 +234,19 @@ crucible lid and the 3.5\,mm bore of the lid, and it ends on the alumina
 disc that covers the specimen (Fig.~\ref{fig:s-crucible-dims}). In the
 ceramic configuration, the same path through the quartz disc ends on the
 top face of the upper tantalum susceptor block, which covers the YSZ
-specimen. The pyrometer therefore never views the specimen itself.
+specimen. In both configurations the pyrometer therefore views a cover,
+not the specimen. The run notes record one exception: in the lidless run
+that gave the 1300\dC{} point of the operating curve, the specimen lay on
+top of an alumina plate, and the notes say the pyrometer was mostly
+focused on it.
+% IFrun038 notes (docs/data_log on main): "No lid. Alumina plate on bottom,
+% nickel sample on top of plate" and "while the pyrometer was positioned
+% dead-center in the crucible, it was only mostly focused on the nickel
+% sample" (the specimen had moved to the edge of the crucible). The earlier
+% sentence "never views the specimen itself" was corrected for this run
+% (PR #21, 2026-12-31, fifth request).
+Figure~\ref{fig:s-optical-path} (Sec.~\ref{sec:s-optical-path}) draws
+both paths.
 
 Table~\ref{tab:s-uncertainty} collects the terms that separate the
 indicated temperature from the true temperature of the viewed surface. The
@@ -1420,11 +1432,53 @@ IFrun067$^{\dagger}$ & 16 Mar 2020 & Ni4N5\_070, 071 & 1350; 1358.8 & 12\,h & Su
 
 \clearpage
 %==============================================================
+\section{Optical path of the pyrometer}
+\label{sec:s-optical-path}
+%==============================================================
+% R2.1 (PR #21, 2026-12-31, fifth request; S. Baird: "Add a simple
+% schematic"). Placed after Sec. SVIII so that Figs. S1-S11 and Tables
+% S1-S7 keep their numbers. Drawn by a sub-agent of the AI agent (Claude
+% Code, run 53047734717) with paper/build_optical_path_figure.py, from the
+% elements and dimensions stated in Sec. SII.A, Fig. S1, and main-text
+% Secs. II, III, and V A; nothing else is dimensioned. S. Baird to check the
+% drawing.
+
+Figure~\ref{fig:s-optical-path} draws the optical path described in
+Sec.~\ref{sec:s-pyrometry} for both sample assemblies. It labels only
+elements and dimensions given there, in Fig.~\ref{fig:s-crucible-dims},
+and in Secs.~II, III, and V\,A of the main text, and it leaves unlabeled
+the distances that were not recorded. The AI agent named in Sec.~IV of the
+main text drew it from these sources.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{fig_optical_path.png}
+\caption{Optical path of the pyrometer, not to scale. (a)~Graphite-crucible
+configuration of the nickel anneals. The pyrometer sights down the chamber
+axis through the 55\,mm, 1.5\,mm thick fused-quartz disc that seals the
+top of the chamber, then through the 9.5\,mm, 0.5\,mm thick sapphire window
+seated in the crucible lid and the 3.5\,mm lid bore, and it views the
+alumina disc that covers the specimen. The 0.30 to 0.39\,m working distance
+and the 0.9 to 1.2\,mm spot are the photographic estimates of
+Sec.~\ref{sec:s-pyrometry}. The drawing shows the lidded crucible of the
+later anneals; in the lidless run that gave the 1300\dC{} point of the
+operating curve, the specimen lay on top of an alumina plate and was
+viewed directly. (b)~Ceramic configuration of the YSZ anneals. The same
+path ends on the top face of the upper tantalum susceptor block, which
+covers the YSZ specimen. The working distance and spot size of this
+configuration were not recorded and are left unlabeled.}
+\label{fig:s-optical-path}
+\alttext{Two cross-section schematics, not to scale. In each, a pyrometer above the chamber sights down through a quartz disc. On the left it passes a sapphire window and lid bore onto an alumina disc covering the nickel specimen; on the right it ends on the tantalum block above the YSZ.}
+\end{figure}
+
+\clearpage
+%==============================================================
 \section{Nickel grain-size statistics from the EBSD maps}
 \label{sec:s-ni-grains}
 %==============================================================
 % A15 (PR #21, 2026-12-31, fifth request; S. Baird: "Compute from EBSD").
-% Placed last so that Figs. S1-S11 and Tables S1-S7 keep their numbers.
+% Placed at the end, after Sec. SIX, so that Figs. S1-S12 and Tables S1-S7
+% keep their numbers.
 % Computed by the AI agent (Claude Code, run 53047734717) from the raw .ang
 % files listed in paper/review-round-1/ebsd_quality/ebsd_metrics.json and
 % the Fig. 4(b) scan 200423_Ni4N5_069/Scan3.ang (SHA-256 checked); script,
@@ -1470,8 +1524,8 @@ raises the twins-counted means by 8 to 15\,\%. The bootstrap 95\,\%
 confidence intervals of the means (about $\pm 2$\um{} with twins counted
 and $\pm 5$\um{} merged) are smaller than these effects.
 
-\emph{Limits.} Each specimen has one map, except Ni4N5\_069, whose two
-sides agree within 2\,\%. The larger a grain, the more likely the map edge
+\emph{Limits.} Each specimen has one usable map, except Ni4N5\_069, whose
+two sides agree within 2\,\%. The larger a grain, the more likely the map edge
 cuts it, so the whole-grain mean is biased low where whole grains cover
 little of the map. With twins merged, the whole grains of Ni4N5\_034
 (0.5\,mm map) and Ni4N5\_028 cover less than half of the map, so their
