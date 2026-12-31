@@ -26,7 +26,8 @@ annotations in Reviewer 1's PDF. Every item below cites the remark it
 answers. The exceptions are author corrections: the generator behind the
 nickel results and the unit of the nickel-era power command, which
 S. Baird confirmed on 2026-12-29 (PR 21), and, since 2026-12-31, the full
-scale of that command and two soak times that the raw logs contradict.
+scale of that command, two soak times that the raw logs contradict, and the
+40 h soak value (declared as the fourth correction).
 They are in their own section below.
 Other issues found along the way that no reviewer raised are listed
 separately at the end of this file and are not changed.
