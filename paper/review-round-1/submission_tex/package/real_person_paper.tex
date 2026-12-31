@@ -505,21 +505,26 @@ emissivity-ratio uncertainty of $\pm 1$\,\%, the first two terms combine to
 about $\pm 16$\,\celsius{} at 1200\,\celsius{} and $\pm 38$\,\celsius{} at
 2500\,\celsius.
 
-The run notes show that the specimen can be hotter than the reading by
-more than this. In an early test, temperature-indicating crayon rated to
+The run notes show that the crucible interior, including parts of the
+specimen, can be hotter than the reading by more than this. In an early
+test, temperature-indicating crayon rated to
 melt at 1204\,\celsius{} melted inside the crucible while the pyrometer
 read at most 1115\,\celsius{} on the lid, so the interior ran at least
 roughly 90\,\celsius{} above the reading. Nickel specimens melted, wholly
 or only at corners or edges, in eight logged anneals whose readings peaked
 between 1214 and 1373\,\celsius. Pure nickel melts at
 1455\,\celsius~\cite{chase1998nistjanafthermochemicaltables}, but nickel
-that has taken up carbon melts at the nickel--carbon eutectic,
-1329\,\celsius~\cite{yamada2001hightemperaturefixedpoints}. The nickel
+that has taken up carbon melts at the nickel--carbon eutectic, reported at
+1326 to
+1329\,\celsius~\cite{greenidge2021carbontransformations,yamada2001hightemperaturefixedpoints}.
+The nickel
 specimens were generally held between alumina plates inside the graphite
 crucible, but the notes record no alumina in the earliest runs and do not
-record the support for every run. Even if carbon had reached them, the
-four specimens that melted at peak readings of 1214 to 1313\,\celsius{}
-were at least 15 to 115\,\celsius{} hotter than the reading. Other
+record the support for every run. Even if carbon had reached them, and
+taking the lower eutectic value, the melted regions of the four specimens
+whose readings peaked at 1214 to 1313\,\celsius{} were at least 12 to
+112\,\celsius{} hotter than the reading. These bounds apply to the parts
+that melted, not to the whole specimen. Other
 specimens did not melt in 1\,h at readings of 1350 and
 1400\,\celsius, so the difference depends on the crucible, the specimen
 support, and the viewing geometry, all of which changed between runs. The
@@ -865,11 +870,16 @@ Visualization.
 
 \section*{Data Availability}
 
-The data that support the findings of this study are openly available in the
-development repository
-(\url{https://github.com/vertical-cloud-lab/custom-induction-furnace}); an
-archival snapshot is deposited at Zenodo,
+The data that support the findings of this study are openly available.
+The design files, software, and processed data are in the development
+repository (\url{https://github.com/vertical-cloud-lab/custom-induction-furnace}),
+archived at Zenodo,
 \href{https://doi.org/10.5281/zenodo.20878017}{https://doi.org/10.5281/zenodo.20878017}.
+The raw data (EBSD scans, Kikuchi patterns, nickel run logs and notes,
+YSZ micrographs, and tantalum heat curves) are at Zenodo,
+\href{https://doi.org/10.5281/zenodo.25837268}{https://doi.org/10.5281/zenodo.25837268}.
+The YSZ heating logs named in SI Table~S3 are in neither
+deposit.
 
 \bibliography{references}
 \end{document}
