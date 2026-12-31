@@ -98,7 +98,9 @@ Ordered by how much they affect the response.
    annealed specimens no longer exist (C. Nyborg and R. Weber, email of
    2026-12-17). See R1.3 for the numbers, SI Sec. SIV.A and Fig. S11 for
    the method and histograms, and [`ysz_grain_size/`](ysz_grain_size/) for
-   the scripts, hand corrections, per-grain tables, and overlays. Still
+   the scripts, the agent's individual corrections (no separate human
+   check, by S. Baird's decision of 2026-12-31), per-grain tables, and
+   overlays. Still
    open for YSZ:
    - (a) **C. Nyborg:** did the 2500 °C run (2024-03-11) reuse the specimen
      from the 2000 °C / 24 h run (2024-01-31), or start from an unannealed
@@ -230,12 +232,18 @@ Ordered by how much they affect the response.
    holds the raw EBSD scans, the full nickel `data_log` folder
    (`IFrun001`–`085`, including `IFrun069`), the four Kikuchi archives
    (`191031_Ni_003b1a.zip` is truncated on Box; 37,812 patterns were
-   recovered from it, 72,017 are in the others), the two YSZ micrographs,
+   recovered from it, 72,017 are in the others; one text note was left out
+   of the deposited `191231-200212.zip`, so the archives are not all
+   deposited complete, and the Fig. S8 caption no longer calls them
+   "intact"), the two YSZ micrographs,
    and the tantalum heat curves. Data Availability, the SI opening
    paragraph, the Table S4 and S7 notes, the Fig. S8 caption and the clean
    letter (A21) now name it. **The DOI does not resolve until the record is
    published**; a `\todo` asks S. Baird to publish it before submission.
-   Proposed data license CC BY 4.0, not yet confirmed. Not in the deposit
+   **Data license: CC BY 4.0, confirmed by S. Baird on 2026-12-31** (PR 21,
+   fourth request). Data Availability and the clean letter (A21) now state
+   it. It covers the raw-data record only; the license for the design files
+   is still open. Not in the deposit
    and not found in the Box folders searched: the seven YSZ heating logs
    named in SI Table S3 (a `\todo` for C. Nyborg in Data Availability and
    a comment at the Table S3 caption). A new tagged release of the
@@ -534,8 +542,8 @@ record: the specimen of Fig. 7, annealed for 45 min at a
 pyrometer-indicated 2500 °C, and a specimen annealed for 24 h at a
 pyrometer-indicated 2000 °C. In each image we traced the grain boundaries
 (marker-controlled watershed segmentation; the markers and corrections
-were entered individually by the AI agent named in the manuscript's
-statement on AI use, and SI Fig. S11 overlays the traced boundaries on the
+were entered individually by the AI agent named in the statement on AI
+use at the end of Sec. IV, and SI Fig. S11 overlays the traced boundaries on the
 micrographs) and computed the equivalent-circle diameter (ECD)
 of every grain lying wholly inside the field. After 45 min at 2500 °C,
 160 grains have a mean ECD of 52.6 ± 28.5 µm (mean ± standard deviation;
@@ -562,9 +570,13 @@ abstract unchanged (box-furnace comparison already removed); new SI
 Sec. SIV.A and Fig. S11; SI Table S3 (measured values next to the
 recorded ones). Analysis in [`ysz_grain_size/`](ysz_grain_size/).
 
-**Status.** Done for YSZ from the existing micrographs. Open: whether the
-2500 °C run reused the 2000 °C specimen (C. Nyborg; action item 3).
-Nickel statistics: action item 3.
+**Status.** Done for YSZ from the existing micrographs. The AI agent
+placed the markers and boundary corrections, and S. Baird decided on
+2026-12-31 (PR 21, fourth request) that no person will check the tracings
+separately: the paper, SI and letter say that the agent did this work and
+that Fig. S11 shows the traced boundaries, and nothing says or implies a
+human check. Open: whether the 2500 °C run reused the 2000 °C specimen
+(C. Nyborg; action item 3). Nickel statistics: action item 3.
 
 ### R1.4. "Fraction of turn-key cost" without numbers (also A1, A18)
 
@@ -636,7 +648,7 @@ letter tells the editor that prices appear only in the SI tables.
 | A18 | Cost claim needs numbers | The BOM total and the retrofit-only total are in SI Table S5. The commercial comparison and its basis are in SI Table S6, with a list of sources. The "small fraction of turn-key cost" claim stays removed, because the least expensive commercial systems cost less than the build. See R1.4. | Done (pending editor, item 5) |
 | A19 | "Every failure mode was a contact reaction" is too absolute | Now "The failures observed in the tested configurations were associated with contact reactions …, as summarized in the supplementary material", with the run record as SI Table S3. | Done (pending decision 6) |
 | A20 | Show power drift and pressure/gas stability over long soaks | Sec. IV and SI Fig. S7: command 1.054 ± 0.019 mA (20 h) and 1.107 ± 0.049 mA (40 h; unit corrected from V), drift +0.17 and −0.07 % per hour, over every reading of each soak (one definition since 2026-12-30; see the end of this file, item 6); flow 20.00–20.10 SCCM; chamber pressure was not logged (stated). Conclusions mention the < 0.2 %/h drift. | Done |
-| A21 | Archive contents (tagged software, wiring, interlocks, calibration data, raw EBSD, licenses, build guide) | See action item 8. Raw EBSD files, run logs and notes, Kikuchi archives, YSZ micrographs and tantalum heat curves are in the Zenodo draft `10.5281/zenodo.25837268` (unpublished; the DOI resolves only after S. Baird publishes it), now named in Data Availability. | Partly done; needs author action |
+| A21 | Archive contents (tagged software, wiring, interlocks, calibration data, raw EBSD, licenses, build guide) | See action item 8. Raw EBSD files, run logs and notes, Kikuchi archives, YSZ micrographs and tantalum heat curves are in the Zenodo draft `10.5281/zenodo.25837268` (unpublished; the DOI resolves only after S. Baird publishes it), now named in Data Availability with its CC BY 4.0 license (confirmed by S. Baird, 2026-12-31). One text note is not in the deposited `191231-200212.zip`. Still open: publishing the record, the tagged release, and the license for the design files. | Partly done; needs author action |
 
 ---
 

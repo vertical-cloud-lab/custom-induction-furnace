@@ -3,7 +3,8 @@
 > **Correction (31 Dec 2026).** In this README and in `corrections/`, "by hand",
 > "hand seeds", "hand-corrected" and "hand-excluded" mean entered one by one by
 > the AI agent (Claude Opus 5.5, run 52588256417), not by a person. No person
-> has checked them yet; see [`../ai_disclosure/README.md`](../ai_disclosure/README.md).
+> has checked them, and S. Baird decided on 31 Dec 2026 (PR 21) that there will
+> be no separate human check; see [`../ai_disclosure/README.md`](../ai_disclosure/README.md).
 
 
 Grain-size statistics measured on the two YSZ micrographs in the

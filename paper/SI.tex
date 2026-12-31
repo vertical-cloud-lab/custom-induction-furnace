@@ -118,8 +118,9 @@ are in the raw-data deposit.%
 % PR #21 (2026-12-31, third request): raw-data deposit added. TO DO
 % (S. Baird; the SI has no \todo macro): publish the Zenodo draft
 % 10.5281/zenodo.25837268 before submission (the DOI does not resolve until
-% then) and confirm its license (CC BY 4.0 proposed). The YSZ heating logs
-% named in Table S3 are not in it.
+% then). Its data license, CC BY 4.0, was confirmed by S. Baird (PR #21,
+% 2026-12-31, fourth request) and is stated in the main text's Data
+% Availability. The YSZ heating logs named in Table S3 are not in it.
  Alt text accompanies each figure and table caption, per the
 AIP Publishing accessibility instructions for supplementary material.
 
@@ -521,11 +522,15 @@ EBSD line scans (red marks; 1\um{} scale bar). (c--e)~Representative
 per-scan-point raw patterns ($115\times115$\,px at $8\times8$ binning) saved
 automatically during EBSD mapping of the early-campaign specimens
 Ni\_003b1a and Ni\_003a1b. The raw-data deposit holds 72{,}017 such
-patterns in intact archives and a truncated archive from which 37{,}812
-more were recovered, about 110{,}000 in all.}%
+patterns in three archives and a fourth, truncated archive from which
+37{,}812 more were recovered, about 110{,}000 in all.}%
 % PR #21 (2026-12-31, third request): "More than 100,000 such patterns are
 % preserved" held only with the 37,812 patterns recovered from the truncated
 % archive 191031_Ni_003b1a.zip (cut off on Box); counts from S. Baird.
+% Fourth request (2026-12-31): "in intact archives" removed, because one text
+% note was left out of 191231-200212.zip in the deposit, so the deposited
+% archives are not all complete. The omitted file is a text note, not a
+% pattern, so the pattern counts should not change.
 \label{fig:s-kikuchi}
 \alttext{Grayscale electron microscopy images from unprepared annealed nickel. A raw Kikuchi diffraction pattern shows sharp intersecting bands and zone axes, an electron micrograph shows grain boundaries outlined by thermal grooves, and three small saved detector patterns show similarly sharp bands.}
 \end{figure}
@@ -811,17 +816,17 @@ was excluded. Regions smaller than 100\,\textmu m$^2$ (2500\dC) or
 20\,\textmu m$^2$ (2000\dC), mostly pores, specks, and slivers, were
 merged into a neighbor. These individual steps (the markers, cuts, merges,
 and exclusions) were not made by a person. They were made by the AI agent
-named in the main text's Author Declarations, which entered them as pixel
+named in Sec.~IV of the main text, which entered them as pixel
 coordinates after viewing overlays of the traced boundaries on each
 micrograph, and the same agent compared the final boundaries with the
 micrographs (Fig.~\ref{fig:s-ysz-grains}a,b).%
 % PR #21 (2026-12-31): "by hand" corrected. The corrections in
 % paper/review-round-1/ysz_grain_size/corrections/ were written by Claude
-% (run 52588256417, 2026-12-29), not drawn by a person.
-% TO DO (S. Baird; the SI has no \todo macro): have a person check the
-% overlays of Fig. S11(a,b) at full resolution, correct or retrace doubtful
-% grains (all 75 markers in the 2000 C image were placed by the agent), and
-% then say here who checked them.
+% (run 52588256417, 2026-12-29), not drawn by a person. S. Baird decided on
+% 2026-12-31 (fourth request) that no person will check them separately;
+% Fig. S11(a,b) shows the traced boundaries on the micrographs. Do not add
+% wording that says or implies a human check. The AI statement moved from
+% the Author Declarations to the end of main-text Sec. IV the same day.
 
 \emph{Grain size.} The size of a grain is its equivalent-circle diameter,
 ECD $= (4A/\pi)^{1/2}$, where $A$ is its traced area. Grains that touch the

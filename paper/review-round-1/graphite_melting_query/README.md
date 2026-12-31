@@ -84,9 +84,11 @@ value is the metal–carbon fixed point of thermometry (Yamada et al. 2001;
 NIST TN 2278, 1602.17 K). That the two values reflect those two kinds of
 source is an inference.
 
-## Earlier hand check
+## Earlier direct check
 
 Before the Edison report existed, the same questions were checked against
-primary sources by hand. That check, with the source of every value, is in
+primary sources directly, by the AI agent of that run (not by a person;
+"by hand" here was corrected on 31 Dec 2026). That check, with the source
+of every value, is in
 [`../melting_evidence/README.md`](../melting_evidence/README.md). It is not
 an Edison result.

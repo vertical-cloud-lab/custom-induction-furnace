@@ -794,6 +794,56 @@ here are pyrometer-indicated values.
 % conservative ones. Window reflection losses use Sellmeier dispersion of
 % fused silica and sapphire (o-ray). Details in SI Sec. SII.
 
+\paragraph{Use of AI tools.}
+An AI agent, Claude Opus 5.5 (model \texttt{claude-opus-5-5}; Anthropic),
+run through Claude Code (versions 2.1.337 and 2.1.345) under the authors'
+direction, carried out parts of the analysis for this revision. It
+computed the soak statistics, command drift, and operating-curve fit from
+the run logs (Figs.~S4--S7, Table~S4), the uncertainty budget
+(Table~S1), the pyrometer working distance from photographs (Sec.~II),
+the EBSD indexing statistics from the raw orientation-map files (Sec.~V;
+Table~S2), and the YSZ grain sizes (Sec.~V\,A; Fig.~S11), for which it
+placed the segmentation markers and boundary corrections. It also
+extracted the melting observations from the run notes (Table~S7) and
+compiled the commercial prices from public sources (Table~S6). A
+literature search on the Edison Scientific platform (job
+\texttt{job-futurehouse-paperqa3}, built by FutureHouse) summarized how
+carbon and alumina can lower the melting point of nickel, for the bounds
+above; the melting discussion cites only sources whose statements the
+agent then checked against the original publications. We used these
+tools to speed up the analyses and the literature survey and to make the
+analyses reproducible; the scripts are in the development repository
+(Data Availability). The figure scripts and statistics of the submitted
+version were first written with the GitHub Copilot coding agent (GitHub)
+and Claude (Anthropic). No AI tool generated or altered the images
+shown; Fig.~S11 overlays the traced boundaries on the recorded
+micrographs.
+% Use of AI tools (AIP AI policy: disclose AI use that could affect the
+% findings, e.g. "analysis of content, data, or images" or "extracting or
+% synthesizing information", in the Methods, with the tool's name, version
+% and manufacturer, its purpose, and the reason). Approved by S. Baird and
+% moved here from the Author Declarations, the manuscript having no Methods
+% section (PR #21, 2026-12-31, fourth request; "Approve, name Edison").
+% Model and versions from the run records: the "system init" message of
+% every round-1 run log reports "model": "claude-opus-5-5" (runs
+% 48817198468, 49001543477, 49862188575, 49868067858, 49875958762,
+% 52588256417, 52642971715, 52812934073, 52870795590, 52970485311,
+% 52989931061), with Claude Code v2.1.337 (2026-12-11) and v2.1.345 (all
+% later runs). Logs of the June-August 2026 runs behind the submitted
+% version return HTTP 410 (expired); their commits name GitHub Copilot's
+% coding agent (copilot-swe-agent, June 2026) and Claude, so only the tool
+% names are given for them, no model versions. Edison: task
+% 798aea16-9751-44e4-a288-c011b218fd0a (2026-12-31); its task response
+% records the job name job-futurehouse-paperqa3 and build owner FutureHouse
+% but no version, so none is given. Sources of the melting discussion,
+% checked by the agent: Greenidge et al. 2021, full text (Sec. 3.1, p. 671:
+% "Ni92C8 and 1326 C"); Yamada et al. 2001, abstract ("nickel-carbon
+% (1329 C)"; full text closed); NIST-JANAF table for nickel (1728 K). Both
+% eutectic sources rechecked on 2026-12-31 (fourth request). The YSZ
+% markers and corrections were placed by the agent, and S. Baird decided
+% (2026-12-31) that no person will check them separately; nothing here
+% says otherwise. Inventory: paper/review-round-1/ai_disclosure/.
+
 %==============================================================
 \section{Microstructural validation}
 %==============================================================
@@ -1159,48 +1209,8 @@ The authors have no conflicts to disclose. \todo{confirm with all authors.}
 Ethics approval not required. This work did not involve human or animal
 subjects.
 
-\subsection*{Use of AI Tools}
-
-\todo{S.~Baird: approve, edit, or remove. AIP asks for this description
-in the Methods; this manuscript has no Methods section, so it sits here
-unless you prefer the end of Sec.~IV. State which results a person
-checked, and add the model versions for the submitted version's analyses
-(their run logs have expired). Also decide whether to name the Edison
-Scientific literature search (task 798aea16) behind the melting text; see
-the ai\_disclosure inventory.}
-Parts of the data analysis were carried out by an AI agent, Claude Opus
-5.5 (model \texttt{claude-opus-5-5}; Anthropic), run through Claude Code
-(versions 2.1.337 and 2.1.345) in GitHub Actions under the authors'
-direction. For the revised manuscript, the agent wrote and ran the Python
-scripts that compute the EBSD indexing statistics from the raw
-orientation-map files (Sec.~V; Table~S2 of the supplementary material),
-the soak statistics, command drift, and operating-curve fit from the run
-logs (Sec.~IV; Figs.~S4--S7 and Table~S4), the uncertainty budget
-(Table~S1), the pyrometer working distance from photographs (Sec.~II), and
-the YSZ grain-size statistics, including the placement of segmentation
-markers and boundary corrections (Sec.~V\,A; Fig.~S11). It also extracted
-the melting observations from the run notes (Sec.~IV; Table~S7) and
-compiled the commercial prices from public sources (Table~S6). We used the
-agent to make these analyses faster and reproducible from the raw files.
-The scripts, inputs, and outputs are in the data repository. The figure
-scripts and statistics of the originally submitted version were first
-written with AI coding agents (GitHub Copilot coding agent and Claude). No
-AI tool was used to generate or alter the images shown; the micrographs
-and orientation maps are the recorded originals, and Fig.~S11 overlays the
-traced boundaries on them.
-% AI disclosure (S. Baird's request, PR #21, 2026-12-31, item 5; AIP AI
-% policy: disclose AI use that could affect findings, e.g. "analysis of
-% content, data, or images", with the tool's name, version and
-% manufacturer, its purpose, and the reason, in the Methods). Model and
-% versions from the run records: the "system init" message of every
-% round-1 run log reports "model": "claude-opus-5-5" (runs 48817198468,
-% 49001543477, 49862188575, 49868067858, 49875958762, 52588256417,
-% 52642971715, 52812934073, 52870795590, 52970485311), with Claude Code
-% v2.1.337 (2026-12-11) and v2.1.345 (later runs). Logs of the June-August
-% 2026 runs behind the submitted version return HTTP 410 (expired); their
-% commits name GitHub Copilot's coding agent (copilot-swe-agent, June 2026)
-% and Claude ("Claude Fable 5" in commit trailers, July-August 2026), which
-% is not a run record. Inventory: paper/review-round-1/ai_disclosure/.
+% "Use of AI Tools" moved to the end of Sec. IV, which serves as the
+% Methods (S. Baird, PR #21, 2026-12-31, fourth request).
 
 \subsection*{Author Contributions}
 
@@ -1227,11 +1237,11 @@ repository (\url{https://github.com/vertical-cloud-lab/custom-induction-furnace}
 archived at Zenodo,
 \href{https://doi.org/10.5281/zenodo.20878017}{https://doi.org/10.5281/zenodo.20878017}.
 The raw data (EBSD scans, Kikuchi patterns, nickel run logs and notes,
-YSZ micrographs, and tantalum heat curves) are at Zenodo,
+YSZ micrographs, and tantalum heat curves) are at Zenodo under a CC BY 4.0
+license,
 \href{https://doi.org/10.5281/zenodo.25837268}{https://doi.org/10.5281/zenodo.25837268}.\todo{S. Baird:
-publish Zenodo record 10.5281/zenodo.25837268 before submission (it is an
-unpublished draft, and its DOI does not resolve until it is published) and
-confirm its data license (CC BY 4.0 proposed)}
+publish Zenodo record 10.5281/zenodo.25837268 before submission; it is an
+unpublished draft, and its DOI does not resolve until it is published}
 The YSZ heating logs named in SI Table~S3 are in neither
 deposit.\todo{C. Nyborg: the seven YSZ
 heating logs named in SI Table S3 were not found in the deposit or in the
@@ -1241,10 +1251,14 @@ request or lost}
 % in a separate Zenodo record (reserved DOI 10.5281/zenodo.25837268, an
 % unpublished draft prepared by S. Baird) holding the raw EBSD scans, the
 % full nickel data_log folder (IFrun001-085, including IFrun069), the four
-% Kikuchi archives (one, 191031_Ni_003b1a.zip, truncated), the two YSZ
-% micrographs, and the tantalum heat curves. The repository snapshot
-% (10.5281/zenodo.20878017) stays. Data license CC BY 4.0 proposed, not yet
-% confirmed. The seven YSZ heating logs named in SI Table S3 are not in the
+% Kikuchi archives (one, 191031_Ni_003b1a.zip, truncated on Box; one text
+% note was left out of the deposited 191231-200212.zip, so not every archive
+% is deposited complete), the two YSZ micrographs, and the tantalum heat
+% curves. The repository snapshot (10.5281/zenodo.20878017) stays. Data
+% license CC BY 4.0, confirmed by S. Baird (PR #21, 2026-12-31, fourth
+% request); it covers the raw-data record only, and the license for the
+% design files is still open. The record must still be published before
+% submission. The seven YSZ heating logs named in SI Table S3 are not in the
 % deposit and were not found in the Box folders searched.
 
 \bibliography{references}

@@ -1,8 +1,10 @@
-# AI-use disclosure: inventory for S. Baird's decision
+# AI-use disclosure: inventory
 
-Status: **draft for S. Baird.** The manuscript now has a drafted
-"Use of AI Tools" paragraph (Author Declarations, before Author
-Contributions) behind a `\todo`. Nothing here has been sent to the journal.
+Status: **approved by S. Baird on 31 Dec 2026** (PR 21, fourth request:
+"Approve, name Edison"; "No human check"). The paragraph, with the run-in
+heading "Use of AI tools", now sits at the end of Sec. IV, which serves as
+the Methods, and has no `\todo`. It names the Edison Scientific literature
+search behind the melting text. Nothing here has been sent to the journal.
 
 ## What AIP requires (checked 31 Dec 2026 against AIP Publishing's AI policy)
 
@@ -17,8 +19,10 @@ Contributions) behind a `\todo`. Nothing here has been sent to the journal.
   original research data results." AI tools cannot be authors; the authors
   remain responsible for everything in the paper.
 
-This manuscript has no Methods section, so the draft sits in the Author
-Declarations; the `\todo` asks whether it should move to the end of Sec. IV.
+This manuscript has no Methods section. The paragraph first sat in the
+Author Declarations; on S. Baird's decision it moved to the end of Sec. IV
+(Performance validation), the closest thing to a Methods section, where it
+follows the melting discussion that the Edison search informed.
 
 ## Model and version evidence (run records, not guesses)
 
@@ -36,16 +40,18 @@ that reports `"model": "claude-opus-5-5"`. Claude Code reported version
 | 52812934073 | 2026-12-30 | 2.1.345 | 20 h and 40 h soak statistics (Sec. IV, Fig. S7) |
 | 52870795590 | 2026-12-31 | 2.1.345 | melting evidence; IFrun038 soak time (Table S4); operating-curve refit; 2019 raw-foil EBSD scans |
 | 52970485311 | 2026-12-31 | 2.1.345 | melting observations from the full Box run log (Sec. IV, Table S7); this inventory |
-| 52989931061 | 2026-12-31 | (Claude Opus 5.5, `claude-opus-5-5`) | fetched the Edison graphite-melting report and checked its key citations; melting bounds recomputed with 1326 °C; uncertain melting runs (Table S7); Table S4 `IFrun066` soak statistics |
+| 52989931061 | 2026-12-31 | 2.1.345 (from its log, checked 31 Dec 2026) | fetched the Edison graphite-melting report and checked its key citations; melting bounds recomputed with 1326 °C; uncertain melting runs (Table S7); Table S4 `IFrun066` soak statistics |
+| 53027292420 | 2026-12-31 | 2.1.345 | no new analysis: moved and completed the disclosure; rechecked the two eutectic sources (Greenidge et al. 2021 in full text, p. 671: "Ni92C8 and 1326 °C"; Yamada et al. 2001 abstract: "nickel-carbon (1329 °C)") |
 
 The submitted version (June to August 2026) was prepared with GitHub
 Copilot's coding agent (`copilot-swe-agent[bot]`, e.g. the first figure
 scripts in June 2026) and Claude (`claude[bot]`; two commits carry a
 "Claude Fable 5" trailer, July and August 2026). Those run logs now return
 HTTP 410 (expired), so the model and version behind each submitted-version
-analysis can't be confirmed from a run record. The `\todo` asks S. Baird
-to add them if he has them, or to leave the submitted-version sentence
-general, as drafted.
+analysis can't be confirmed from a run record. As S. Baird asked, the
+paragraph gives only the tool names for that work (GitHub Copilot coding
+agent, GitHub; Claude, Anthropic) and no model versions. A commit trailer
+is not a run record, so "Claude Fable 5" is not used.
 
 ## Numbers and figures that came from agent-run analysis
 
@@ -63,7 +69,7 @@ general, as drafted.
 | Sec. V A and Fig. S11 YSZ grain sizes | 21.5 µm (n = 36), 52.6 µm (n = 160), spreads | `../ysz_grain_size/` | 52588256417 |
 | Sec. IV, SI Sec. SII A and Table S7 melting | peaks 1214.0 to 1373.1 °C; bounds 12 to 112 °C (1326 °C eutectic; 15 to 115 °C before 2026-12-31's third request) and 81 to 241 °C; ≤ 45 °C | `../melting_evidence/` | 52870795590, 52970485311, 52989931061 |
 | Table S4, Ni4N5_069 row | 1299.3 °C, 12 h (`IFrun066`) | `../soak_statistics/ifrun066_soak.py` | 52989931061 |
-| Literature synthesis behind the melting bounds (which eutectic applies, alumina, other contaminants) | Ni–C eutectic 1326–1329 °C; caveats in SI Sec. SII.A | Edison Scientific literature search (PaperQA, `job-futurehouse-paperqa3`), task `798aea16-9751-44e4-a288-c011b218fd0a`, 2026-12-31, submitted by S. Baird outside the repository; report and citation check in `../graphite_melting_query/` | Edison Scientific (report); its key citations checked against the papers in run 52989931061 |
+| Literature synthesis behind the melting bounds (which eutectic applies, alumina, other contaminants) | Ni–C eutectic 1326–1329 °C; caveats in SI Sec. SII.A | Edison Scientific literature search, job `job-futurehouse-paperqa3` (build owner FutureHouse; the task response records no version), task `798aea16-9751-44e4-a288-c011b218fd0a`, 2026-12-31, submitted by S. Baird outside the repository; report and citation check in `../graphite_melting_query/` | Edison Scientific (report); its key citations checked against the papers by the agent in run 52989931061; the two eutectic sources rechecked in run 53027292420 |
 | Tables S5, S6 and Sec. II cost ratios | totals; 1.7 to 2.8 and 10 to 26 times | `../cost_comparison/` | 49001543477 |
 | Main-text figure scripts (`paper/build_*.py`) | layout of Figs. 2 to 6 and S4 to S7 | `paper/` | Copilot coding agent and Claude, June to August 2026; later edits in round 1 |
 
@@ -71,8 +77,8 @@ Not analysis, so no disclosure needed by AIP's rule: wording edits, alt
 text, the response letter, and LaTeX formatting. Literature searches by
 Edison Scientific (tasks e646f435-cd6f-4489-b67d-5ca6b5a0c19b and
 0404a0f9-f8d6-46f8-bea3-a81e8dcbe4f5) found some references, each checked
-against Crossref; S. Baird should decide whether that counts as
-"extracting or synthesizing information". The graphite-melting search was
+against Crossref. They are not named in the paragraph: S. Baird's decision
+of 31 Dec 2026 covered the graphite-melting search. The graphite-melting search was
 first refused by Edison (insufficient balance), then run by S. Baird
 outside the repository on the same account (task
 `798aea16-9751-44e4-a288-c011b218fd0a`, 31 Dec 2026). Its report
@@ -81,12 +87,16 @@ and it shaped the melting text (the 1326–1329 °C range, the caveats that
 the bounds hold only for the melted region and assume no other
 contaminant, and that alumina plates do not rule out carbon), so it is
 listed in the table above. Only claims checked against the cited papers
-were used (see `../graphite_melting_query/README.md`). This is the
-clearest case of "extracting or synthesizing information" so far; the
-drafted disclosure paragraph does not yet name Edison, and the `\todo`
-leaves that to S. Baird.
+were used (see `../graphite_melting_query/README.md`). **The paragraph now
+names it** (S. Baird's decision of 31 Dec 2026), with the job name, the
+build owner, the purpose and the reason, and states that the melting
+discussion cites only sources the agent checked against the original
+publications. That holds for all three sources it cites: Greenidge et al.
+(2021), full text; Yamada et al. (2001), abstract (the full text is closed
+access; the abstract gives the 1329 °C value cited); and the NIST-JANAF
+nickel table.
 
-## The "by hand" error, and what a person should check
+## The "by hand" error, and the decision on a human check
 
 The SI said the YSZ boundary cuts and markers were made "by hand". They were
 entered by the agent (run 52588256417) as pixel coordinates after it viewed
@@ -95,11 +105,10 @@ six cuts, four merges, and four excluded regions; on the 2500 °C, 45 min
 micrograph (p. 14), five cuts and one excluded area, with automatic seeds.
 No person has checked them. The SI and the YSZ README now say so.
 
-Recommendation: before resubmission, a person who knows these micrographs
-(C. Nyborg, or whoever S. Baird picks) should look at the two overlays in
-Fig. S11(a,b) for missed or invented boundaries, and retrace the 36 grains
-of the 2000 °C image (a short job), because every marker there was placed
-by the agent and a few grains change that mean. For the 2500 °C image, a
-check of the overlay is enough unless it shows systematic errors. If a
-person retraces, the disclosure and the SI should say which image a person
-checked.
+**Decision (S. Baird, 31 Dec 2026, fourth request): no separate human
+check.** The earlier recommendation, that a person look at the overlays and
+retrace the 36 grains of the 2000 °C image, is closed. The paper, the SI
+and the letter say plainly that the agent placed the markers and the
+boundary corrections and that Fig. S11 shows the traced boundaries on the
+micrographs, and nothing in them says or implies that a person checked
+them. If anyone does check them later, that wording must change.

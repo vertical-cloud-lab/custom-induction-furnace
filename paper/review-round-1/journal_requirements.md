@@ -3,17 +3,19 @@
 Checked 31 Dec 2026 against the RSI and AIP Publishing author instructions
 (mirrored in [`../template/rsi/`](../template/rsi/)) and AIP's AI policy;
 updated the same day after S. Baird's decisions on prices and the data
-deposit. Nothing here has been sent, submitted or published by the agent.
+deposit, and again after his decisions on the AI statement, the YSZ
+tracings, the highlight image and the data license (fourth request).
+Nothing here has been sent, submitted or published by the agent.
 
 | Requirement | State | Who |
 |---|---|---|
 | Abstract at most 250 words | 247 words (counted on the PDF text); "the specimen can be hotter than the reading" kept | S. Baird to approve |
-| AI use disclosed (tool, version, maker, purpose, reason; in the Methods) | Drafted in the Author Declarations behind a `\todo`; inventory in [`ai_disclosure/`](ai_disclosure/README.md) | S. Baird decides; a person should check the YSZ traces |
+| AI use disclosed (tool, version, maker, purpose, reason; in the Methods) | **Done.** Approved by S. Baird on 2026-12-31 and moved to the end of Sec. IV, which serves as the Methods (run-in heading "Use of AI tools"); no `\todo`. It names Claude Opus 5.5 (`claude-opus-5-5`, Anthropic; Claude Code 2.1.337 and 2.1.345) and the Edison Scientific literature search behind the melting text (job `job-futurehouse-paperqa3`, built by FutureHouse; the task response records no version), and says the melting discussion cites only sources the agent checked against the publications. **YSZ tracings: no separate human check** (S. Baird, 2026-12-31); the paper, SI and letter say that the agent placed the markers and corrections and that Fig. S11 shows the traced boundaries. Inventory in [`ai_disclosure/`](ai_disclosure/README.md) | decided (S. Baird) |
 | No prices in the text | Main text gives no prices, only ratios ("1.7 to 2.8 times", "10 to 26 times") and "less than or about as much"; SI Tables S5 and S6 list prices. **Decided 2026-12-31 by S. Baird: the price tables stay in the SI.** This is the authors' decision, not the editor's approval; the editor has not been asked, and the clean letter (R1.4) tells the editor that prices appear only in the SI tables | decided (S. Baird) |
-| Data availability | Statement now names two Zenodo records: the repository snapshot (10.5281/zenodo.20878017) and the raw-data deposit (10.5281/zenodo.25837268, an **unpublished draft**: the DOI resolves only after it is published). The YSZ heating logs of Table S3 are in neither (below) | S. Baird publishes the record and confirms the license; C. Nyborg on the YSZ logs |
-| LaTeX source without internal notes | [`submission_tex/`](submission_tex/): comments, `\todo` notes and uncited `.bib` entries removed; builds to the same PDF (identical text and 60-dpi pixels on all 10 pages, same 12 images, all fonts embedded) | rerun after the last text edit |
+| Data availability | Statement now names two Zenodo records: the repository snapshot (10.5281/zenodo.20878017) and the raw-data deposit (10.5281/zenodo.25837268, an **unpublished draft**: the DOI resolves only after it is published), with the raw-data license, **CC BY 4.0 (confirmed by S. Baird, 2026-12-31)**. The YSZ heating logs of Table S3 are in neither (below) | S. Baird publishes the record before submission; C. Nyborg on the YSZ logs; license of the design files still open |
+| LaTeX source without internal notes | [`submission_tex/`](submission_tex/): comments, `\todo` notes and uncited `.bib` entries removed; rebuilt after the fourth request of 2026-12-31 and checked against the manuscript PDF | rerun after the last text edit |
 | Alt text, about 25-50 words | 26 entries, 21-59 words; Table S7 entry added (50 words). Longest: Table S1 (59), Table S3 (57), Table S2 (51); shortest Fig. S2 (21). Left as is because AIP says "about"; can be trimmed | none needed |
-| Highlight image, 8.0139 x 6.2739 in at 300 dpi or more, no third-party material | options in [`highlight_image/`](highlight_image/) | S. Baird picks one |
+| Highlight image, 8.0139 x 6.2739 in at 300 dpi or more, no third-party material | **Chosen: [`highlight_image/option_2.png`](highlight_image/option_2.png)**, the SEM image of as-annealed `Ni4N5_053` (S. Baird, 2026-12-31). `option_1.png` stays in the folder, not used | decided (S. Baird); upload with the revision |
 | Clean response letter | [`response_letter_clean.md`](response_letter_clean.md) | all authors |
 
 ## Prices
@@ -33,8 +35,10 @@ gives cost ratios.
 with reserved DOI
 [10.5281/zenodo.25837268](https://doi.org/10.5281/zenodo.25837268). It is
 **not published**, so the DOI does not resolve yet. It is separate from
-the repository snapshot (10.5281/zenodo.20878017), which stays. Proposed
-data license: CC BY 4.0, not yet confirmed. Data Availability, the SI
+the repository snapshot (10.5281/zenodo.20878017), which stays. Data
+license: **CC BY 4.0, confirmed by S. Baird on 31 Dec 2026** (fourth
+request), for the raw-data record only; Data Availability and the clean
+letter (A21) state it. Data Availability, the SI
 opening paragraph, the notes of Tables S4 and S7, the Fig. S8 caption and
 the clean letter (A21) now name it, and a `\todo` in Data Availability
 asks for it to be published before submission.
@@ -75,15 +79,19 @@ added.
    truncated on Box: the intact archives hold 72,017 patterns and 37,812
    were recovered from the truncated one (about 110,000 in all). The
    Fig. S8 caption, which said "more than 100,000 such patterns are
-   preserved", now gives these numbers.
+   preserved", now gives these numbers. One text note was left out of
+   `191231-200212.zip` in the deposit, so the deposited archives are not
+   all complete; the caption no longer calls the other three "intact".
 5. **The two YSZ micrographs and the tantalum heat curves.** **In the
    raw-data deposit.**
 6. **A tagged software release** (Reviewer 1, A21) and a new Zenodo version
    made from it, so that the DOI in the paper resolves to the revised
    files. **Still open.**
 
-**License.** The repository has an MIT license (`LICENSE` at the root,
-"Copyright (c) 2026 Vertical Cloud Lab @ BYU"). It reads as a software
-license; the authors should decide whether it also covers the design files
-and the data, or whether those get a separate license (for example CC BY
-4.0) in the Zenodo record. The SI no longer names a license.
+**License.** The raw-data record (10.5281/zenodo.25837268) is CC BY 4.0
+(confirmed by S. Baird, 31 Dec 2026). The repository has an MIT license
+(`LICENSE` at the root, "Copyright (c) 2026 Vertical Cloud Lab @ BYU"). It
+reads as a software license; **the license for the design files is still
+open**: whether MIT also covers them, or whether they get a separate one.
+The SI names no license; the main text's Data Availability names the
+raw-data license only.

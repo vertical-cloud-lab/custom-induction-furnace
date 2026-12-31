@@ -1,4 +1,10 @@
-# Highlight image options for the RSI revision (AIP upload form)
+# Highlight image for the RSI revision (AIP upload form)
+
+**Decision (31 Dec 2026, S. Baird, PR 21, fourth request): upload
+[`option_2.png`](option_2.png)**, the SEM image of as-annealed specimen
+`Ni4N5_053`. [`option_1.png`](option_1.png) (the crucible at temperature)
+stays in this folder for the record but is **not used**. Nothing has been
+uploaded by the agent; the file goes in with the revision.
 
 AIP asks for 8.0139 × 6.2739 in at 300 dpi or more, i.e. at least
 2404 × 1882 px (about 1.277:1), with no third-party material. Both options are
@@ -10,7 +16,7 @@ AI, inpainting, retouching or colour, brightness or contrast change, and
 nothing is upsampled. Both sources are on **main only** (they are not on this
 branch).
 
-| | `option_1.png` | `option_2.png` |
+| | `option_1.png` (not used) | `option_2.png` (**chosen**) |
 |---|---|---|
 | Shows | Crucible glowing inside the chamber during a 1200 °C nickel anneal | SEM of an as-annealed nickel sheet edge: through-thickness grains, grooved boundaries |
 | Source (branch) | `docs/data_log/IFrun041-060/IFrun043_extra/IFrun043_Ni4N5_028_endOfTest.jpg` (main) | `docs/student-work/W2020_Sprint6.pptx` (main), zip member `ppt/media/image10.tif` (slide 8) |
@@ -20,7 +26,7 @@ branch).
 | Scale factor | 0.795, **downsampled** (Lanczos): 2404/3024 = 0.79497 across, 1882/2367 = 0.79510 down (0.016 % aspect difference, under 0.3 px over the frame) | 1.000, **no resampling**: pixels identical to the source |
 | Colour | 8-bit RGB with the source's sRGB IEC61966-2.1 ICC profile, unadjusted | 8-bit grayscale as recorded, unadjusted |
 
-## Option 1: the crucible at temperature
+## Option 1: the crucible at temperature (not used)
 
 **What it shows.** The furnace's graphite crucible (sample assembly) glowing
 orange inside the vacuum chamber during the soak of nickel anneal IFrun043
@@ -41,7 +47,7 @@ upright, as the camera recorded it.
 - Without a caption, viewers may not see what is glowing.
 - It dates from the 2019–2020 nickel campaign, which ran on the earlier 10 kW vacuum-tube generator (not in frame). It does not show the 6 kW reference build of Fig. 1(b).
 
-## Option 2: as-annealed nickel (SEM)
+## Option 2: as-annealed nickel (SEM) (chosen)
 
 **What it shows.** A secondary-electron image (FEI Apreo, ETD, 20 kV, 650×,
 recorded 2020-03-05 04:38 per the TIFF's FEI metadata) of the edge and top
