@@ -92,8 +92,8 @@ Ordered by how much they affect the response.
    hypothesis that the anneal removes a deformed surface layer needs
    rewording. **S. Baird:** find a raw 4N5 foil (`Ni4N5_043` first; label
    caveats in the protocol) and, if one survives, an annealed specimen.
-3. **Grain-size statistics (YSZ done; Ni needs new data; R1.3, R2.2,
-   A5 item 3, A15).** YSZ: measured on the two micrographs in the
+3. **Grain-size statistics (YSZ done; Ni done from the EBSD maps; R1.3,
+   R2.2, A5 item 3, A15).** YSZ: measured on the two micrographs in the
    laboratory record (`Grain Growth Summary.pdf` pp. 13 and 14), since the
    annealed specimens no longer exist (C. Nyborg and R. Weber, email of
    2026-12-17). See R1.3 for the numbers, SI Sec. SIV.A and Fig. S11 for
@@ -117,9 +117,20 @@ Ordered by how much they affect the response.
    - (e) Optional: a micrograph of a surviving box-furnace specimen would
      put the 1600 °C / 228 h value on the same size definition.
 
-   Ni: statistics from the nickel micrographs (A5 item 3) still need new
-   analysis. S. Baird's answers on the 2019–2020 nickel runs (2026-12-29)
-   do not cover them.
+   Ni (done 2026-12-31, fifth request; S. Baird: "Compute from EBSD"): the
+   AI agent segmented the raw `.ang` files listed in
+   `ebsd_quality/ebsd_metrics.json` and the Fig. 4(b) scan (5° threshold,
+   CI ≥ 0.1, at least five points, no cleanup, grains cut by the map edge,
+   the specimen outline or an unindexed patch excluded; Σ3 twins counted
+   and merged). New SI Sec. SX, Table S8 and Fig. S13. Fig. 4(a)
+   (Ni4N5_034): 283 whole grains, mean ECD 21.9 ± 16.5 µm (median 16.4);
+   Fig. 4(b) (Ni4N5_069, side 1): 1275 grains, 43.3 ± 27.3 µm (median 35.7),
+   or 315 grains and 85.4 ± 47.6 µm with Σ3 twins merged; side 2 and
+   Ni4N5_028 also given. The merged means of Ni4N5_034 and Ni4N5_028 are
+   not quoted (whole grains cover less than half of the map). The maps of
+   the Fig. 6 specimen (Ni4N5_081) contain no whole grain, and no usable
+   map of unannealed foil exists, so there are no pre-anneal statistics.
+   Sensitivity, caveats and files: [`ni_grain_size/`](ni_grain_size/README.md).
 4. **XRD or Raman phase check of the annealed YSZ (not possible; R2.2).**
    Reviewer 2 says it "would strengthen" the demonstration. The annealed
    induction-furnace specimens, including the 2500 °C one, no longer exist
@@ -223,9 +234,17 @@ Ordered by how much they affect the response.
    repository does carry a license file: `LICENSE` at its root (MIT,
    "Copyright (c) 2026 Vertical Cloud Lab @ BYU", on this branch and on
    `main`; corrected 2026-12-31, the earlier draft said there was none).
-   The SI does not name a license (its licensing sentence was removed on
-   2026-08-12), and the authors should decide whether MIT also covers the
-   design files and data or whether those need a separate license.
+   **Licenses decided (S. Baird, 2026-12-31, fifth request):** code stays
+   MIT; the design files the lab made (CAD, wiring, drawings) are CC BY 4.0.
+   A new `LICENSE-DESIGN.md` at the repository root lists the covered files
+   and the third-party files that neither license covers (vendor manuals,
+   datasheets, quotes and pinouts, the supplier's KF40 STEP model, the
+   supplier's PLC wiring diagram in `docs/temp-control-modification/`, and
+   mixed decks with vendor images); the README names what each license
+   covers, and SI Sec. SVII now states the licenses and labels the STEP
+   model and the wiring diagram as the supplier's. The repository has no
+   lab-made native CAD. The Microsoft Office stock icons in the schematic
+   decks are excluded. Everything else stays under `LICENSE` as before.
    **Raw-data deposit (2026-12-31):** S. Baird prepared an unpublished
    Zenodo draft with reserved DOI `10.5281/zenodo.25837268`, separate from
    the repository snapshot (`10.5281/zenodo.20878017`, which stays). It
@@ -642,13 +661,13 @@ letter tells the editor that prices appear only in the SI tables.
 | A12 | Define ±1.3 °C; give n in caption | It is the sample standard deviation of the eight per-run soak means (n = 8, range 1199.8–1204.2 °C, SE of the mean 0.5 °C); the pooled within-run SD is 3.1 °C. Stated in Sec. IV and the SI Fig. S6 caption. | Done |
 | A13 | Quantify "absolute temperature still depends on emissivity" | See R1.2 (sensitivity analysis: SI Table S1). | Done |
 | A14 | Label mechanisms as hypotheses | "We surmise" → "We hypothesize"; "would" in place of "plausibly keeps"; new sentence saying they remain hypotheses and naming XPS/AES and a vacuum-only vs. argon-flow comparison as the tests. | Done |
-| A15 | Grain-size distributions, method, n, pre-anneal data | YSZ: see R1.3 (distributions, method, n, mean and median, spread for both micrographs; SI Sec. SIV.A, Fig. S11). No pre-anneal micrograph is in the record (action item 3). Ni: action item 3. | Done for YSZ (no pre-anneal data); Ni needs new data |
+| A15 | Grain-size distributions, method, n, pre-anneal data | YSZ: see R1.3 (distributions, method, n, mean and median, spread for both micrographs; SI Sec. SIV.A, Fig. S11). No pre-anneal micrograph is in the record (action item 3). Ni: from the raw EBSD maps (SI Sec. SX, Table S8, Fig. S13; action item 3); no usable pre-anneal map. | Done (no pre-anneal data for either material) |
 | A16 | Calibration/uncertainty evidence at 2500 °C | Sec. V A now states that the 2500 °C value is the pyrometer reading of the top tantalum face and carries the largest emissivity-ratio uncertainty (±38 °C for ±1 %; reads high for metals with K = 1); SI Table S1. No fixed-point check (not feasible; action item 1). Authors: confirm that the reading did not sit at the pyrometer's 2500 °C upper range limit, which the revised text now states (A8). | Done (confirm range limit) |
 | A17 | Box vs. induction furnace is not a controlled comparison | Reframed as a demonstration (Sec. V A, Conclusions); removed from the abstract. The box-furnace sizes are now identified as laboratory estimates that were not remeasured. | Done |
 | A18 | Cost claim needs numbers | The BOM total and the retrofit-only total are in SI Table S5. The commercial comparison and its basis are in SI Table S6, with a list of sources. The "small fraction of turn-key cost" claim stays removed, because the least expensive commercial systems cost less than the build. See R1.4. | Done (pending editor, item 5) |
 | A19 | "Every failure mode was a contact reaction" is too absolute | Now "The failures observed in the tested configurations were associated with contact reactions …, as summarized in the supplementary material", with the run record as SI Table S3. | Done (pending decision 6) |
 | A20 | Show power drift and pressure/gas stability over long soaks | Sec. IV and SI Fig. S7: command 1.054 ± 0.019 mA (20 h) and 1.107 ± 0.049 mA (40 h; unit corrected from V), drift +0.17 and −0.07 % per hour, over every reading of each soak (one definition since 2026-12-30; see the end of this file, item 6); flow 20.00–20.10 SCCM; chamber pressure was not logged (stated). Conclusions mention the < 0.2 %/h drift. | Done |
-| A21 | Archive contents (tagged software, wiring, interlocks, calibration data, raw EBSD, licenses, build guide) | See action item 8. Raw EBSD files, run logs and notes, Kikuchi archives, YSZ micrographs and tantalum heat curves are in the Zenodo draft `10.5281/zenodo.25837268` (unpublished; the DOI resolves only after S. Baird publishes it), now named in Data Availability with its CC BY 4.0 license (confirmed by S. Baird, 2026-12-31). One text note is not in the deposited `191231-200212.zip`. Still open: publishing the record, the tagged release, and the license for the design files. | Partly done; needs author action |
+| A21 | Archive contents (tagged software, wiring, interlocks, calibration data, raw EBSD, licenses, build guide) | See action item 8. Raw EBSD files, run logs and notes, Kikuchi archives, YSZ micrographs and tantalum heat curves are in the Zenodo draft `10.5281/zenodo.25837268` (unpublished; the DOI resolves only after S. Baird publishes it), now named in Data Availability with its CC BY 4.0 license (confirmed by S. Baird, 2026-12-31). One text note is not in the deposited `191231-200212.zip`. Licenses decided by S. Baird (2026-12-31, fifth request): code MIT (`LICENSE`), the lab's design files CC BY 4.0 (new `LICENSE-DESIGN.md`, which lists them and the third-party files it does not cover), stated in the README and SI Sec. SVII. Still open: publishing the record and the tagged release. | Partly done; needs author action |
 
 ---
 
@@ -714,7 +733,9 @@ and the new paragraph on the run-note bounds; SI Sec. SII.A and Table S1;
 "pyrometer-indicated" wording.
 
 **Status.** Done, without an independent validation (settled, action
-item 1). The optional optical-path schematic is not drawn. Aiming method
+item 1). The optical-path schematic the reviewer suggests is now SI
+Fig. S12 (new Sec. SIX), drawn by the AI agent from the elements and
+dimensions in SI Sec. SII.A and Fig. S1 (S. Baird to check it). Aiming method
 (S. Baird), working distance (photographs), and the unrecorded K and t90
 are now in Sec. II and SI Sec. SII.A.
 
