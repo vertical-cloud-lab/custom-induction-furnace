@@ -443,8 +443,9 @@ the furnace has since been disassembled and its components reused; we
 therefore report every furnace temperature as pyrometer-indicated, with
 the uncertainty budget and these bounds.
 
-**Change.** Abstract; Sec. II temperature paragraph; Sec. IV final
-paragraphs (including the run-note bounds, 2026-12-31); SI Sec. SII.A
+**Change.** Abstract (2026-12-31: "and the specimen can be hotter than
+the reading" added, eight words net); Sec. II temperature paragraph; Sec. IV
+final paragraphs (including the run-note bounds, 2026-12-31); SI Sec. SII.A
 (new paragraph on the crayon test and the melted specimens) and Table S1
 (last row); "pyrometer-indicated" on every
 temperature measured in the furnace (abstract, Secs. II, IV, and V, the
