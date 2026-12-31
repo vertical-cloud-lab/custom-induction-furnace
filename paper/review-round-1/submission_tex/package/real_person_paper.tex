@@ -533,6 +533,27 @@ bounds. Beyond these rough checks, the readings were not compared with a
 thermocouple or a calibrated fixed point, so all temperatures reported
 here are pyrometer-indicated values.
 
+\paragraph*{Use of AI tools.}
+An AI agent, Claude Opus 5.5 (\texttt{claude-opus-5-5}; Anthropic), run
+through Claude Code (versions 2.1.337 and 2.1.345) under the authors'
+direction, did parts of the analysis for this revision. It computed the
+soak statistics, command drift, and operating-curve fit (Figs.~S4--S7,
+Table~S4), the uncertainty budget (Table~S1), the pyrometer working
+distance from photographs (Sec.~II), the EBSD indexing statistics
+(Table~S2), and the YSZ grain sizes (Fig.~S11), for which it placed the
+segmentation markers and boundary corrections. It also extracted the
+melting observations from the run notes (Table~S7) and compiled the
+commercial prices (Table~S6). An Edison Scientific literature search
+(\texttt{job-futurehouse-paperqa3}, built by FutureHouse) summarized how
+carbon and alumina can lower the melting point of nickel; the melting
+discussion above cites only sources whose statements the agent then
+checked against the publications. We used these tools to work faster and
+to make the analyses reproducible; the scripts are in the development
+repository. The submitted version's figure scripts and statistics were
+first written with the GitHub Copilot coding agent (GitHub) and Claude
+(Anthropic). No AI tool generated or altered the images shown;
+Fig.~S11 overlays the traced boundaries on the recorded micrographs.
+
 \section{Microstructural validation}
 
 The furnace exists to change microstructure, so the decisive test is what
@@ -834,29 +855,6 @@ The authors have no conflicts to disclose.
 Ethics approval not required. This work did not involve human or animal
 subjects.
 
-\subsection*{Use of AI Tools}
-
-Parts of the data analysis were carried out by an AI agent, Claude Opus
-5.5 (model \texttt{claude-opus-5-5}; Anthropic), run through Claude Code
-(versions 2.1.337 and 2.1.345) in GitHub Actions under the authors'
-direction. For the revised manuscript, the agent wrote and ran the Python
-scripts that compute the EBSD indexing statistics from the raw
-orientation-map files (Sec.~V; Table~S2 of the supplementary material),
-the soak statistics, command drift, and operating-curve fit from the run
-logs (Sec.~IV; Figs.~S4--S7 and Table~S4), the uncertainty budget
-(Table~S1), the pyrometer working distance from photographs (Sec.~II), and
-the YSZ grain-size statistics, including the placement of segmentation
-markers and boundary corrections (Sec.~V\,A; Fig.~S11). It also extracted
-the melting observations from the run notes (Sec.~IV; Table~S7) and
-compiled the commercial prices from public sources (Table~S6). We used the
-agent to make these analyses faster and reproducible from the raw files.
-The scripts, inputs, and outputs are in the data repository. The figure
-scripts and statistics of the originally submitted version were first
-written with AI coding agents (GitHub Copilot coding agent and Claude). No
-AI tool was used to generate or alter the images shown; the micrographs
-and orientation maps are the recorded originals, and Fig.~S11 overlays the
-traced boundaries on them.
-
 \subsection*{Author Contributions}
 
 \textbf{Sterling G. Baird:}
@@ -876,7 +874,8 @@ repository (\url{https://github.com/vertical-cloud-lab/custom-induction-furnace}
 archived at Zenodo,
 \href{https://doi.org/10.5281/zenodo.20878017}{https://doi.org/10.5281/zenodo.20878017}.
 The raw data (EBSD scans, Kikuchi patterns, nickel run logs and notes,
-YSZ micrographs, and tantalum heat curves) are at Zenodo,
+YSZ micrographs, and tantalum heat curves) are at Zenodo under a CC BY 4.0
+license,
 \href{https://doi.org/10.5281/zenodo.25837268}{https://doi.org/10.5281/zenodo.25837268}.
 The YSZ heating logs named in SI Table~S3 are in neither
 deposit.

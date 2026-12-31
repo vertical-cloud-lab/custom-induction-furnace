@@ -794,30 +794,26 @@ here are pyrometer-indicated values.
 % conservative ones. Window reflection losses use Sellmeier dispersion of
 % fused silica and sapphire (o-ray). Details in SI Sec. SII.
 
-\paragraph{Use of AI tools.}
-An AI agent, Claude Opus 5.5 (model \texttt{claude-opus-5-5}; Anthropic),
-run through Claude Code (versions 2.1.337 and 2.1.345) under the authors'
-direction, carried out parts of the analysis for this revision. It
-computed the soak statistics, command drift, and operating-curve fit from
-the run logs (Figs.~S4--S7, Table~S4), the uncertainty budget
-(Table~S1), the pyrometer working distance from photographs (Sec.~II),
-the EBSD indexing statistics from the raw orientation-map files (Sec.~V;
-Table~S2), and the YSZ grain sizes (Sec.~V\,A; Fig.~S11), for which it
-placed the segmentation markers and boundary corrections. It also
-extracted the melting observations from the run notes (Table~S7) and
-compiled the commercial prices from public sources (Table~S6). A
-literature search on the Edison Scientific platform (job
-\texttt{job-futurehouse-paperqa3}, built by FutureHouse) summarized how
-carbon and alumina can lower the melting point of nickel, for the bounds
-above; the melting discussion cites only sources whose statements the
-agent then checked against the original publications. We used these
-tools to speed up the analyses and the literature survey and to make the
-analyses reproducible; the scripts are in the development repository
-(Data Availability). The figure scripts and statistics of the submitted
-version were first written with the GitHub Copilot coding agent (GitHub)
-and Claude (Anthropic). No AI tool generated or altered the images
-shown; Fig.~S11 overlays the traced boundaries on the recorded
-micrographs.
+\paragraph*{Use of AI tools.}
+An AI agent, Claude Opus 5.5 (\texttt{claude-opus-5-5}; Anthropic), run
+through Claude Code (versions 2.1.337 and 2.1.345) under the authors'
+direction, did parts of the analysis for this revision. It computed the
+soak statistics, command drift, and operating-curve fit (Figs.~S4--S7,
+Table~S4), the uncertainty budget (Table~S1), the pyrometer working
+distance from photographs (Sec.~II), the EBSD indexing statistics
+(Table~S2), and the YSZ grain sizes (Fig.~S11), for which it placed the
+segmentation markers and boundary corrections. It also extracted the
+melting observations from the run notes (Table~S7) and compiled the
+commercial prices (Table~S6). An Edison Scientific literature search
+(\texttt{job-futurehouse-paperqa3}, built by FutureHouse) summarized how
+carbon and alumina can lower the melting point of nickel; the melting
+discussion above cites only sources whose statements the agent then
+checked against the publications. We used these tools to work faster and
+to make the analyses reproducible; the scripts are in the development
+repository. The submitted version's figure scripts and statistics were
+first written with the GitHub Copilot coding agent (GitHub) and Claude
+(Anthropic). No AI tool generated or altered the images shown;
+Fig.~S11 overlays the traced boundaries on the recorded micrographs.
 % Use of AI tools (AIP AI policy: disclose AI use that could affect the
 % findings, e.g. "analysis of content, data, or images" or "extracting or
 % synthesizing information", in the Methods, with the tool's name, version
@@ -838,8 +834,10 @@ micrographs.
 % but no version, so none is given. Sources of the melting discussion,
 % checked by the agent: Greenidge et al. 2021, full text (Sec. 3.1, p. 671:
 % "Ni92C8 and 1326 C"); Yamada et al. 2001, abstract ("nickel-carbon
-% (1329 C)"; full text closed); NIST-JANAF table for nickel (1728 K). Both
-% eutectic sources rechecked on 2026-12-31 (fourth request). The YSZ
+% (1329 C)"; full text closed); NIST-JANAF table Ni-001, the one cited
+% (crystal-liquid transition at 1728 K). All three rechecked on 2026-12-31
+% (fourth request). Trimmed by about 40 words to keep the main text at
+% 10 pages; \paragraph* because REVTeX numbers \paragraph ("a."). The YSZ
 % markers and corrections were placed by the agent, and S. Baird decided
 % (2026-12-31) that no person will check them separately; nothing here
 % says otherwise. Inventory: paper/review-round-1/ai_disclosure/.
