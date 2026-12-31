@@ -1,0 +1,1318 @@
+{
+ "shared_link": "https://byu.box.com/s/myzj1xxrty9phulplxjqhrgzeqg0y32u",
+ "root_folder_id": "56390371269",
+ "fetched_utc": "2026-12-31T00:51:55Z",
+ "files": [
+  {
+   "box_path": "191116_Ni200_002_side1/x.ang",
+   "status": "not found: file 'x.ang' in '191116_Ni200_002_side1'"
+  },
+  {
+   "box_path": "191119_Ni4N5_001_side1/x.ang",
+   "status": "not found: file 'x.ang' in '191119_Ni4N5_001_side1'"
+  },
+  {
+   "box_path": "191204_Ni4N5_001a_side1/x.ang",
+   "status": "not found: file 'x.ang' in '191204_Ni4N5_001a_side1'"
+  },
+  {
+   "box_path": "200215_Ni4N5_038/x.ang",
+   "status": "not found: file 'x.ang' in '200215_Ni4N5_038'"
+  },
+  {
+   "box_path": "200218_Ni4N5_039/x.ang",
+   "status": "not found: file 'x.ang' in '200218_Ni4N5_039'"
+  },
+  {
+   "box_path": "191116_Ni200_002_side1/reg1_step1um.ang",
+   "status": "ok",
+   "file_id": "559676457987",
+   "folder_id": "93743931875",
+   "listed_size": 3976422,
+   "listing_page": 1,
+   "download_seconds": 1.81,
+   "downloaded_size": 3976422,
+   "sha256": "0b89a7800f821a6f57106424ecdfbf9f0d62d4a105120a4c17eddcc727c19aa9",
+   "size_matches_listing": true
+  },
+  {
+   "box_path": "191116_Ni200_002_side1/reg1_coarse.ang",
+   "status": "ok",
+   "file_id": "559675970629",
+   "folder_id": "93743931875",
+   "listed_size": 179973,
+   "listing_page": 1,
+   "download_seconds": 0.61,
+   "downloaded_size": 179973,
+   "sha256": "b8a591bed601f74ad2944999666cfb5a648a9e1e5fe01f043e2949f2046ccaf0",
+   "size_matches_listing": true
+  },
+  {
+   "box_path": "191116_Ni200_002_side1/reg1_step1_OIMscreenshot.JPG",
+   "status": "ok",
+   "file_id": "559676333640",
+   "folder_id": "93743931875",
+   "listed_size": 205645,
+   "listing_page": 1,
+   "download_seconds": 0.89,
+   "downloaded_size": 205645,
+   "sha256": "5ca83086bf4a807e7bc6158a7b783102f5572bd127da3a50b7254132c27edba4",
+   "size_matches_listing": true
+  },
+  {
+   "box_path": "191119_Ni4N5_001_side1/reg1.ang",
+   "status": "ok",
+   "file_id": "617359749345",
+   "folder_id": "103642070633",
+   "listed_size": 284882,
+   "listing_page": 1,
+   "download_seconds": 0.69,
+   "downloaded_size": 284882,
+   "sha256": "e0efec7a018635c9846287b20b77419e9918d830c79726c9343c1904a0e0118a",
+   "size_matches_listing": true
+  },
+  {
+   "box_path": "191119_Ni4N5_001_side1/Scan2.ang",
+   "status": "ok",
+   "file_id": "617359926555",
+   "folder_id": "103642070633",
+   "listed_size": 239941,
+   "listing_page": 1,
+   "download_seconds": 0.59,
+   "downloaded_size": 239941,
+   "sha256": "347de606890795f006e141dc5972176662f4c0f2dba70488c3b0c6dac9b01a5c",
+   "size_matches_listing": true
+  },
+  {
+   "box_path": "191119_Ni4N5_001_side1/reg1_IQ.bmp",
+   "status": "ok",
+   "file_id": "617359600578",
+   "folder_id": "103642070633",
+   "listed_size": 1241142,
+   "listing_page": 1,
+   "download_seconds": 0.67,
+   "downloaded_size": 1241142,
+   "sha256": "feb58131e15ccef183ab6d65b96f4d867c440e2038d2cc4369a4dfd796dfe3fc",
+   "size_matches_listing": true
+  },
+  {
+   "box_path": "191119_Ni4N5_001_side1/reg1_IPF.bmp",
+   "status": "ok",
+   "file_id": "617359790659",
+   "folder_id": "103642070633",
+   "listed_size": 1241142,
+   "listing_page": 1,
+   "download_seconds": 0.61,
+   "downloaded_size": 1241142,
+   "sha256": "87fc601938f0d146ff11e73eea821cdeffd63c2392bda3c9afb1bbe39ebdfae3",
+   "size_matches_listing": true
+  },
+  {
+   "box_path": "191204_Ni4N5_001a_side1/reg1.ang",
+   "status": "ok",
+   "file_id": "617382759429",
+   "folder_id": "103645053910",
+   "listed_size": 1064177,
+   "listing_page": 1,
+   "download_seconds": 0.64,
+   "downloaded_size": 1064177,
+   "sha256": "45b9e2839765e199533c80413d3d4f7e04843d9a8979accce3ac0347302ff711",
+   "size_matches_listing": true
+  },
+  {
+   "box_path": "191204_Ni4N5_001a_side1/reg2.ang",
+   "status": "ok",
+   "file_id": "617382374433",
+   "folder_id": "103645053910",
+   "listed_size": 479271,
+   "listing_page": 1,
+   "download_seconds": 0.71,
+   "downloaded_size": 479271,
+   "sha256": "2f997d2dc7b1c44fe6cec7f5361cd02be98012f668ee9b2c6df949a3b8e04240",
+   "size_matches_listing": true
+  },
+  {
+   "box_path": "191204_Ni4N5_001a_side1/reg1_SEM_screenshot.JPG",
+   "status": "ok",
+   "file_id": "617382688566",
+   "folder_id": "103645053910",
+   "listed_size": 515841,
+   "listing_page": 1,
+   "download_seconds": 0.67,
+   "downloaded_size": 515841,
+   "sha256": "2cb9ac34590f7eb4a64570225ad41cd39d36bcf9b0b777657f99235b470c1718",
+   "size_matches_listing": true
+  },
+  {
+   "box_path": "191204_Ni4N5_001a_side1/reg2_SEM_screenshot.JPG",
+   "status": "ok",
+   "file_id": "617389148752",
+   "folder_id": "103645053910",
+   "listed_size": 524913,
+   "listing_page": 1,
+   "download_seconds": 0.65,
+   "downloaded_size": 524913,
+   "sha256": "dc5ba0fbd5c98252bb38a2d5b47d688e53765e7fcfacbeaf4e16657b74fd4d08",
+   "size_matches_listing": true
+  },
+  {
+   "box_path": "191204_Ni4N5_001a_side1/reg1/x",
+   "status": "not found: file 'x' in '191204_Ni4N5_001a_side1/reg1'"
+  },
+  {
+   "box_path": "200303_Ni4N5_034_specialHolder1stTry/reg1.ang",
+   "status": "ok",
+   "file_id": "628647386729",
+   "folder_id": "105824749679",
+   "listed_size": 2928184,
+   "listing_page": 1,
+   "download_seconds": 1.01,
+   "downloaded_size": 2928184,
+   "sha256": "303d34fcacff3b22df5b7e1592ad2cd2b6631d1cddc808954ac3e0e14434889b",
+   "size_matches_listing": true
+  },
+  {
+   "box_path": "200205_Ni4N5_028_s1/reg1_step5um.ang",
+   "status": "ok",
+   "file_id": "617383506644",
+   "folder_id": "103645388900",
+   "listed_size": 4218667,
+   "listing_page": 1,
+   "download_seconds": 1.0,
+   "downloaded_size": 4218667,
+   "sha256": "bba4a1c599f4ad3ed0fa517b8dc46d15d5089662e4ee023efc621a584b9cb37c",
+   "size_matches_listing": true
+  }
+ ],
+ "folder_listings": {
+  "191116_Ni200_002_side1": [
+   {
+    "type": "file",
+    "id": "559676701939",
+    "name": "reg1_step1um_ExtraSlns.txt",
+    "size": 4056381,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "559676702459",
+    "name": "reg1_step1um.zip",
+    "size": 435056880,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "559676587494",
+    "name": "reg1_step1um.osc",
+    "size": 19489239,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "559676609077",
+    "name": "reg1_step1um.oim",
+    "size": 18962944,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "559676185834",
+    "name": "reg1_step1um.ohp",
+    "size": 16155213,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "559676457987",
+    "name": "reg1_step1um.ang",
+    "size": 3976422,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "559676333640",
+    "name": "reg1_step1_OIMscreenshot.JPG",
+    "size": 205645,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "559673659629",
+    "name": "reg1_coarse_ExtraSlns.txt",
+    "size": 179676,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "559676643494",
+    "name": "reg1_coarse.osc",
+    "size": 1870527,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "559676333189",
+    "name": "reg1_coarse.ohp",
+    "size": 712253,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "559675970629",
+    "name": "reg1_coarse.ang",
+    "size": 179973,
+    "page": 1
+   }
+  ],
+  "191119_Ni4N5_001_side1": [
+   {
+    "type": "file",
+    "id": "617354250803",
+    "name": "Scan2_ExtraSlns.txt",
+    "size": 241893,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617359810906",
+    "name": "Scan2.osc",
+    "size": 2156839,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617360062041",
+    "name": "Scan2.ohp",
+    "size": 1125817,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617359926555",
+    "name": "Scan2.ang",
+    "size": 239941,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617359600578",
+    "name": "reg1_IQ.bmp",
+    "size": 1241142,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617359790659",
+    "name": "reg1_IPF.bmp",
+    "size": 1241142,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617354236403",
+    "name": "reg1_ExtraSlns.txt",
+    "size": 274815,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617360052760",
+    "name": "reg1.osc",
+    "size": 2330807,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617359707669",
+    "name": "reg1.oim",
+    "size": 2344448,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617360053152",
+    "name": "reg1.ohp",
+    "size": 1067324,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617359749345",
+    "name": "reg1.ang",
+    "size": 284882,
+    "page": 1
+   }
+  ],
+  "191204_Ni4N5_001a_side1": [
+   {
+    "type": "folder",
+    "id": "103644563733",
+    "name": "reg1",
+    "size": 551637,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617389148752",
+    "name": "reg2_SEM_screenshot.JPG",
+    "size": 524913,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617382257529",
+    "name": "reg2_ExtraSlns.txt",
+    "size": 486483,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617382164335",
+    "name": "reg2.osc",
+    "size": 3271655,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617382729484",
+    "name": "reg2.ohp",
+    "size": 2141071,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617382374433",
+    "name": "reg2.ang",
+    "size": 479271,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617382688566",
+    "name": "reg1_SEM_screenshot.JPG",
+    "size": 515841,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617373587060",
+    "name": "reg1_ExtraSlns.txt",
+    "size": 1084194,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617382539815",
+    "name": "reg1.zip",
+    "size": 132646403,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617382379088",
+    "name": "reg1.osc",
+    "size": 5996271,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617382418318",
+    "name": "reg1.ohp",
+    "size": 4816607,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617382759429",
+    "name": "reg1.ang",
+    "size": 1064177,
+    "page": 1
+   }
+  ],
+  "200215_Ni4N5_038": [
+   {
+    "type": "file",
+    "id": "617381483641",
+    "name": "IMG_200215141257805.jpg",
+    "size": 1065113,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617381770752",
+    "name": "IMG_200215141218379.jpg",
+    "size": 907395,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617373765789",
+    "name": "Thumbs.db",
+    "size": 27136,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617381226945",
+    "name": "systemParameters.par",
+    "size": 64855,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617381283142",
+    "name": "reg1a2_compuRot.JPG",
+    "size": 469712,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617381303370",
+    "name": "ETD_topview.tif",
+    "size": 20203636,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617381345763",
+    "name": "ETD_reg2_15mm_80kx_tilt0_rot180_post2ptAlign_stageCoord.tif",
+    "size": 5062663,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617380942952",
+    "name": "ETD_reg2_15mm_10kx_tilt0_rot180_post2ptAlign.tif",
+    "size": 5062658,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617379179320",
+    "name": "ETD_reg2_15mm_10kx_tilt0_rot0_post2ptAlign.tif",
+    "size": 5062672,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617381020244",
+    "name": "ETD_reg2_10mm_10kx_tilt0_rot180_post2ptAlign.tif",
+    "size": 20203624,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617379377570",
+    "name": "ETD_reg2_10mm_10kx_tilt0_rot0_post2ptAlign_001.tif",
+    "size": 20203640,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617380724982",
+    "name": "ETD_reg2_10mm_10kx_tilt0_rot0.tif",
+    "size": 20203641,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617380876751",
+    "name": "ETD_reg1a_15mm_2500x_tilt20_rot0_001.tif",
+    "size": 5062686,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617380843749",
+    "name": "ETD_reg1a_15mm_2500x_tilt20_rot0.tif",
+    "size": 20203648,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617381504914",
+    "name": "ETD_reg1a2_15mm_3500x_tilt0_rot0_postRot.tif",
+    "size": 20203644,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617381551700",
+    "name": "ETD_reg1a2_15mm_3500x_tilt0_rot0.tif",
+    "size": 20203641,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617380681782",
+    "name": "ETD_reg1a2_15mm_3500x_tilt0_rot-180.tif",
+    "size": 20203638,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617381167061",
+    "name": "ETD_reg1a2_10mm_3500x_tilt0_rot33.tif",
+    "size": 20203643,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617380708474",
+    "name": "ETD_reg1a1a_15mm_50kx_tilt20_rot58.tif",
+    "size": 20203660,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617381044062",
+    "name": "ETD_reg1a1a_15mm_50kx_tilt0_rot58_postTilt.tif",
+    "size": 20203675,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617381219270",
+    "name": "ETD_reg1a1a_15mm_50kx_tilt0.tif",
+    "size": 20203638,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617387652983",
+    "name": "ETD_reg1a1a.tif",
+    "size": 20203640,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617380986785",
+    "name": "ETD_reg1a1.tif",
+    "size": 20203648,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617387593691",
+    "name": "ETD_reg1a.tif",
+    "size": 20203640,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617381085461",
+    "name": "CCD_topview.tif",
+    "size": 20202394,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617379004555",
+    "name": "CCD.tif",
+    "size": 2057812,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617380816575",
+    "name": "alignments.par",
+    "size": 65085,
+    "page": 2
+   }
+  ],
+  "200218_Ni4N5_039": [
+   {
+    "type": "file",
+    "id": "618984908432",
+    "name": "raw_EBSD_detector_tilt60_inserted.JPG",
+    "size": 54225,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "618997362572",
+    "name": "dynBckgdSubtract_EBSD_detector_tilt60_inserted.JPG",
+    "size": 62076,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "618978175556",
+    "name": "dynBckgdSubtract_EBSD_detector.JPG",
+    "size": 54884,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "618986673284",
+    "name": "IMG_200218175007765.jpg",
+    "size": 1735574,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "618990245811",
+    "name": "IMG_200218174944206.jpg",
+    "size": 911975,
+    "page": 1
+   }
+  ],
+  "191204_Ni4N5_001a_side1/reg1": [
+   {
+    "type": "file",
+    "id": "617373303817",
+    "name": "reg1_x0y4676.jpg",
+    "size": 11617,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617381820272",
+    "name": "reg1_x0y4589.jpg",
+    "size": 11239,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617381955760",
+    "name": "reg1_x0y4503.jpg",
+    "size": 11457,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617381792185",
+    "name": "reg1_x0y4416.jpg",
+    "size": 11817,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617388172453",
+    "name": "reg1_x0y4330.jpg",
+    "size": 12049,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617378588400",
+    "name": "reg1_x0y433.jpg",
+    "size": 12078,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617381936176",
+    "name": "reg1_x0y4243.jpg",
+    "size": 12146,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617382452398",
+    "name": "reg1_x0y4156.jpg",
+    "size": 11891,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617380188035",
+    "name": "reg1_x0y4070.jpg",
+    "size": 11255,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617382456177",
+    "name": "reg1_x0y3983.jpg",
+    "size": 11255,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617381721785",
+    "name": "reg1_x0y3897.jpg",
+    "size": 11527,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617381766290",
+    "name": "reg1_x0y3810.jpg",
+    "size": 11879,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617388717945",
+    "name": "reg1_x0y3723.jpg",
+    "size": 11989,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617382076684",
+    "name": "reg1_x0y3637.jpg",
+    "size": 11788,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617380003160",
+    "name": "reg1_x0y3550.jpg",
+    "size": 11670,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617373077488",
+    "name": "reg1_x0y3464.jpg",
+    "size": 11116,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617377828594",
+    "name": "reg1_x0y346.jpg",
+    "size": 11683,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617384925097",
+    "name": "reg1_x0y3377.jpg",
+    "size": 10872,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617373251987",
+    "name": "reg1_x0y3290.jpg",
+    "size": 11633,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617382074608",
+    "name": "reg1_x0y3204.jpg",
+    "size": 11581,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617382005695",
+    "name": "reg1_x0y3117.jpg",
+    "size": 11552,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617378477618",
+    "name": "reg1_x0y3031.jpg",
+    "size": 10795,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617382059763",
+    "name": "reg1_x0y2944.jpg",
+    "size": 10755,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617381640375",
+    "name": "reg1_x0y2857.jpg",
+    "size": 11052,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617382156784",
+    "name": "reg1_x0y2771.jpg",
+    "size": 11138,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617378652228",
+    "name": "reg1_x0y2684.jpg",
+    "size": 12108,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617381898744",
+    "name": "reg1_x0y2598.jpg",
+    "size": 11726,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617381880593",
+    "name": "reg1_x0y259.jpg",
+    "size": 10863,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617381850929",
+    "name": "reg1_x0y2511.jpg",
+    "size": 11186,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617381770219",
+    "name": "reg1_x0y2424.jpg",
+    "size": 11669,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617382439641",
+    "name": "reg1_x0y2338.jpg",
+    "size": 11536,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617382355377",
+    "name": "reg1_x0y2251.jpg",
+    "size": 11310,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617381692575",
+    "name": "reg1_x0y2165.jpg",
+    "size": 11369,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617377186690",
+    "name": "reg1_x0y2078.jpg",
+    "size": 11567,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617373143989",
+    "name": "reg1_x0y1991.jpg",
+    "size": 11398,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617382001729",
+    "name": "reg1_x0y1905.jpg",
+    "size": 11828,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617382265218",
+    "name": "reg1_x0y1818.jpg",
+    "size": 11289,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617381880666",
+    "name": "reg1_x0y1732.jpg",
+    "size": 11605,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617381542785",
+    "name": "reg1_x0y173.jpg",
+    "size": 10738,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617375726301",
+    "name": "reg1_x0y1645.jpg",
+    "size": 11726,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617382052906",
+    "name": "reg1_x0y1558.jpg",
+    "size": 11517,
+    "page": 3
+   },
+   {
+    "type": "file",
+    "id": "617381428796",
+    "name": "reg1_x0y1472.jpg",
+    "size": 11400,
+    "page": 3
+   },
+   {
+    "type": "file",
+    "id": "617373022288",
+    "name": "reg1_x0y1385.jpg",
+    "size": 11802,
+    "page": 3
+   },
+   {
+    "type": "file",
+    "id": "617381911138",
+    "name": "reg1_x0y1299.jpg",
+    "size": 11684,
+    "page": 3
+   },
+   {
+    "type": "file",
+    "id": "617381879110",
+    "name": "reg1_x0y1212.jpg",
+    "size": 11513,
+    "page": 3
+   },
+   {
+    "type": "file",
+    "id": "617381919484",
+    "name": "reg1_x0y1125.jpg",
+    "size": 11446,
+    "page": 3
+   },
+   {
+    "type": "file",
+    "id": "617382100493",
+    "name": "reg1_x0y1039.jpg",
+    "size": 11253,
+    "page": 3
+   },
+   {
+    "type": "file",
+    "id": "617381534927",
+    "name": "reg1_x0y0.jpg",
+    "size": 11270,
+    "page": 3
+   }
+  ],
+  "200303_Ni4N5_034_specialHolder1stTry": [
+   {
+    "type": "file",
+    "id": "628646175250",
+    "name": "Thumbs.db",
+    "size": 18944,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "628647491544",
+    "name": "sampTilt70_navMontage_grphx.tif",
+    "size": 26962539,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "628633730668",
+    "name": "sampTilt70_navMontage.tif",
+    "size": 26962539,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "628636586190",
+    "name": "reg2_otherSide.tif",
+    "size": 26962552,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "628636661783",
+    "name": "reg1_otherSide_IPF.bmp",
+    "size": 3141686,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "628644909944",
+    "name": "reg1_otherSide_ExtraSlns.txt",
+    "size": 2852124,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "628647677639",
+    "name": "reg1_otherSide.osc",
+    "size": 14606751,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "628636518427",
+    "name": "reg1_otherSide.ohp",
+    "size": 12658847,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "628645257908",
+    "name": "reg1_otherSide.ang",
+    "size": 2939949,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "628647160810",
+    "name": "reg1_IPF.bmp",
+    "size": 3141686,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "628636759766",
+    "name": "reg1_ExtraSlns.txt",
+    "size": 2983068,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "628642769192",
+    "name": "reg1_CCD.JPG",
+    "size": 419700,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "628647508245",
+    "name": "reg1.tif",
+    "size": 1701875,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "628636532886",
+    "name": "reg1.osc",
+    "size": 14630287,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "628633771336",
+    "name": "reg1.oim",
+    "size": 122146304,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "628645416606",
+    "name": "reg1.ohp",
+    "size": 12066015,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "628647386729",
+    "name": "reg1.ang",
+    "size": 2928184,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "628647385528",
+    "name": "README.txt",
+    "size": 818,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "628646992088",
+    "name": "OIM_shadowing_hough.JPG",
+    "size": 238274,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "628636336589",
+    "name": "OIM_shadowing_bands.JPG",
+    "size": 258023,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "628647029229",
+    "name": "OIM_shadowing.JPG",
+    "size": 247417,
+    "page": 2
+   }
+  ],
+  "200205_Ni4N5_028_s1": [
+   {
+    "type": "file",
+    "id": "617376413178",
+    "name": "Thumbs.db",
+    "size": 18432,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617383368874",
+    "name": "reg1_step8um_ExtraSlns.txt",
+    "size": 1688694,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617383371129",
+    "name": "reg1_step8um.osc",
+    "size": 8768623,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617383698197",
+    "name": "reg1_step8um.ohp",
+    "size": 7741281,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617383376458",
+    "name": "reg1_step8um.ang",
+    "size": 1659918,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617381767160",
+    "name": "reg1_step5um_ExtraSlns.txt",
+    "size": 4298739,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617389796808",
+    "name": "reg1_step5um.osc",
+    "size": 20688151,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617375548018",
+    "name": "reg1_step5um.ohp",
+    "size": 19700049,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617383506644",
+    "name": "reg1_step5um.ang",
+    "size": 4218667,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617383557185",
+    "name": "reg1_step50um_ExtraSlns.txt",
+    "size": 45756,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617389314646",
+    "name": "reg1_step50um.osc",
+    "size": 1262639,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617383450644",
+    "name": "reg1_step50um.ohp",
+    "size": 208450,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617383643917",
+    "name": "reg1_step50um.ang",
+    "size": 48022,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617374826977",
+    "name": "reg1_step3um_ExtraSlns.txt",
+    "size": 11941014,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617383537255",
+    "name": "reg1_step3um.txt",
+    "size": 58,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617379381600",
+    "name": "reg1_step3um.osc",
+    "size": 55493199,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617379438609",
+    "name": "reg1_step3um.ohp",
+    "size": 54618945,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617383391545",
+    "name": "reg1_step3um.ang",
+    "size": 11687533,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617383404125",
+    "name": "reg1_OIM_ETD.bmp",
+    "size": 27000054,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617383937217",
+    "name": "reg1.oim",
+    "size": 82488320,
+    "page": 1
+   },
+   {
+    "type": "file",
+    "id": "617383723306",
+    "name": "70tilt_centerFiducial_650x_20kV.tif",
+    "size": 6760578,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617388554465",
+    "name": "0tilt_overview_17x.tif",
+    "size": 26962582,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617373853267",
+    "name": "0tilt_centerFiducial_120x_5kV.tif",
+    "size": 6760549,
+    "page": 2
+   },
+   {
+    "type": "file",
+    "id": "617383587484",
+    "name": "0tilt_centerFiducial_120x_20kV.tif",
+    "size": 6760546,
+    "page": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,527 @@
+%aipnum4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+%Control: key (0)
+%Control: author (8) initials jnrlst
+%Control: editor formatted (1) identically to author
+%Control: production of article title (0) allowed
+%Control: page (1) range
+%Control: year (1) truncated
+%Control: production of eprint (0) enabled
+\begin{thebibliography}{37}%
+\makeatletter
+\providecommand \@ifxundefined [1]{%
+ \@ifx{#1\undefined}
+}%
+\providecommand \@ifnum [1]{%
+ \ifnum #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \@ifx [1]{%
+ \ifx #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \natexlab [1]{#1}%
+\providecommand \enquote  [1]{``#1''}%
+\providecommand \bibnamefont  [1]{#1}%
+\providecommand \bibfnamefont [1]{#1}%
+\providecommand \citenamefont [1]{#1}%
+\providecommand \href@noop [0]{\@secondoftwo}%
+\providecommand \href [0]{\begingroup \@sanitize@url \@href}%
+\providecommand \@href[1]{\@@startlink{#1}\@@href}%
+\providecommand \@@href[1]{\endgroup#1\@@endlink}%
+\providecommand \@sanitize@url [0]{\catcode `\\12\catcode `\$12\catcode
+  `\&12\catcode `\#12\catcode `\^12\catcode `\_12\catcode `\%12\relax}%
+\providecommand \@@startlink[1]{}%
+\providecommand \@@endlink[0]{}%
+\providecommand \url  [0]{\begingroup\@sanitize@url \@url }%
+\providecommand \@url [1]{\endgroup\@href {#1}{\urlprefix }}%
+\providecommand \urlprefix  [0]{URL }%
+\providecommand \Eprint [0]{\href }%
+\providecommand \doibase [0]{https://doi.org/}%
+\providecommand \selectlanguage [0]{\@gobble}%
+\providecommand \bibinfo  [0]{\@secondoftwo}%
+\providecommand \bibfield  [0]{\@secondoftwo}%
+\providecommand \translation [1]{[#1]}%
+\providecommand \BibitemOpen [0]{}%
+\providecommand \bibitemStop [0]{}%
+\providecommand \bibitemNoStop [0]{.\EOS\space}%
+\providecommand \EOS [0]{\spacefactor3000\relax}%
+\providecommand \BibitemShut  [1]{\csname bibitem#1\endcsname}%
+\let\auto@bib@innerbib\@empty
+%</preamble>
+\bibitem [{\citenamefont {Liu}\ \emph {et~al.}(2021)\citenamefont {Liu},
+  \citenamefont {Ke}, \citenamefont {Li}, \citenamefont {Song},\ and\
+  \citenamefont {Ruan}}]{liu2021studyofgrain}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Y.-X.}\ \bibnamefont
+  {Liu}}, \bibinfo {author} {\bibfnamefont {Z.-J.}\ \bibnamefont {Ke}},
+  \bibinfo {author} {\bibfnamefont {R.-H.}\ \bibnamefont {Li}}, \bibinfo
+  {author} {\bibfnamefont {J.-Q.}\ \bibnamefont {Song}},\ and\ \bibinfo
+  {author} {\bibfnamefont {J.-J.}\ \bibnamefont {Ruan}},\ }\bibfield  {title}
+  {\enquote {\bibinfo {title} {Study of grain growth in a ni-based superalloy
+  by experiments and cellular automaton model},}\ }\href
+  {https://doi.org/10.3390/ma14226922} {\bibfield  {journal} {\bibinfo
+  {journal} {Materials}\ }\textbf {\bibinfo {volume} {14}},\ \bibinfo {pages}
+  {6922} (\bibinfo {year} {2021})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont
+  {Mohrbacher}(2026)}]{mohrbacher2026applicationofmicroalloying}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Mohrbacher}},\ }\bibfield  {title} {\enquote {\bibinfo {title} {Application
+  of microalloying for controlling recrystallization and grain growth during
+  downstream steel processing},}\ }\href
+  {https://doi.org/10.1007/s11661-026-08172-5} {\bibfield  {journal} {\bibinfo
+  {journal} {Metallurgical and Materials Transactions A}\ }\textbf {\bibinfo
+  {volume} {57}},\ \bibinfo {pages} {2548--2571} (\bibinfo {year}
+  {2026})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Alogab}\ \emph {et~al.}(2007)\citenamefont {Alogab},
+  \citenamefont {Matlock}, \citenamefont {Speer},\ and\ \citenamefont
+  {Kleebe}}]{alogab2007theinfluenceof}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.}~\bibnamefont
+  {Alogab}}, \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Matlock}},
+  \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Speer}},\ and\ \bibinfo
+  {author} {\bibfnamefont {H.}~\bibnamefont {Kleebe}},\ }\bibfield  {title}
+  {\enquote {\bibinfo {title} {The influence of niobium microalloying on
+  austenite grain coarsening behavior of ti-modified sae 8620 steel},}\ }\href
+  {https://doi.org/10.2355/isijinternational.47.307} {\bibfield  {journal}
+  {\bibinfo  {journal} {Isij International}\ }\textbf {\bibinfo {volume}
+  {47}},\ \bibinfo {pages} {307--316} (\bibinfo {year} {2007})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Tian}\ \emph {et~al.}(2009)\citenamefont {Tian},
+  \citenamefont {Jia}, \citenamefont {Liu},\ and\ \citenamefont
+  {Hu}}]{tian2009experimentalandsimulation}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Tian}}, \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Jia}}, \bibinfo
+  {author} {\bibfnamefont {J.}~\bibnamefont {Liu}},\ and\ \bibinfo {author}
+  {\bibfnamefont {B.}~\bibnamefont {Hu}},\ }\bibfield  {title} {\enquote
+  {\bibinfo {title} {Experimental and simulation on the grain growth of p/m
+  nickel-base superalloy during the heat treatment process},}\ }\href
+  {https://doi.org/10.1016/j.matdes.2008.06.007} {\bibfield  {journal}
+  {\bibinfo  {journal} {Materials \& Design}\ }\textbf {\bibinfo {volume}
+  {30}},\ \bibinfo {pages} {433--439} (\bibinfo {year} {2009})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Moore}\ \emph {et~al.}(2017)\citenamefont {Moore},
+  \citenamefont {Taylor}, \citenamefont {Tracy}, \citenamefont {Burke},\ and\
+  \citenamefont {Palmiere}}]{moore2017graincoarseningbehaviour}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {I.}~\bibnamefont
+  {Moore}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Taylor}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Tracy}}, \bibinfo
+  {author} {\bibfnamefont {M.}~\bibnamefont {Burke}},\ and\ \bibinfo {author}
+  {\bibfnamefont {E.}~\bibnamefont {Palmiere}},\ }\bibfield  {title} {\enquote
+  {\bibinfo {title} {Grain coarsening behaviour of solution annealed alloy 625
+  between 600–800 °c},}\ }\href {https://doi.org/10.1016/j.msea.2016.11.060}
+  {\bibfield  {journal} {\bibinfo  {journal} {Materials Science and Engineering
+  A-structural Materials Properties Microstructure and Processing}\ }\textbf
+  {\bibinfo {volume} {682}},\ \bibinfo {pages} {402--409} (\bibinfo {year}
+  {2017})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Zhornyak}\ and\ \citenamefont
+  {Oliker}(1982)}]{zhornyak1982reductionanddecarburization}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~F.}\ \bibnamefont
+  {Zhornyak}}\ and\ \bibinfo {author} {\bibfnamefont {V.~E.}\ \bibnamefont
+  {Oliker}},\ }\bibfield  {title} {\enquote {\bibinfo {title} {Reduction and
+  decarburization during the annealing of atomized iron-carbon alloy
+  powders},}\ }\href {https://doi.org/10.1007/bf00793720} {\bibfield  {journal}
+  {\bibinfo  {journal} {Soviet Powder Metallurgy and Metal Ceramics}\ }\textbf
+  {\bibinfo {volume} {21}},\ \bibinfo {pages} {84--93} (\bibinfo {year}
+  {1982})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Muramatsu}\ \emph {et~al.}(2005)\citenamefont
+  {Muramatsu}, \citenamefont {Wanikawa}, \citenamefont {Ohtaguchi},
+  \citenamefont {Okada},\ and\ \citenamefont
+  {Abe}}]{muramatsu2005gascontaminationdue}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont
+  {Muramatsu}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Wanikawa}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Ohtaguchi}}, \bibinfo
+  {author} {\bibfnamefont {H.}~\bibnamefont {Okada}},\ and\ \bibinfo {author}
+  {\bibfnamefont {F.}~\bibnamefont {Abe}},\ }\bibfield  {title} {\enquote
+  {\bibinfo {title} {Gas contamination due to milling atmospheres of mechanical
+  alloying and its effect on impact strength},}\ }\href
+  {https://doi.org/10.2320/matertrans.46.681} {\bibfield  {journal} {\bibinfo
+  {journal} {Materials Transactions}\ }\textbf {\bibinfo {volume} {46}},\
+  \bibinfo {pages} {681--686} (\bibinfo {year} {2005})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Rudnev}\ \emph {et~al.}(2002)\citenamefont {Rudnev},
+  \citenamefont {Loveless}, \citenamefont {Cook},\ and\ \citenamefont
+  {Black}}]{rudnev2017handbookofinduction}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {V.}~\bibnamefont
+  {Rudnev}}, \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Loveless}},
+  \bibinfo {author} {\bibfnamefont {R.~L.}\ \bibnamefont {Cook}},\ and\
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Black}},\ }\href
+  {https://doi.org/10.1201/9781420028904} {\emph {\bibinfo {title} {Handbook of
+  Induction Heating}}},\ \bibinfo {edition} {1st}\ ed.,\ Manufacturing
+  Engineering and Materials Processing\ (\bibinfo  {publisher} {Marcel
+  Dekker},\ \bibinfo {year} {2002})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Lucia}\ \emph {et~al.}(2014)\citenamefont {Lucia},
+  \citenamefont {Maussion}, \citenamefont {Dede},\ and\ \citenamefont
+  {Burdio}}]{lucia2014inductionheatingtechnology}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {O.}~\bibnamefont
+  {Lucia}}, \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Maussion}},
+  \bibinfo {author} {\bibfnamefont {E.~J.}\ \bibnamefont {Dede}},\ and\
+  \bibinfo {author} {\bibfnamefont {J.~M.}\ \bibnamefont {Burdio}},\ }\bibfield
+   {title} {\enquote {\bibinfo {title} {Induction heating technology and its
+  applications: Past developments, current technology, and future
+  challenges},}\ }\href {https://doi.org/10.1109/tie.2013.2281162} {\bibfield
+  {journal} {\bibinfo  {journal} {IEEE Transactions on Industrial Electronics}\
+  }\textbf {\bibinfo {volume} {61}},\ \bibinfo {pages} {2509--2520} (\bibinfo
+  {year} {2014})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Vankan}\ \emph {et~al.}(2024)\citenamefont {Vankan},
+  \citenamefont {van Hoorn}, \citenamefont {de~Wit},\ and\ \citenamefont
+  {Koenis}}]{vankan2024electromagneticinductionheating}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {W.}~\bibnamefont
+  {Vankan}}, \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {van Hoorn}},
+  \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {de~Wit}},\ and\ \bibinfo
+  {author} {\bibfnamefont {T.}~\bibnamefont {Koenis}},\ }\bibfield  {title}
+  {\enquote {\bibinfo {title} {Electromagnetic induction heating of {TP-CFRP}
+  laminates: {FEM} modelling and validation},}\ }in\ \href
+  {https://doi.org/10.71945/icas2024\_0032} {\emph {\bibinfo {booktitle}
+  {Proceedings of the 34th Congress of the International Council of the
+  Aeronautical Sciences (ICAS)}}}\ (\bibinfo  {publisher} {The International
+  Council of the Aeronautical Sciences (ICAS)},\ \bibinfo {year}
+  {2024})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Xu}\ \emph {et~al.}(2026)\citenamefont {Xu},
+  \citenamefont {Leonhardt}, \citenamefont {Birnbaum}, \citenamefont {Gruner},
+  \citenamefont {Kunke},\ and\ \citenamefont
+  {Clausmeyer}}]{xu2026designandoptimization}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont
+  {Xu}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Leonhardt}},
+  \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Birnbaum}}, \bibinfo
+  {author} {\bibfnamefont {J.}~\bibnamefont {Gruner}}, \bibinfo {author}
+  {\bibfnamefont {A.}~\bibnamefont {Kunke}},\ and\ \bibinfo {author}
+  {\bibfnamefont {T.}~\bibnamefont {Clausmeyer}},\ }\bibfield  {title}
+  {\enquote {\bibinfo {title} {Design and optimization of induction coil for
+  improved temperature uniformity in fast heating of sheet metal},}\ }\href
+  {https://doi.org/10.1007/s44245-026-00228-5} {\bibfield  {journal} {\bibinfo
+  {journal} {Discover Mechanical Engineering}\ }\textbf {\bibinfo {volume} {5}}
+  (\bibinfo {year} {2026}),\ 10.1007/s44245-026-00228-5}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {KANDA}\ and\ \citenamefont
+  {HASHIMOTO}(2007)}]{kanda2007developmentofhightemperature}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.}~\bibnamefont
+  {KANDA}}\ and\ \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {HASHIMOTO}},\ }\bibfield  {title} {\enquote {\bibinfo {title} {Development
+  of high-temperature and low-oxygen atmosphere controlled furnace and its
+  application to metal jointing technology},}\ }\href
+  {https://doi.org/10.1299/jamdsm.1.763} {\bibfield  {journal} {\bibinfo
+  {journal} {Journal of Advanced Mechanical Design Systems and Manufacturing}\
+  }\textbf {\bibinfo {volume} {1}},\ \bibinfo {pages} {763--774} (\bibinfo
+  {year} {2007})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Inaba}\ \emph {et~al.}(1986)\citenamefont {Inaba},
+  \citenamefont {Honma}, \citenamefont {Hatanaka},\ and\ \citenamefont
+  {Otake}}]{inaba1986effectsofthe}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Inaba}}, \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Honma}},
+  \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Hatanaka}},\ and\
+  \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Otake}},\ }\bibfield
+  {title} {\enquote {\bibinfo {title} {Effects of the annealing conditions on
+  the oxidation behavior of fe-36ni alloys},}\ }\href
+  {https://doi.org/10.1016/0169-4332(86)90105-4} {\bibfield  {journal}
+  {\bibinfo  {journal} {Applied Surface Science}\ }\textbf {\bibinfo {volume}
+  {27}},\ \bibinfo {pages} {164--179} (\bibinfo {year} {1986})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Tapetado}\ \emph {et~al.}(2016)\citenamefont
+  {Tapetado}, \citenamefont {Diaz-Alvarez}, \citenamefont {Miguelez},\ and\
+  \citenamefont {Vazquez}}]{tapetado2016twocolorpyrometerfor}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Tapetado}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Diaz-Alvarez}}, \bibinfo {author} {\bibfnamefont {M.~H.}\ \bibnamefont
+  {Miguelez}},\ and\ \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Vazquez}},\ }\bibfield  {title} {\enquote {\bibinfo {title} {Two-color
+  pyrometer for process temperature measurement during machining},}\ }\href
+  {https://doi.org/10.1109/jlt.2015.2513158} {\bibfield  {journal} {\bibinfo
+  {journal} {Journal of Lightwave Technology}\ }\textbf {\bibinfo {volume}
+  {34}},\ \bibinfo {pages} {1380--1386} (\bibinfo {year} {2016})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Belikov}\ \emph {et~al.}(2024)\citenamefont
+  {Belikov}, \citenamefont {Merges}, \citenamefont {Varentsov}, \citenamefont
+  {Major}, \citenamefont {Neumayer}, \citenamefont {Hesselbach}, \citenamefont
+  {Schanz},\ and\ \citenamefont
+  {Winkler}}]{belikov2024fastmultiwavelengthpyrometer}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Belikov}}, \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Merges}},
+  \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Varentsov}}, \bibinfo
+  {author} {\bibfnamefont {Z.}~\bibnamefont {Major}}, \bibinfo {author}
+  {\bibfnamefont {P.}~\bibnamefont {Neumayer}}, \bibinfo {author}
+  {\bibfnamefont {P.}~\bibnamefont {Hesselbach}}, \bibinfo {author}
+  {\bibfnamefont {M.}~\bibnamefont {Schanz}},\ and\ \bibinfo {author}
+  {\bibfnamefont {B.}~\bibnamefont {Winkler}},\ }\bibfield  {title} {\enquote
+  {\bibinfo {title} {Fast multi-wavelength pyrometer for dynamic temperature
+  measurements},}\ }\href {https://doi.org/10.1007/s10765-023-03323-x}
+  {\bibfield  {journal} {\bibinfo  {journal} {International Journal of
+  Thermophysics}\ }\textbf {\bibinfo {volume} {45}},\ \bibinfo {pages} {1--12}
+  (\bibinfo {year} {2024})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Ham}\ \emph {et~al.}(2016)\citenamefont {Ham},
+  \citenamefont {Ferte}, \citenamefont {Fricout}, \citenamefont {Depalo},\ and\
+  \citenamefont {Carteret}}]{ham2016insituspectralemissivity}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.~H.}\ \bibnamefont
+  {Ham}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Ferte}}, \bibinfo
+  {author} {\bibfnamefont {G.}~\bibnamefont {Fricout}}, \bibinfo {author}
+  {\bibfnamefont {L.}~\bibnamefont {Depalo}},\ and\ \bibinfo {author}
+  {\bibfnamefont {C.}~\bibnamefont {Carteret}},\ }\bibfield  {title} {\enquote
+  {\bibinfo {title} {In-situ spectral emissivity measurement of alloy steels
+  during annealing in controlled atmosphere},}\ }\href
+  {https://doi.org/10.21611/qirt.2016.041} {\bibfield  {journal} {\bibinfo
+  {journal} {Proceedings of the 2016 International Conference on Quantitative
+  InfraRed Thermography (QIRT 2016)}\ } (\bibinfo {year} {2016}),\
+  10.21611/qirt.2016.041}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Suleiman}(2025)}]{suleiman2025improvingpyrometryof}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {F.~K.}\ \bibnamefont
+  {Suleiman}},\ }\emph {\bibinfo {title} {Improving Pyrometry of Advanced High
+  Strength Steels During Intercritical Annealing}},\ \href
+  {https://hdl.handle.net/10012/21646} {Ph.D. thesis},\ \bibinfo  {school}
+  {Department of Mechanical and Mechatronics Engineering, University of
+  Waterloo}, \bibinfo {address} {Waterloo, Ontario, Canada} (\bibinfo {year}
+  {2025})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Usamentiaga}\ \emph {et~al.}(2014)\citenamefont
+  {Usamentiaga}, \citenamefont {Venegas}, \citenamefont {Guerediaga},
+  \citenamefont {Vega}, \citenamefont {Molleda},\ and\ \citenamefont
+  {Bulnes}}]{usamentiaga2014infraredthermographyfor}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Usamentiaga}}, \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {Venegas}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Guerediaga}},
+  \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont {Vega}}, \bibinfo {author}
+  {\bibfnamefont {J.}~\bibnamefont {Molleda}},\ and\ \bibinfo {author}
+  {\bibfnamefont {F.}~\bibnamefont {Bulnes}},\ }\bibfield  {title} {\enquote
+  {\bibinfo {title} {Infrared thermography for temperature measurement and
+  non-destructive testing},}\ }\href {https://doi.org/10.3390/s140712305}
+  {\bibfield  {journal} {\bibinfo  {journal} {Sensors}\ }\textbf {\bibinfo
+  {volume} {14}},\ \bibinfo {pages} {12305--12348} (\bibinfo {year}
+  {2014})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Meng}\ \emph {et~al.}(2023)\citenamefont {Meng},
+  \citenamefont {Gao}, \citenamefont {Ruan}, \citenamefont {Guo}, \citenamefont
+  {Zhou},\ and\ \citenamefont {Zhang}}]{meng2023designofvacuum}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Meng}}, \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Gao}}, \bibinfo
+  {author} {\bibfnamefont {M.}~\bibnamefont {Ruan}}, \bibinfo {author}
+  {\bibfnamefont {H.}~\bibnamefont {Guo}}, \bibinfo {author} {\bibfnamefont
+  {X.}~\bibnamefont {Zhou}},\ and\ \bibinfo {author} {\bibfnamefont
+  {D.}~\bibnamefont {Zhang}},\ }\bibfield  {title} {\enquote {\bibinfo {title}
+  {Design of vacuum annealing furnace temperature control system based on
+  ga-fuzzy-pid algorithm},}\ }\href
+  {https://doi.org/10.1371/journal.pone.0293823} {\bibfield  {journal}
+  {\bibinfo  {journal} {PLOS ONE}\ }\textbf {\bibinfo {volume} {18}},\ \bibinfo
+  {pages} {e0293823} (\bibinfo {year} {2023})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Rapoport}\ and\ \citenamefont
+  {Pleshivtseva}(2007)}]{rapoport2006optimalcontrolof}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Rapoport}}\ and\ \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont
+  {Pleshivtseva}},\ }\href {https://doi.org/10.1201/9781420019490} {\emph
+  {\bibinfo {title} {Optimal Control of Induction Heating Processes}}},\
+  \bibinfo {edition} {1st}\ ed.\ (\bibinfo  {publisher} {CRC Press},\ \bibinfo
+  {year} {2007})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Giulietti}\ \emph {et~al.}(2025)\citenamefont
+  {Giulietti}, \citenamefont {Cosoli}, \citenamefont {Napolitano},
+  \citenamefont {Pandarese}, \citenamefont {Revel},\ and\ \citenamefont
+  {Chiariotti}}]{giulietti2025spectralemissivitymeasurement}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Giulietti}}, \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Cosoli}},
+  \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Napolitano}}, \bibinfo
+  {author} {\bibfnamefont {G.}~\bibnamefont {Pandarese}}, \bibinfo {author}
+  {\bibfnamefont {G.~M.}\ \bibnamefont {Revel}},\ and\ \bibinfo {author}
+  {\bibfnamefont {P.}~\bibnamefont {Chiariotti}},\ }\bibfield  {title}
+  {\enquote {\bibinfo {title} {Spectral emissivity measurement for
+  high-temperature applications: a systematic review},}\ }\href
+  {https://doi.org/10.21014/actaimeko.v14i1.1846} {\bibfield  {journal}
+  {\bibinfo  {journal} {Acta IMEKO}\ }\textbf {\bibinfo {volume} {14}},\
+  \bibinfo {pages} {1--17} (\bibinfo {year} {2025})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Kieruj}, \citenamefont {Przestacki},\ and\
+  \citenamefont {Chwalczuk}(2016)}]{kieruj2016determinationofemissivity}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {Kieruj}}, \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Przestacki}},\
+  and\ \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Chwalczuk}},\
+  }\bibfield  {title} {\enquote {\bibinfo {title} {Determination of emissivity
+  coefficient of heat-resistant super alloys and cemented carbide},}\ }\href
+  {https://bibliotekanauki.pl/articles/94096} {\bibfield  {journal} {\bibinfo
+  {journal} {Archives of Mechanical Technology and Materials}\ }\textbf
+  {\bibinfo {volume} {36}},\ \bibinfo {pages} {30--34} (\bibinfo {year}
+  {2016})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont
+  {Chase}(1998)}]{chase1998nistjanafthermochemicaltables}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.~W.}\ \bibnamefont
+  {Chase}, \bibfnamefont {Jr.}},\ }\href@noop {} {\enquote {\bibinfo {title}
+  {{NIST-JANAF} thermochemical tables, 4th ed., {J. Phys. Chem. Ref. Data}
+  monograph 9 (1998); table nickel (ni), {Ni1(ref)}},}\ }\bibinfo
+  {howpublished} {\url{https://janaf.nist.gov/tables/Ni-001.html}} (\bibinfo
+  {year} {1998})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Greenidge}, \citenamefont {Price},\ and\
+  \citenamefont {Erlebacher}(2021)}]{greenidge2021carbontransformations}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Greenidge}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Price}},\
+  and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Erlebacher}},\
+  }\bibfield  {title} {\enquote {\bibinfo {title} {Carbon transformations in
+  rapidly solidified nickel--carbon ribbon},}\ }\href
+  {https://doi.org/10.1016/j.carbon.2021.08.037} {\bibfield  {journal}
+  {\bibinfo  {journal} {Carbon}\ }\textbf {\bibinfo {volume} {184}},\ \bibinfo
+  {pages} {669--679} (\bibinfo {year} {2021})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Yamada}\ \emph {et~al.}(2001)\citenamefont {Yamada},
+  \citenamefont {Sakate}, \citenamefont {Sakuma},\ and\ \citenamefont
+  {Ono}}]{yamada2001hightemperaturefixedpoints}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont
+  {Yamada}}, \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Sakate}},
+  \bibinfo {author} {\bibfnamefont {F.}~\bibnamefont {Sakuma}},\ and\ \bibinfo
+  {author} {\bibfnamefont {A.}~\bibnamefont {Ono}},\ }\bibfield  {title}
+  {\enquote {\bibinfo {title} {High-temperature fixed points in the range 1150
+  {$^\circ$}{C} to 2500 {$^\circ$}{C} using metal--carbon eutectics},}\ }\href
+  {https://doi.org/10.1088/0026-1394/38/3/3} {\bibfield  {journal} {\bibinfo
+  {journal} {Metrologia}\ }\textbf {\bibinfo {volume} {38}},\ \bibinfo {pages}
+  {213--219} (\bibinfo {year} {2001})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Field}(1997)}]{field1997recentadvancesin}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.~P.}\ \bibnamefont
+  {Field}},\ }\bibfield  {title} {\enquote {\bibinfo {title} {Recent advances
+  in the application of orientation imaging},}\ }\href
+  {https://doi.org/10.1016/S0304-3991(96)00104-0} {\bibfield  {journal}
+  {\bibinfo  {journal} {Ultramicroscopy}\ }\textbf {\bibinfo {volume} {67}},\
+  \bibinfo {pages} {1--9} (\bibinfo {year} {1997})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Goldstein}\ \emph {et~al.}(2018)\citenamefont
+  {Goldstein}, \citenamefont {Newbury}, \citenamefont {Michael}, \citenamefont
+  {Ritchie}, \citenamefont {Scott},\ and\ \citenamefont
+  {Joy}}]{goldstein2018characterizingcrystallinematerials}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~I.}\ \bibnamefont
+  {Goldstein}}, \bibinfo {author} {\bibfnamefont {D.~E.}\ \bibnamefont
+  {Newbury}}, \bibinfo {author} {\bibfnamefont {J.~R.}\ \bibnamefont
+  {Michael}}, \bibinfo {author} {\bibfnamefont {N.~W.~M.}\ \bibnamefont
+  {Ritchie}}, \bibinfo {author} {\bibfnamefont {J.~H.~J.}\ \bibnamefont
+  {Scott}},\ and\ \bibinfo {author} {\bibfnamefont {D.~C.}\ \bibnamefont
+  {Joy}},\ }\bibfield  {title} {\enquote {\bibinfo {title} {Characterizing
+  crystalline materials in the {SEM}},}\ }in\ \href
+  {https://doi.org/10.1007/978-1-4939-6676-9_29} {\emph {\bibinfo {booktitle}
+  {Scanning Electron Microscopy and X-Ray Microanalysis}}}\ (\bibinfo
+  {publisher} {Springer New York},\ \bibinfo {year} {2018})\ pp.\ \bibinfo
+  {pages} {491--515}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Wolf}(2021)}]{wolf2021thermodynamicassessmentof}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Wolf}},\ }\bibfield  {title} {\enquote {\bibinfo {title} {Thermodynamic
+  assessment of the stability of bulk and nanoparticulate cobalt and nickel
+  during dry and steam reforming of methane},}\ }\href
+  {https://doi.org/10.1039/D1RA01856F} {\bibfield  {journal} {\bibinfo
+  {journal} {RSC Advances}\ }\textbf {\bibinfo {volume} {11}},\ \bibinfo
+  {pages} {18187--18197} (\bibinfo {year} {2021})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Maiya}\ and\ \citenamefont
+  {Blakely}(1967)}]{maiya1967surfaceselfdiffusion}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.~S.}\ \bibnamefont
+  {Maiya}}\ and\ \bibinfo {author} {\bibfnamefont {J.~M.}\ \bibnamefont
+  {Blakely}},\ }\bibfield  {title} {\enquote {\bibinfo {title} {Surface
+  self-diffusion and surface energy of nickel},}\ }\href
+  {https://doi.org/10.1063/1.1709399} {\bibfield  {journal} {\bibinfo
+  {journal} {Journal of Applied Physics}\ }\textbf {\bibinfo {volume} {38}},\
+  \bibinfo {pages} {698--704} (\bibinfo {year} {1967})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Thompson}(2012)}]{thompson2012solidstatedewettingof}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.~V.}\ \bibnamefont
+  {Thompson}},\ }\bibfield  {title} {\enquote {\bibinfo {title} {Solid-state
+  dewetting of thin films},}\ }\href
+  {https://doi.org/10.1146/annurev-matsci-070511-155048} {\bibfield  {journal}
+  {\bibinfo  {journal} {Annual Review of Materials Research}\ }\textbf
+  {\bibinfo {volume} {42}},\ \bibinfo {pages} {399--434} (\bibinfo {year}
+  {2012})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Gladstone}\ \emph {et~al.}(2001)\citenamefont
+  {Gladstone}, \citenamefont {Moore}, \citenamefont {Wilkinson},\ and\
+  \citenamefont {Grovenor}}]{gladstone2001grainboundarymisorientation}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {T.~A.}\ \bibnamefont
+  {Gladstone}}, \bibinfo {author} {\bibfnamefont {J.~C.}\ \bibnamefont
+  {Moore}}, \bibinfo {author} {\bibfnamefont {A.~J.}\ \bibnamefont
+  {Wilkinson}},\ and\ \bibinfo {author} {\bibfnamefont {C.~R.~M.}\ \bibnamefont
+  {Grovenor}},\ }\bibfield  {title} {\enquote {\bibinfo {title} {Grain boundary
+  misorientation and thermal grooving in cube-textured {Ni} and {Ni--Cr}
+  tape},}\ }\href {https://doi.org/10.1109/77.919674} {\bibfield  {journal}
+  {\bibinfo  {journal} {IEEE Transactions on Applied Superconductivity}\
+  }\textbf {\bibinfo {volume} {11}},\ \bibinfo {pages} {2923--2926} (\bibinfo
+  {year} {2001})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Tekeli}\ and\ \citenamefont
+  {Demir}(2005)}]{tekeli2005colloidalprocessingsintering}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Tekeli}}\ and\ \bibinfo {author} {\bibfnamefont {U.}~\bibnamefont {Demir}},\
+  }\bibfield  {title} {\enquote {\bibinfo {title} {Colloidal processing,
+  sintering and static grain growth behaviour of alumina-doped cubic
+  zirconia},}\ }\href {https://doi.org/10.1016/j.ceramint.2004.10.011}
+  {\bibfield  {journal} {\bibinfo  {journal} {Ceramics International}\ }\textbf
+  {\bibinfo {volume} {31}},\ \bibinfo {pages} {973--980} (\bibinfo {year}
+  {2005})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Matsui}, \citenamefont {Yoshida},\ and\ \citenamefont
+  {Ikuhara}(2010)}]{matsui2010phasetransformationandgrain}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.}~\bibnamefont
+  {Matsui}}, \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Yoshida}},\
+  and\ \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Ikuhara}},\
+  }\bibfield  {title} {\enquote {\bibinfo {title} {Phase-transformation and
+  grain-growth kinetics in yttria-stabilized tetragonal zirconia polycrystal
+  doped with a small amount of alumina},}\ }\href
+  {https://doi.org/10.1016/j.jeurceramsoc.2010.01.007} {\bibfield  {journal}
+  {\bibinfo  {journal} {Journal of the European Ceramic Society}\ }\textbf
+  {\bibinfo {volume} {30}},\ \bibinfo {pages} {1679--1690} (\bibinfo {year}
+  {2010})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Cox}\ and\ \citenamefont
+  {Pidgeon}(1963)}]{cox1963aninvestigationof}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~H.}\ \bibnamefont
+  {Cox}}\ and\ \bibinfo {author} {\bibfnamefont {L.~M.}\ \bibnamefont
+  {Pidgeon}},\ }\bibfield  {title} {\enquote {\bibinfo {title} {An
+  investigation of the aluminum--oxygen--carbon system},}\ }\href
+  {https://doi.org/10.1139/v63-095} {\bibfield  {journal} {\bibinfo  {journal}
+  {Canadian Journal of Chemistry}\ }\textbf {\bibinfo {volume} {41}},\ \bibinfo
+  {pages} {671--683} (\bibinfo {year} {1963})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Kruesi}\ \emph {et~al.}(2011)\citenamefont {Kruesi},
+  \citenamefont {Galvez}, \citenamefont {Halmann},\ and\ \citenamefont
+  {Steinfeld}}]{kruesi2011solaraluminumproduction}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Kruesi}}, \bibinfo {author} {\bibfnamefont {M.~E.}\ \bibnamefont {Galvez}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Halmann}},\ and\ \bibinfo
+  {author} {\bibfnamefont {A.}~\bibnamefont {Steinfeld}},\ }\bibfield  {title}
+  {\enquote {\bibinfo {title} {Solar aluminum production by vacuum carbothermal
+  reduction of alumina---thermodynamic and experimental analyses},}\ }\href
+  {https://doi.org/10.1007/s11663-010-9461-6} {\bibfield  {journal} {\bibinfo
+  {journal} {Metallurgical and Materials Transactions B}\ }\textbf {\bibinfo
+  {volume} {42}},\ \bibinfo {pages} {254--260} (\bibinfo {year}
+  {2011})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Walker}\ and\ \citenamefont
+  {Fruehan}(2013)}]{walker2013experimentalverificationof}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.~S.}\ \bibnamefont
+  {Walker}}\ and\ \bibinfo {author} {\bibfnamefont {R.~J.}\ \bibnamefont
+  {Fruehan}},\ }\bibfield  {title} {\enquote {\bibinfo {title} {Experimental
+  verification of the thermodynamics of critical aspects of the carbothermic
+  reduction of alumina. {Part} 1: {Experimental} result of reacting
+  {Al$_2$O$_3$}--{C} mixtures},}\ }\href
+  {https://doi.org/10.1007/s11663-013-9839-3} {\bibfield  {journal} {\bibinfo
+  {journal} {Metallurgical and Materials Transactions B}\ }\textbf {\bibinfo
+  {volume} {44}},\ \bibinfo {pages} {853--861} (\bibinfo {year}
+  {2013})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Zhang}, \citenamefont {Chen},\ and\ \citenamefont
+  {Chen}(2007)}]{zhang2007dynamicsandmechanism}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Zhang}}, \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Chen}},\ and\
+  \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Chen}},\ }\bibfield
+  {title} {\enquote {\bibinfo {title} {Dynamics and mechanism of columnar grain
+  growth of pure iron under directional annealing},}\ }\href
+  {https://doi.org/10.1016/j.actamat.2007.07.019} {\bibfield  {journal}
+  {\bibinfo  {journal} {Acta Materialia}\ }\textbf {\bibinfo {volume} {55}},\
+  \bibinfo {pages} {5988--5998} (\bibinfo {year} {2007})}\BibitemShut {NoStop}%
+\end{thebibliography}%

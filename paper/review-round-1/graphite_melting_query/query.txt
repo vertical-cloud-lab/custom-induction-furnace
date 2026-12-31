@@ -1,0 +1,81 @@
+Context. We built an induction-heated annealing furnace (manuscript under
+revision at Review of Scientific Instruments) and annealed nickel foils in it
+in 2019-2020. Reviewers asked how far the true specimen temperature can differ
+from the pyrometer reading. Several specimens melted, wholly or at corners and
+edges, at pyrometer readings well below the melting point of pure nickel. We
+need to know which melting point each observation bounds.
+
+Setup (nickel runs only):
+- Specimens: 4N5 (99.995 %) nickel foil and Ni200 (commercially pure, >=99.0 %
+  Ni) foil, about 50-100 um thick (one is recorded as 53 um), a few mm to about
+  1 cm across.
+- Container: a machined graphite crucible, heated by induction as a
+  susceptor, usually closed with a graphite lid, inside a fused-quartz tube.
+  In the earliest runs the foil sat directly on the graphite. From a later run
+  on, the foil was usually held between alumina (Al2O3) plates or discs, or
+  embedded in alumina powder, inside the graphite crucible; the stack was not
+  recorded for every run, and in one run a foil was noted to have touched the
+  graphite directly.
+- Atmosphere: either high vacuum (about 1e-5 to 1e-3 Torr during heating,
+  turbopumped) or argon (about 99.99 %) near atmospheric pressure, flowing at
+  about 20 sccm with the pumps off.
+- Temperature: a two-colour (ratio) pyrometer viewing the outside of the
+  crucible lid, or through a sapphire window in the lid. The reading is
+  therefore a lid temperature, not the specimen temperature.
+- Soaks: from minutes to 40 h at readings of 1200-1400 C.
+
+Observations (highest logged reading; operator's notes):
+- 1214 C: foil "melted inside the graphite crucible"; no alumina recorded.
+- 1311 C: two corners melted; no alumina recorded.
+- 1363 C: possible melting or sagging over about 5 % of the area; alumina present.
+- 1361 C: a corner melted; foil in alumina powder.
+- 1369 C: between two alumina plates with some powder near the edges, the foil
+  "melted, forming two small pellets in between the alumina plates";
+  "evaporated carbon" was seen on the crucible-facing sides of the plates.
+- 1373 C: melted; stack not recorded.
+- 1311 C: no lid, foil on an alumina plate; melted within minutes; found pushed
+  to the edge of the crucible interior, so it may have touched the wall.
+- 1350 C (Ni200, 40 h): some surface and edge melting; stack not recorded.
+- 1313 C: melted; stack not recorded.
+- A separate check: temperature-indicating crayon marks rated 1204 C, placed
+  inside the crucible, melted at a lid reading of about 1115 C.
+
+Questions:
+1. Direct contact with graphite. (a) What is the stable Ni-C (nickel-graphite)
+   eutectic temperature and composition, from authoritative sources such as the
+   metal-carbon eutectic fixed-point literature in thermometry and assessed
+   phase diagrams? Is there any metastable Ni-C eutectic at a lower
+   temperature? (b) What is the solubility of carbon in solid nickel at
+   1200-1400 C? (c) How fast does carbon from graphite in contact dissolve and
+   diffuse into a 50-100 um nickel foil (diffusion coefficient of carbon in
+   nickel with Arrhenius parameters; time to saturate the foil), and how
+   quickly does liquid form at contact points once the eutectic temperature is
+   exceeded? (d) Can contact with graphite cause melting below the eutectic
+   temperature by any mechanism?
+2. Without direct contact. Can carbon reach the nickel through or around
+   alumina plates or powder by (a) graphite dust or particles, (b) carbon vapour
+   from sublimation of graphite (vapour pressure at 1300-1400 C), (c) gas-phase
+   transport by CO or CO2 (CO formed from residual oxygen, water or oxides
+   reacting with the graphite; carburization of nickel by CO; Boudouard
+   equilibrium at these temperatures), or (d) any other route? In high vacuum
+   versus flowing argon near 1 atm, is the carbon flux enough to bring a
+   50-100 um foil, or its edges, to the eutectic composition within minutes to
+   tens of hours? Are there experimental reports of nickel carburized by CO, or
+   by graphite across a ceramic spacer? What could the "evaporated carbon"
+   deposit on the alumina plates be?
+3. Alumina. Does Al2O3 in contact with nickel lower nickel's melting point
+   under these conditions? Is there any Ni-Al2O3 eutectic or reaction below
+   1455 C? Could carbothermal reduction of alumina by the graphite crucible in
+   vacuum at 1300-1400 C supply enough aluminium to the nickel to matter, and
+   how far would dissolved aluminium lower the solidus?
+4. Briefly: are there other plausible melting-point depressants in this setup,
+   for example silicon delivered as SiO vapour from the fused-quartz tube
+   reacting with carbon, or the impurities in Ni200 (its solidus)?
+5. Synthesis. For each observation above, which melting point (pure Ni, Ni200
+   solidus, Ni-C eutectic, or another) most plausibly applies, and what minimum
+   true specimen temperature does it imply? Be explicit about what each
+   observation does and does not bound, and about the uncertainty in the
+   reference temperatures.
+
+Please give specific numerical values with their sources and DOIs, and say
+where sources disagree.

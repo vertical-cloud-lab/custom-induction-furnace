@@ -25,7 +25,7 @@ under `figures/`.
 | [`references.bib`](references.bib) | Bibliography for the manuscript. |
 | [`template/rsi/`](template/rsi/) | Mirrored REVTeX 4.2 / AIP template files (incl. the `rsi` substyle) and the official author instructions — see the [RSI guide summary](template/rsi/RSI_GUIDE_FOR_AUTHORS.md). |
 | [`figures/`](figures/) | Manuscript and SI figures. Regenerable ones are rebuilt by the scripts below; the rest are pre-built on PR #3's branch. |
-| [`build_power_figures_volts.py`](build_power_figures_volts.py) | Rebuilds `fig_calibration.png` and `fig_representative.png` from the per-run CSV traces in [`../docs/data_log/processed/csv/`](../docs/data_log/processed/csv/), with the power command in volts on the DAQ's 0–5 V scale. |
+| [`build_power_figures.py`](build_power_figures.py) | Rebuilds `fig_calibration.png` and `fig_representative.png` from the per-run CSV traces in [`../docs/data_log/processed/csv/`](../docs/data_log/processed/csv/), with the power command in mA on the earlier vacuum-tube generator's 0–5 mA scale. |
 | [`build_crucible_combined_figure.py`](build_crucible_combined_figure.py) | Composes `fig_crucible_combined.png` from the crucible photos in `../docs/graphite-crucible/`. |
 | [`build_crucible_dimensions_figure.py`](build_crucible_dimensions_figure.py) | Composes the SI's `fig_crucible_dimensions.png` from the dimensioned crops in `../docs/graphite-crucible/callout-crops/` (bare panel letters; descriptions live in the SI caption). |
 | [`build_ebsd_figure.py`](build_ebsd_figure.py) | Composes `fig_ebsd.png` from the committed EBSD maps in `../docs/SEM/`. |

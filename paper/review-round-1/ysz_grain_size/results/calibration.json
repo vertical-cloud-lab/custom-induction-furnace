@@ -1,0 +1,179 @@
+{
+  "p13": {
+    "image_size_px": [
+      2048,
+      1536
+    ],
+    "scale_bar_um": 50.0,
+    "scale_bar": {
+      "bar_row_px": 529,
+      "outer_extent_px": 515,
+      "left_tick_centre_x": 180.5,
+      "right_tick_centre_x": 689.0,
+      "tick_to_tick_px": 508.5
+    },
+    "px_per_um": 10.17,
+    "um_per_px": 0.098328,
+    "um_per_px_rel_uncertainty": 0.0028,
+    "field_of_view_um": [
+      201.4,
+      151.0
+    ],
+    "measurement_lines": [
+      {
+        "line": "[1]",
+        "labelled_um": 94.1861,
+        "start_xy": [
+          1584.91,
+          144.23
+        ],
+        "end_xy": [
+          1895.87,
+          1049.69
+        ],
+        "length_px": 957.37,
+        "px_per_um": 10.16468,
+        "marker_near_label_box": [
+          false,
+          false
+        ]
+      },
+      {
+        "line": "[2]",
+        "labelled_um": 150.2141,
+        "start_xy": [
+          889.33,
+          133.01
+        ],
+        "end_xy": [
+          1761.15,
+          1385.95
+        ],
+        "length_px": 1526.41,
+        "px_per_um": 10.16158,
+        "marker_near_label_box": [
+          false,
+          false
+        ]
+      },
+      {
+        "line": "[3]",
+        "labelled_um": 155.9497,
+        "start_xy": [
+          568.16,
+          112.24
+        ],
+        "end_xy": [
+          1340.27,
+          1496.11
+        ],
+        "length_px": 1584.7,
+        "px_per_um": 10.16161,
+        "marker_near_label_box": [
+          false,
+          false
+        ]
+      }
+    ],
+    "lines_px_per_um_mean_usable": 10.16262,
+    "lines_vs_bar_rel_diff": -0.00073
+  },
+  "p14": {
+    "image_size_px": [
+      1920,
+      1440
+    ],
+    "scale_bar_um": 100.0,
+    "scale_bar": {
+      "bar_row_px": 1342,
+      "outer_extent_px": 196,
+      "left_tick_centre_x": 1682.5,
+      "right_tick_centre_x": 1876.0,
+      "tick_to_tick_px": 193.5
+    },
+    "px_per_um": 1.935,
+    "um_per_px": 0.516796,
+    "um_per_px_rel_uncertainty": 0.0073,
+    "field_of_view_um": [
+      992.2,
+      744.2
+    ],
+    "measurement_lines": [
+      {
+        "line": "[1]",
+        "labelled_um": 384.493,
+        "start_xy": [
+          427.84,
+          1010.06
+        ],
+        "end_xy": [
+          1054.67,
+          1410.82
+        ],
+        "length_px": null,
+        "px_per_um": null,
+        "marker_near_label_box": [
+          true,
+          false
+        ],
+        "note": "start marker hidden under its label box; that end rebuilt from the visible end, the line axis and the labelled length; not used for the calibration cross-check"
+      },
+      {
+        "line": "[2]",
+        "labelled_um": 413.429,
+        "start_xy": [
+          471.0,
+          369.23
+        ],
+        "end_xy": [
+          869.0,
+          1065.23
+        ],
+        "length_px": 801.76,
+        "px_per_um": 1.93929,
+        "marker_near_label_box": [
+          false,
+          false
+        ]
+      },
+      {
+        "line": "[3]",
+        "labelled_um": 840.343,
+        "start_xy": [
+          200.23,
+          1237.87
+        ],
+        "end_xy": [
+          1827.95,
+          1150.95
+        ],
+        "length_px": 1630.04,
+        "px_per_um": 1.93973,
+        "marker_near_label_box": [
+          false,
+          false
+        ]
+      },
+      {
+        "line": "[4]",
+        "labelled_um": 865.944,
+        "start_xy": [
+          594.9,
+          132.1
+        ],
+        "end_xy": [
+          1773.0,
+          1328.23
+        ],
+        "length_px": 1678.88,
+        "px_per_um": 1.93879,
+        "marker_near_label_box": [
+          false,
+          false
+        ]
+      }
+    ],
+    "lines_px_per_um_mean_usable": 1.93927,
+    "lines_vs_bar_rel_diff": 0.00221
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "overview_photo": "IMG_200520201247483.jpg",
+  "ruler_photo": "IMG_200520201737974.jpg",
+  "ruler_px_per_mm": 43.11,
+  "quartz_tube_od_mm_from_ruler": [
+    37.2,
+    36.4
+  ],
+  "reference_px": {
+    "quartz_tube_width": 52.3,
+    "kf40_nipple_width": 56.2,
+    "gauge_height": 89.0
+  },
+  "scale_mm_per_px": {
+    "quartz tube (OD from ruler photo)": 0.704,
+    "Edwards WRG gauge body (65 mm dia.)": 0.73,
+    "KF40 nipple (41 mm DN40 tube)": 0.729
+  },
+  "scale_central_mm_per_px": 0.721,
+  "scale_range_mm_per_px": [
+    0.69,
+    0.76
+  ],
+  "y_quartz_window_px": 1404.2,
+  "y_coil_middle_px": 1837.5,
+  "window_to_coil_middle_px": 433.3,
+  "window_to_coil_middle_mm": [
+    299,
+    312,
+    329
+  ],
+  "lens_above_window_mm": [
+    15.0,
+    0.0,
+    40.0
+  ],
+  "viewed_surface_below_coil_middle_mm": [
+    5.0,
+    0.0,
+    20.0
+  ],
+  "lens_to_viewed_surface_mm": {
+    "central": 332,
+    "low": 299,
+    "high": 389
+  },
+  "recollection_mm": 400,
+  "spot_diameter_mm": {
+    "300": {
+      "focused_mm": 0.9,
+      "focus_at_max_5000mm_mm": 12.2,
+      "focus_at_min_210mm_mm": 7.7
+    },
+    "332": {
+      "focused_mm": 1.0,
+      "focus_at_max_5000mm_mm": 12.2,
+      "focus_at_min_210mm_mm": 10.2
+    },
+    "400": {
+      "focused_mm": 1.2,
+      "focus_at_max_5000mm_mm": 12.2,
+      "focus_at_min_210mm_mm": 15.6
+    }
+  },
+  "lid_bore_mm": 3.5,
+  "lid_top_diameter_mm": 13.7
+}
