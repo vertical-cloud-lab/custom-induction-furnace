@@ -12,7 +12,9 @@ Usage:
     python download_box_docs.py [--output-dir docs] [--max-bytes N]
 
 The script crawls the shared folder (and all of its subfolders) to discover
-every file, then downloads each one using Box's web download endpoint.
+every file, then downloads each one using Box's web download endpoint. Files
+that the repository keeps only in redacted or summarised form (see
+REDACTED_OR_REPLACED) are skipped.
 """
 
 import sys
@@ -35,6 +37,34 @@ ROOT_FOLDER_ID = "87111449214"
 # GitHub rejects any single file larger than 100 MiB on push, so by default we
 # skip files above this size. Override with --max-bytes 0 to download them all.
 DEFAULT_MAX_BYTES = 100 * 1024 * 1024
+
+# Files that this repository keeps only in redacted or summarised form (issue 24).
+# Paths are relative to the shared folder, which maps onto docs/. They are always
+# skipped, because downloading them again would put the unredacted originals back.
+REDACTED_OR_REPLACED = frozenset(
+    {
+        # Redacted in place (contact details, payment details or photo GPS data).
+        "CYSI/GP-15A/QIN ERIC2020.docx",
+        "CYSI/GP-15A/back.jpg",
+        "CYSI/GP-15A/coil.jpg",
+        "CYSI/GP-15A/front.jpg",
+        "CYSI/GP-15A/nameplate.jpg",
+        "CYSI/Screenshot 2020-12-16 002724.png",
+        # Replaced by the lab's Markdown summaries in docs/quotes/.
+        "quotes/CY proforma invoice.pdf",
+        "quotes/CY proforma invoice1.pdf",
+        "quotes/CY revised proforma invoice (1).pdf",
+        "quotes/CY revised proforma invoice.pdf",
+        "quotes/CY total cost of 15KW induction heater and water cooler.pdf",
+        "quotes/EastCoastInduction-CEIA.docx",
+        "quotes/MTI-15kW-heater.pdf",
+        "quotes/eastCoastInduction_oscillatorRebuild_BrighamUniversity-PQ200520AP.doc",
+        "quotes/eastCoastInduction_powercubes_BrighamUniversity-MQ200520-1AP.doc",
+        "quotes/shuangping_25KW_induction_heater.pdf",
+        "quotes/shuangping_CY quotation of 25KW induction heater and water cooler.pdf",
+        "quotes/shuangping_CY total cost of 25KW induction heater and water cooler.pdf",
+    }
+)
 
 
 def _extract_token(shared_link: str) -> str:
@@ -273,6 +303,7 @@ def download_all(
     print("Downloading...")
     successes = 0
     skipped = 0
+    withheld = 0
     for f in files:
         output_path = out_root / f["path"]
         size = f["size"] or 0
@@ -283,6 +314,11 @@ def download_all(
             output_path.resolve().relative_to(out_root_resolved)
         except ValueError:
             print(f"  ✗ unsafe path rejected: {f['path']}")
+            continue
+
+        if f["path"] in REDACTED_OR_REPLACED:
+            print(f"  ⤵ skipping {f['path']} (kept only in redacted or summarised form)")
+            withheld += 1
             continue
 
         if max_bytes and size > max_bytes:
@@ -306,6 +342,7 @@ def download_all(
     print(
         f"✓ Downloaded {successes}/{len(files)} file(s) to '{output_dir}/'"
         + (f" ({skipped} skipped over size limit)" if skipped else "")
+        + (f" ({withheld} skipped as redacted or replaced)" if withheld else "")
     )
     return successes
 

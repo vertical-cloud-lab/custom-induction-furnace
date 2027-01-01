@@ -37,10 +37,11 @@ These apply to the **whole manuscript**, not just the line a reviewer happened t
 
 4. **Anchor the reproducible design + BOM on the current USA induction heater.** The
    reproducible build is the CEIA "Power Cube" (model PW3-90/50) + Power Controller
-   C-V3 Plus, procured through East Coast Induction (quote `210203AP`, in
-   `docs/quotes/EastCoastInduction-CEIA.docx`). The ~1970 LEPEL furnace is the
-   *originating prototype* and the rejected CYSI/GP-15A import is documented only as
-   historical context — neither is a BOM line item.
+   C-V3 Plus, procured through East Coast Induction (quote `210203AP`, summarised
+   in `docs/quotes/EastCoastInduction-CEIA.md`; that summary rounds its prices by
+   about 1–3 %, so don't use it to check or change BOM prices). The ~1970 LEPEL
+   furnace is the *originating prototype* and the rejected CYSI/GP-15A import is
+   documented only as historical context — neither is a BOM line item.
 
 5. **Follow the AIP/RSI manuscript structure, not HardwareX's.** RSI has no
    mandatory specifications table or design-files/BOM sections; the bill of

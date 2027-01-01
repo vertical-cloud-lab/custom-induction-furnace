@@ -46,7 +46,7 @@ per-folder breakdown.
 | [`docs/data_log/`](docs/data_log/) | 102 |
 | [`docs/manual/`](docs/manual/) | 20 |
 | [`docs/temp-control-modification/`](docs/temp-control-modification/) | 24 |
-| [`docs/quotes/`](docs/quotes/) | 14 |
+| [`docs/quotes/`](docs/quotes/) | 14 (12 as lab summaries) |
 | [`docs/LabVIEW/`](docs/LabVIEW/) | 12 |
 | [`docs/lepel furnace pictures/`](docs/lepel%20furnace%20pictures/) | 10 |
 | [`docs/CYSI/`](docs/CYSI/) | 9 |
@@ -61,9 +61,17 @@ per-folder breakdown.
 One file in the shared folder is intentionally omitted because it exceeds
 GitHub's 100 MB per-file limit (`IFrun043_Ni4N5_028_endOfTest.mp4`, ≈122 MB).
 
+Twelve supplier quotes are kept only as the lab's own Markdown summaries, with
+rounded prices and without contact or payment details (see
+[`docs/quotes/README.md`](docs/quotes/README.md)). Six files in
+[`docs/CYSI/`](docs/CYSI/) have contact details, payment details or photo GPS
+data removed. `download_box_docs.py` skips all of these files, so a
+re-download does not bring the originals back.
+
 ### Re-downloading
 
-To re-download every file from Box (subfolders included):
+To re-download the files from Box (subfolders included; the redacted and
+replaced files listed above are skipped):
 
 ```bash
 pip install requests
