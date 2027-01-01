@@ -27,7 +27,9 @@ answers. The exceptions are author corrections: the generator behind the
 nickel results and the unit of the nickel-era power command, which
 S. Baird confirmed on 2026-12-29 (PR 21), and, since 2026-12-31, the full
 scale of that command, two soak times that the raw logs contradict, and the
-40 h soak value (declared as the fourth correction).
+40 h soak value (declared as the fourth correction), and, since the sixth
+request of 2026-12-31, the fitting between the quartz tube and the
+pyrometer housing (the fifth).
 They are in their own section below.
 Other issues found along the way that no reviewer raised are listed
 separately at the end of this file and are not changed.
@@ -190,7 +192,10 @@ Ordered by how much they affect the response.
    1's annotation A19 asks for evidence behind the failure-mode statement.
    To undo, delete the marked block in `SI.tex`. The tantalum block size is
    left out of the table, because the lab record ("20 mm") and main-text
-   Fig. 8 ("25.5 mm") disagree.
+   Fig. 8 ("25.5 mm") disagree; the record does not settle it, so it is a
+   `\todo` for C. Nyborg at the Fig. 8 caption (2026-12-31, sixth request),
+   with the supports: the table now says "alumina tube / Teflon tube", as
+   the main text does, where the laboratory summary says "rod".
 7. **Fill in the `\todo{}` facts** (all render in `make draft`), each tied
    to a remark:
    - A6: whether the 1e-6 to 1e-8 Torr figure holds with the hot graphite
@@ -300,7 +305,7 @@ throughout this revision and declared in the cover letter
 ([`response_letter_clean.md`](response_letter_clean.md)).
 Suggested wording:
 
-> While revising, we found and corrected four errors of our own. (1) The
+> While revising, we found and corrected five errors of our own. (1) The
 > nickel anneals reported in Secs. IV and V were run on an earlier 10 kW
 > vacuum-tube RF generator, not on the 6 kW solid-state generator of the
 > reference build; the retrofit was moved to the 6 kW unit afterward. The
@@ -325,8 +330,21 @@ Suggested wording:
 > command of 1.107 ± 0.049 mA and a command drift of −0.07 % per hour
 > (submitted: 1.104 ± 0.050 mA and −0.08 % per hour). Sec. IV, Fig. S7,
 > and Table S4 now give these values. The statement that the command
-> drifted by less than 0.2 % per hour is unchanged.
+> drifted by less than 0.2 % per hour is unchanged. (5) The submitted
+> Sec. III said that the upper end of the quartz tube mates to the
+> pyrometer housing. In fact a KF40 tee sits between them, and in the
+> nickel anneals a KF40 cross that carried the vacuum gauge; Sec. III now
+> says so.
 
+- **Top of the column (2026-12-31, sixth request).** Fig. 1(b)
+  (`fig_furnace_photo.jpg`) shows, from the top down, the printed housing,
+  the black quick clamp that holds the quartz disc, a KF40 tee with the
+  vent valve on its side arm, and the KF clamp and collar on the tube. The
+  20 May 2020 photograph (`IMG_200520201247483.jpg` on `main`) shows the
+  same clamp and disc above a KF40 nipple and a KF40 cross with the gauge
+  on its left arm. The submitted sentence came from a July 2026 wording
+  pass (`e199a6b`). The seal itself (disc on an O-ring, printed part
+  outside the vacuum) is unchanged.
 - **Generator.** The nickel logs run from Nov 2019 to May 2020, and the 6 kW
   CEIA package was quoted on 3 Feb 2021. The earlier generator's nameplate
   (photo of 20 May 2020, `docs/lepel furnace pictures/` on `main`) reads
@@ -762,7 +780,9 @@ are now in Sec. II and SI Sec. SII.A.
 susceptor stack (a two-block ramp to 2344 °C and a timed hold near
 2000 °C); we now say so in its caption. The 45 min anneal at a
 pyrometer-indicated 2500 °C was run on 11 March 2024 with the sample
-assembly Ta / YSZ / Ta / boron nitride stub / alumina rod / Teflon rod.
+assembly Ta / YSZ / Ta / boron nitride stub / alumina tube / Teflon tube
+(the laboratory summary says "rod"; tube as in the main text, C. Nyborg
+to confirm; corrected 2026-12-31, sixth request).
 All YSZ specimens were 8 mol% substrates from a single supplier (MTI
 Corporation). [Specimen linkage: C. Nyborg to confirm whether this
 specimen came from the 31 Jan 2024 run (2000 °C, 24 h), whose record gives
@@ -903,7 +923,7 @@ to `IFrun081` and `IFrun084`, and it is no longer offered as a cause of the
 | MFC range and calibration gas | 0–20 SCCM, air, calibrated 12 Feb 2004 (Sierra C100L) | label photo `docs/MFC/specs.jpg` on `main` |
 | Early vs. later configuration | `IFrun038`: open crucible, no lid, 6.1E-5 while heating. `IFrun054`: two specimens, lid with sapphire window, backfills then purge flow, crucible moved below the coils mid-run ("~0.8 instead of ~0.6") | run notes `docs/data_log/IFrun021-040/IFrun038_*.txt`, `IFrun041-060/IFrun054_*.txt` on `main` |
 | CI ≥ 0.1 criterion | D. P. Field, Ultramicroscopy 67, 1–9 (1997), doi:10.1016/S0304-3991(96)00104-0 | Crossref record |
-| 2500 °C / 45 min YSZ run | 11 Mar 2024; Ta / YSZ / Ta / BN / alumina rod / Teflon rod; 20 → 90 µm (recorded); quartz punctured, system stopped; no trace file | `Grain Growth Summary.pdf` p. 14 (repository root) |
+| 2500 °C / 45 min YSZ run | 11 Mar 2024; Ta / YSZ / Ta / BN / alumina tube / Teflon tube (summary: "rod"); 20 → 90 µm (recorded); quartz punctured, system stopped; no trace file | `Grain Growth Summary.pdf` p. 14 (repository root) |
 | YSZ specimens | 8 mol% YSZ from one supplier (MTI Corporation); the induction-furnace specimens, including the 2500 °C one, no longer exist; some box-furnace specimens probably do; one unannealed specimen left, under 90 nm Pt; the 2500 °C run ended when the quartz failed and the pressure interlock shut the furnace off (fast cooling); no heating profile found | C. Nyborg and R. Weber, email of 2026-12-17, relayed by S. Baird (PR 21, 2026-12-29) |
 | YSZ image calibration | p. 13 (2000 °C / 24 h): 508.5 px = 50 µm, 0.09833 µm/px; p. 14 (2500 °C / 45 min, = main-text Fig. 7): 193.5 px = 100 µm, 0.5168 µm/px; the operator's line labels agree to −0.07 % and +0.22 % | `ysz_grain_size/results/calibration.json` |
 | YSZ grain statistics | 2500 °C: n = 160 of 224 traced, mean ECD 52.6 ± 28.5 µm, 95 % CI 48.3–57.2, median 45.0, mean lineal intercept 54.8 µm (× 1.56 = 85.5); 2000 °C: n = 36 of 75 traced, mean ECD 21.5 ± 10.1 µm, 95 % CI 18.3–24.8, median 22.5, mean lineal intercept 18.1 µm (× 1.56 = 28.3); intercepts along the operator's lines 21 (2000 °C) and 78 µm (2500 °C) | `ysz_grain_size/results/summary.json`, `*_grains.csv`, `sensitivity.json` |
