@@ -1,6 +1,6 @@
 # Supplier quotes
 
-Twelve supplier quotes and invoices from the lab's Box folder are kept here only
+Thirteen supplier quotes and invoices from the lab's Box folder are kept here only
 as **unofficial summaries written by the lab**, one Markdown file per original.
 They are not documents from the suppliers. Each summary keeps the specifications,
 model numbers, quantities, lead times, conditions, tables and product photos of
@@ -24,12 +24,10 @@ folder, and `download_box_docs.py` skips them.
 | [eastCoastInduction_oscillatorRebuild_BrighamUniversity-PQ200520AP](eastCoastInduction_oscillatorRebuild_BrighamUniversity-PQ200520AP.md) | East Coast Induction, Inc. | Quotation 052020AP (tube rebuild) | May 20, 2020 |
 | [eastCoastInduction_powercubes_BrighamUniversity-MQ200520-1AP](eastCoastInduction_powercubes_BrighamUniversity-MQ200520-1AP.md) | East Coast Induction, Inc. | Quotation 200520-1AP (CEIA Power Cubes) | May 20, 2020 |
 | [MTI-15kW-heater](MTI-15kW-heater.md) | MTI Corporation | Sales quotation 6005801 (SP-25AB) | 01/18/21 |
+| [University of Utah - ISR 6 Advanced_V1](University%20of%20Utah%20-%20ISR%206%20Advanced_V1.md) | LumaSense Technologies Inc. | Quotation 00161403 (ISR 6 Advanced pyrometers and accessories) | 4/28/2023 |
 
 The product photos in [`figures/`](figures/) were extracted at full resolution
 from the original CY quotations.
 
-Two files here are the originals:
-
-- `University of Utah - ISR 6 Advanced_V1.pdf`: LumaSense quotation 00161403
-  (April 28, 2023) for ISR 6 Advanced pyrometers and accessories.
-- `vxbook.pdf`: Radyne VersaPower-Xtreme product brochure.
+One file here is an original, not a quote: `vxbook.pdf`, the Radyne
+VersaPower-Xtreme product brochure.

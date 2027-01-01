@@ -11,11 +11,11 @@ and removing internal duplicates. One file in the Box shared folder is intention
 (≈122 MB), because it exceeds GitHub's 100 MB per-file limit. Use
 `python ../download_box_docs.py --max-bytes 0` to fetch it locally.
 
-Twelve of the 14 supplier quotes in `quotes/` are kept only as the lab's own
-Markdown summaries, with rounded prices and without contact or payment details
-(see [`quotes/README.md`](quotes/README.md)). Six files in `CYSI/` have contact
-details, payment details or photo GPS data removed. `download_box_docs.py` skips
-all of these files.
+Thirteen of the 14 files in `quotes/`, all of them supplier quotes, are kept
+only as the lab's own Markdown summaries, with rounded prices and without
+contact or payment details (see [`quotes/README.md`](quotes/README.md)). Six
+files in `CYSI/` have contact details, payment details or photo GPS data
+removed. `download_box_docs.py` skips all of these files.
 
 ## Top-level folders
 
@@ -24,7 +24,7 @@ all of these files.
 | `data_log/` | 102 |
 | `manual/` | 20 |
 | `temp-control-modification/` | 24 |
-| `quotes/` | 14 (12 as lab summaries) |
+| `quotes/` | 14 (13 as lab summaries) |
 | `LabVIEW/` | 12 |
 | `lepel furnace pictures/` | 10 |
 | `CYSI/` | 9 |

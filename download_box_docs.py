@@ -58,6 +58,7 @@ REDACTED_OR_REPLACED = frozenset(
         "quotes/CY total cost of 15KW induction heater and water cooler.pdf",
         "quotes/EastCoastInduction-CEIA.docx",
         "quotes/MTI-15kW-heater.pdf",
+        "quotes/University of Utah - ISR 6 Advanced_V1.pdf",
         "quotes/eastCoastInduction_oscillatorRebuild_BrighamUniversity-PQ200520AP.doc",
         "quotes/eastCoastInduction_powercubes_BrighamUniversity-MQ200520-1AP.doc",
         "quotes/shuangping_25KW_induction_heater.pdf",
