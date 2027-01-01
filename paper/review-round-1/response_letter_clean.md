@@ -124,7 +124,7 @@ A calibration against a thermocouple or a fixed point could not be made, because
 
 > *SAFETY / DESIGN: Identify the printed material, temperature rating, distance from the hot zone, outgassing considerations, and confirmation that the printed component is not part of the vacuum seal.*
 
-**Response:** Sec. III now states that, at this joint, the chamber is sealed not by the printed part but by a quartz optical disc pressed against an O-ring. The printed housing therefore sits outside the vacuum envelope: it carries no vacuum load, cannot outgas into the chamber, and sits at the top end of the quartz tube, away from the hot zone. It is printed from [[housing material and temperature rating]] and sits [[distance from the top of the coil to the housing]] above the top of the coil.
+**Response:** Sec. III now states that, at this joint, the chamber is sealed not by the printed part but by a quartz optical disc pressed against an O-ring. The printed housing therefore sits outside the vacuum envelope: it carries no vacuum load, cannot outgas into the chamber, and sits above the top of the quartz tube, away from the hot zone. It is printed from [[housing material and temperature rating]] and sits [[distance from the top of the coil to the housing]] above the top of the coil.
 
 #### Annotation A11 (Sec. IV, power–temperature calibration)
 
